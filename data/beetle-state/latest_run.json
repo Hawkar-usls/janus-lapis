@@ -1,28 +1,59 @@
 {
-  "finished_at": "2026-12-06T03:52:43.991947Z",
+  "finished_at": "2026-12-06T09:38:41.455653Z",
   "graze": {
-    "finished_at": "2026-12-06T03:52:43.991927Z",
+    "finished_at": "2026-12-06T09:38:41.455628Z",
     "tasks": [
       {
         "kind": "uwa_hdf5_channel",
-        "returncode": 0,
-        "stderr_tail": "",
-        "stdout_tail": "{\"event\": \"OPEN\", \"run_id\": \"uwa-channel-content-dc5d937c62b1\", \"disk_shape\": [2553, 12, 320], \"logical_shape\": [320, 12, 2553], \"params\": {\"fs_delay\": 9765.625, \"fs_time\": 48.828125, \"fc\": 13000.0, \"version\": 1.0}, \"resume_from\": 2553, \"stop\": 2553}\n{\"event\": \"COMPLETE\", \"bites\": 40, \"receipts\": \"/home/runner/work/janus-lapis/janus-lapis/beetle-memory/data/beetle-state/grazers/uwa_blue_1_raw_channel/uwa-channel-content-dc5d937c62b1/receipts.jsonl\", \"checkpoint\": \"/home/runner/work/janus-lapis/janus-lapis/beetle-memory/data/beetle-state/grazers/uwa_blue_1_raw_channel/uwa-channel-content-dc5d937c62b1/checkpoint.json\"}\n",
+        "returncode": 2,
+        "stderr_tail": "{\"event\": \"ERROR\", \"type\": \"RuntimeError\", \"message\": \"Range probe failed: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=30)\"}\n",
+        "stdout_tail": "",
         "task_id": "uwa_blue_1_raw_channel"
       }
     ]
   },
   "mode": "both",
-  "receipt_head": "e59ef2e41a3d7f0a8c75e56a804af5b34c31ae16c324d303a2ae785a6e2b73c5",
+  "receipt_head": "473e7a2acd20658e77e3ae3d580ab72ac8d6134aa7d6c9c67a1d2db0964b6fa1",
   "scout": {
-    "errors": [],
-    "finished_at": "2026-12-06T03:52:32.266122Z",
-    "metadata_bytes": 874883,
-    "new_candidates": 19,
-    "requests": 35,
-    "started_at": "2026-12-06T03:51:14.138592Z"
+    "errors": [
+      {
+        "direction": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=45)",
+        "source": "zenodo"
+      },
+      {
+        "direction": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=45)",
+        "source": "zenodo"
+      },
+      {
+        "direction": "mirror_bidirectional_provenance::CONTROL",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=45)",
+        "source": "zenodo"
+      },
+      {
+        "direction": "memory_cortex_incremental_sources::CONTROL",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=45)",
+        "source": "zenodo"
+      },
+      {
+        "direction": "memory_cortex_incremental_sources::REVERSE",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=45)",
+        "source": "zenodo"
+      },
+      {
+        "direction": "mirror_bidirectional_provenance::REVERSE",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=45)",
+        "source": "zenodo"
+      }
+    ],
+    "finished_at": "2026-12-06T09:37:35.998417Z",
+    "metadata_bytes": 489652,
+    "new_candidates": 0,
+    "requests": 29,
+    "started_at": "2026-12-06T09:31:58.467469Z"
   },
-  "started_at": "2026-12-06T03:51:14.138406Z",
+  "started_at": "2026-12-06T09:31:58.467278Z",
   "tool": "JANUS UNIVERSAL BEETLE",
   "version": "1.0.0"
 }
