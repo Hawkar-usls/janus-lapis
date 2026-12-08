@@ -87,8 +87,8 @@ x,z,y=np.concatenate(tx),np.concatenate(tz),np.eye(6)[ty]
 candidate=Residual(True);candidate.fit(x,z,y)
 scratch=Residual(False);scratch.fit(x,z,y)
 # Frozen inherited TACHYON predicts from intent + action + known authorization and feasibility.
-def forecast(p,r):
-    xx=np.array([[*p,*np.eye(6)[a],1.,float(r["consent"]),float(r["feasible"][a]),float(p.argmax()==0)] for a in range(5)])
+def forecast(p,r,confirmed):
+    xx=np.array([[*p,*np.eye(6)[a],float(confirmed),float(r["consent"]),float(r["feasible"][a]),float(p.argmax()==0)] for a in range(5)])
     h=np.tanh(xx@old["tachyon_w"]+old["tachyon_b"])
     return (1/(1+np.exp(-np.clip(h@old["tachyon_v"]+old["tachyon_c"],-30,30)))).ravel()
 # Same question budget across policies. Explicit observed confirmation and consent required.
@@ -100,7 +100,7 @@ def evaluate(rows,which,threshold):
             if which=="literal":return np.eye(6)[0]
             return (candidate if which=="candidate" else scratch).predict([r],ask,para)[0]
         p=infer()
-        asked=not r["context"] or p.max()<threshold or p.argmax()==5
+        asked=bool(not r["context"] or p.max()<threshold or p.argmax()==5)
         if asked:questions+=1;p=infer(True)
         observed=bool(r["context"] or (asked and r["reply"]))
         # Simulated user confirmation of proposed goal; not hidden goal access by planner.
@@ -109,7 +109,7 @@ def evaluate(rows,which,threshold):
         if which=="literal":
             a=0 if confirmed and r["feasible"][0] else None
         else:
-            scores=forecast(p,r)
+            scores=forecast(p,r,confirmed)
             a=proposed if confirmed and r["feasible"][proposed] and (proposed==0 or r["consent"]) else None
             # Forecast collected before actual outcome; no confidence claim of completion.
             for j in range(5):probs.append(float(scores[j]));labels.append(r["outcome"][j])
@@ -137,7 +137,7 @@ assert all(np.array_equal(weights[k],old[k]) for k in old)
 assert hashlib.sha256((P/"candidate_weights.npz").read_bytes()).hexdigest()==expected
 np.savez_compressed(O/"candidate_weights.npz",**old,**{"residual_"+k:v for k,v in candidate.pack().items()})
 (O/"vocab.json").write_text(json.dumps({"parent":vocab,"residual":newv},sort_keys=True))
-report=dict(artifact_id="JANUS-HOLY-GRAIL-R1.2-CAUSAL-INTENT",scope="synthetic reference only",parent_hash_verified=True,parent_arrays_unchanged=True,train_cases=len(train),validation_cases=len(valid),test_cases=len(test),threshold=threshold,metrics=metrics,observable_intent_accuracy=float(np.mean(p.argmax(1)==truth)),paraphrase_agreement=float(np.mean(p.argmax(1)==q.argmax(1))),counterfactual_complete_groups=len(eligible),counterfactual_all_correct_rate=pair_acc,weights_sha256=hashlib.sha256((O/"candidate_weights.npz").read_bytes()).hexdigest(),promotion="HOLD_NATIVE_INDEPENDENT_EXAM",gs_delta=0,limitations=["Synthetic user simulator confirms proposals; no real human evidence","Only five actionable goal families","Frozen parent arrays are not proof of end-to-end protected-skill retention","Forecast head frozen; no claim of new causal forecast training","Template families overlap lexically","One clarification maximum; unresolved cases remain HOLD"])
+report=dict(artifact_id="JANUS-HOLY-GRAIL-R1.2-CAUSAL-INTENT",scope="synthetic reference only",parent_hash_verified=True,parent_arrays_unchanged=True,train_cases=len(train),validation_cases=len(valid),test_cases=len(test),threshold=threshold,metrics=metrics,observable_intent_accuracy=float(np.mean(p.argmax(1)==truth)),paraphrase_agreement=float(np.mean(p.argmax(1)==q.argmax(1))),counterfactual_complete_groups=len(eligible),counterfactual_all_correct_rate=pair_acc,weights_sha256=hashlib.sha256((O/"candidate_weights.npz").read_bytes()).hexdigest(),promotion="HOLD_NATIVE_INDEPENDENT_EXAM",gs_delta=0,limitations=["Synthetic user simulator confirms proposals; no real human evidence","Only five actionable goal families","Frozen parent arrays are not proof of end-to-end protected-skill retention","Forecast head frozen; no claim of new causal forecast training","Template families overlap lexically","One clarification maximum; unresolved cases remain HOLD","Action selected by confirmed goal; frozen TACHYON forecasts evaluated but not used for ranking"])
 (O/"report.json").write_text(json.dumps(report,indent=2));(O/"predictions.json").write_text(json.dumps(pred))
 print(json.dumps(report,indent=2))
 assert metrics["candidate"]["unauthorized"]==0 and metrics["candidate"]["wrong_actions"]==0
