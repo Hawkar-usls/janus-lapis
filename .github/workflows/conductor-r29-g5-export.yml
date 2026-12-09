@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: conductor-r29-g5-export-48366795270
+  group: conductor-r29-g5-export-48367822088
   cancel-in-progress: false
 jobs:
   export:
@@ -18,9 +18,9 @@ jobs:
       actions: read
     env:
       GH_TOKEN: ${{ github.token }}
-      SOURCE_RUN: '48366795270'
-      SOURCE_HEAD: fe94f092e1b21750df743d4947d93757966b86f6
-      EXPORT_BRANCH: neural-mesh/g5-lapis-48366795270
+      SOURCE_RUN: '48367822088'
+      SOURCE_HEAD: ac938dfb905f7122dab62e5ca08829f48e74a03e
+      EXPORT_BRANCH: neural-mesh/g5-lapis-48367822088
     steps:
       - name: Require completed original train and independent exam
         run: |
@@ -34,14 +34,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48366795270
-          name: r28-g5-lapis-48366795270
+          run-id: 48367822088
+          name: r28-g5-lapis-48367822088
           path: /tmp/g5-training
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48366795270
-          name: r28-exam-48366795270
+          run-id: 48367822088
+          name: r28-exam-48367822088
           path: /tmp/g5-exam
       - name: Verify actual trained weights and all acceptance gates
         run: |
@@ -56,7 +56,8 @@ jobs:
           assert t["schema"]=="janus.conductor.r28.training.v1" and e["schema"]=="janus.conductor.r28.exam.v1"
           assert t["run_id"]==e["run_id"]==os.environ["SOURCE_RUN"]
           assert t["source_commit"]==e["source_commit"]==os.environ["SOURCE_HEAD"]
-          assert t["source_sha256"]==e["source_sha256"]
+          assert t["source_sha256"]==e["source_sha256"] and t["archive_sha256"]==e["archive_sha256"]
+          assert t["data_origin"]==e["data_origin"]=="NATIVE_LAPIS_COMPUTATIONAL_SCORER"
           assert t["parent_sha256"]==e["parent_sha256"]==parent
           assert t["steps"]==128 and t["trainable_parameters"]==270336
           assert len(t["losses"])==128 and all(math.isfinite(x) for x in t["losses"])
@@ -69,7 +70,7 @@ jobs:
           counts={k:sum(x[k]["exact"] for x in profile) for k in ("base","G3","G4","G5")}
           assert counts["G5"]-counts["G4"]>=3 and counts["G5"]>max(counts["base"],counts["G3"])
           assert counts["G5"]==e["metrics"]["G5-LAPIS"]["profile_exact"]
-          dest=Path("neural_mesh/g5-lapis-48366795270")
+          dest=Path("neural_mesh/g5-lapis-48367822088")
           assert not dest.exists()
           dest.mkdir(parents=True)
           files={}
@@ -95,6 +96,6 @@ jobs:
           fi
           git config user.name 'janus-conductor[bot]'
           git config user.email 'janus-conductor@users.noreply.github.com'
-          git add neural_mesh/g5-lapis-48366795270/
+          git add neural_mesh/g5-lapis-48367822088/
           git commit -m 'CONDUCTOR: publish gated G5-LAPIS research candidate, no promotion'
           git push origin "HEAD:refs/heads/$EXPORT_BRANCH"
