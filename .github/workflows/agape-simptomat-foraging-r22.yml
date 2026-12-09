@@ -1,0 +1,33 @@
+name: AGAPE Simptomat R2.2 addressed BEETLE foraging
+on:
+  push:
+    branches: [main]
+    paths: ['tools/agape_simptomat_foraging_r22.py','.github/workflows/agape-simptomat-foraging-r22.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: agape-simptomat-r22-foraging
+  cancel-in-progress: false
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install native scout dependencies
+        run: python -m pip install requests
+      - name: Derive addressed requests and run original BEETLE scout
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/agape_simptomat_foraging_r22.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r22-foraging-evidence
+          path: foraging-evidence/
+          if-no-files-found: error
+          retention-days: 14
