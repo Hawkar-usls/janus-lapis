@@ -1,0 +1,42 @@
+name: HOLY GRAIL R1.7 predictive curiosity
+on:
+  pull_request:
+    paths:
+      - 'research/holy_grail_r1_7/**'
+      - '.github/workflows/holy-grail-r1-7.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: echo 'numpy==2.2.6' > requirements-holy-grail.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: holy-grail-pip-${{ runner.os }}-py312-${{ hashFiles('requirements-holy-grail.txt') }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: holy-grail-r1-6-evidence
+          run-id: 48232922098
+          github-token: ${{ github.token }}
+          path: parent_evidence
+      - run: python -m pip install -r requirements-holy-grail.txt
+      - run: python research/holy_grail_r1_7/experiment.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: holy-grail-r1-7-evidence
+          path: holy_grail_r1_7_evidence/
+          if-no-files-found: error
+          retention-days: 30
