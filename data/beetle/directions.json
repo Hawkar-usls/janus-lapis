@@ -1063,7 +1063,7 @@
         "memory",
         "incremental"
       ],
-      "min_score": 1.0,
+      "min_score": 1,
       "target_repositories": [
         "Hawkar-usls/Hrain",
         "Hawkar-usls/janus-meta-registry"
@@ -1088,6 +1088,64 @@
         "source_kind": "DISCOVERY_LEAD_ONLY__PRIMARY_API_REPLAY_REQUIRED",
         "dedupe": "provider ID and exact source text SHA256"
       }
+    },
+    {
+      "id": "software_recovery_utility",
+      "title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility",
+      "enabled": true,
+      "priority": 85,
+      "min_score": 1,
+      "mirror_lenses": [
+        "FORWARD",
+        "REVERSE",
+        "COUNTEREVIDENCE",
+        "CONTROL"
+      ],
+      "priority_keywords": [
+        "program repair",
+        "fault localization",
+        "regression testing",
+        "bug reproduction"
+      ],
+      "keywords": [
+        "program repair",
+        "fault localization",
+        "regression testing",
+        "bug reproduction",
+        "cache invalidation",
+        "idempotence",
+        "API compatibility",
+        "negative results",
+        "counterexample",
+        "benchmark",
+        "patch correctness",
+        "runtime recovery"
+      ],
+      "target_repositories": [
+        "Hawkar-usls/Janus-Demiurge",
+        "Hawkar-usls/janus-meta-registry",
+        "Hawkar-usls/Simptomat"
+      ],
+      "sources": [
+        {
+          "kind": "arxiv",
+          "enabled": true,
+          "query": "(all:\"automated program repair\" OR all:\"fault localization\") AND (all:\"benchmark\" OR all:\"patch correctness\" OR all:\"regression\")",
+          "max_results": 8
+        },
+        {
+          "kind": "github",
+          "enabled": true,
+          "query": "program repair bug reproduction regression benchmark",
+          "max_results": 8
+        },
+        {
+          "kind": "zenodo",
+          "enabled": true,
+          "query": "software bug repair reproducible benchmark dataset",
+          "max_results": 8
+        }
+      ]
     }
   ],
   "grazer_tasks": [
