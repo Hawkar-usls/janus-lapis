@@ -125,12 +125,26 @@ class RecoveryTests(unittest.TestCase):
     def test_receiver_wake_cannot_use_untrusted_or_failed_execution(self):
         workflow = (P.parent.parent / ".github/workflows/beetle-producer-bounded-recovery.yml").read_text()
         self.assertIn("workflow_run:", workflow)
-        self.assertIn("workflows: ['JANUS Beetle Memory Receiver']", workflow)
+        self.assertIn("workflows: ['JANUS Beetle Memory Receiver', 'JANUS Conductor repository node', 'JANUS Beetle → Genesis durable delivery watchdog']", workflow)
         self.assertIn("types: [completed]", workflow)
         self.assertIn("github.event.workflow_run.conclusion == 'success'", workflow)
         self.assertIn("github.event.workflow_run.head_branch == 'main'", workflow)
         self.assertIn("github.event.workflow_run.head_repository.full_name == github.repository", workflow)
         self.assertIn("github.event_name != 'pull_request'", workflow)
         self.assertIn("cron: '13,43 * * * *'", workflow)
+
+    def test_conductor_and_watchdog_wake_only_from_schedule_not_feedback(self):
+        workflow = (P.parent.parent / ".github/workflows/beetle-producer-bounded-recovery.yml").read_text()
+        guard = workflow.split('  validate:', 1)[1].split('    runs-on:', 1)[0]
+        self.assertIn("github.event.workflow_run.event == 'schedule' && github.event.workflow_run.run_attempt == 1", guard)
+        self.assertIn("github.event.workflow_run.path == '.github/workflows/conductor-repository-node.yml'", guard)
+        self.assertIn("github.event.workflow_run.path == '.github/workflows/janus-beetle-home-watchdog.yml'", guard)
+        self.assertIn("github.event.repository.private == false", guard)
+        self.assertIn("github.run_attempt == 1", workflow)
+        self.assertIn("needs: validate", workflow)
+        self.assertIn("github.ref == 'refs/heads/main'", workflow)
+        gate = workflow.split('      - name: Refuse duplicates and sustained receiver backlog', 1)[1]
+        self.assertLess(gate.index('gh api --method GET'), gate.index('python tools/beetle_producer_recovery.py'))
+        self.assertIn("steps.local_receiver_gate.outputs.dispatch != 'true'", gate)
 
 if __name__=="__main__":unittest.main()
