@@ -19,3 +19,120 @@ jobs:
   node:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     uses: Hawkar-usls/Janus-Demiurge/.github/workflows/conductor-repository-node-r23.yml@992c55e013d3763cc4ca93ab9f79b938e1f1b0fd
+
+  neural-transfer:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DOWNLOAD_TIMEOUT: '120'
+      TOKENIZERS_PARALLELISM: 'false'
+      OMP_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: bc927add0bb1613ae16e138aa06194270ff8ef08
+          path: examiner
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 890a69e7b9abd8fd0886515490b4f237ada05dcf
+          path: weights
+          persist-credentials: false
+          sparse-checkout: |
+            models/v54gen0003
+            models/v57funcgen0004
+            research/essence/functional_v57_state/ledger.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install original pinned CPU LoRA runtime
+        run: |
+          python -m pip install --disable-pip-version-check torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check transformers==4.48.3 peft==0.13.2 safetensors==0.5.3
+      - name: Test real G3 and G4 adapters on LAPIS runner, then restore G3
+        working-directory: examiner
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,pathlib,resource,time,random,math
+          import torch
+          from tools import essence_v48_recurrent_neural as neural
+          from tools import essence_v57_functional_lora as oracle
+          from tools import essence_v48_recurrent_state as state
+          root=pathlib.Path("../weights")
+          parent=root/"models/v54gen0003"
+          child=root/"models/v57funcgen0004"
+          parent_sha="bc05f07916cab24ae4fe814971b1de7e4b60a948bad1e99df19bbad720b2ef8d"
+          child_sha="b9241064a6b0622df82c1402b256deee2a56cc87658f7e5cd3d02b2d6b6b4f1e"
+          parent_lineage="9f8d54a6e3d497a46a12d3a27752caa710900e1c5b4a506f6477812d35162025"
+          for p,h in ((parent,parent_sha),(child,child_sha)):
+              raw=(p/"adapter_model.safetensors").read_bytes()
+              assert 0<len(raw)<16000000 and hashlib.sha256(raw).hexdigest()==h
+              cfg=json.loads((p/"adapter_config.json").read_text())
+              assert cfg["base_model_name_or_path"]=="Qwen/Qwen2.5-0.5B-Instruct"
+              assert cfg["peft_type"]=="LORA" and cfg["r"]==4 and set(cfg["target_modules"])=={"q_proj","v_proj"}
+          state.check_model(parent,parent_sha,parent_lineage)
+          lineage=oracle.checked(state.load(child/"lineage.json"))
+          ledger=oracle.checked(state.load(root/"research/essence/functional_v57_state/ledger.json"))
+          assert lineage["sha256"]=="55e74eee352a2e90a8ac7ff52e565fb05e4abe62da28eec8eeca474ee347682c"
+          assert lineage["adapter_sha256"]==child_sha and lineage["parent_adapter_sha256"]==parent_sha
+          assert lineage["generation"]==4 and lineage["parent_generation"]==3
+          assert ledger["candidate_adapter_sha256"]==child_sha and ledger["shadow_accepted"] is True
+          assert ledger["production_promotion"] is False
+          known=oracle.rows(oracle.LOCK["heldout_seed"],oracle.LOCK["heldout_count"],"heldout")
+          # Replay previously examined 48 tasks; never describe this as a new holdout.
+          # A fresh deterministic 12-task graph cohort has disjoint numeric ranges.
+          rng=random.Random(2709)
+          fresh=[]
+          for i in range(12):
+              direct=rng.randint(201,399);hop=rng.randint(90,180);second=rng.randint(95,185)
+              fresh.append({"key":"lapis_graph_"+str(i),"prompt":
+                f"Directed weighted graph: A to C costs {direct}; A to B costs {hop}; B to C costs {second}. What is the shortest route cost from A to C? Return only the integer.",
+                "answer":str(min(direct,hop+second))})
+          forbidden=oracle.rows(oracle.LOCK["training_seed"],oracle.LOCK["training_count"],"train")+oracle.rows(oracle.LOCK["replay_seed"],oracle.LOCK["replay_count"],"replay")+known
+          assert not {r["prompt"] for r in fresh}&{r["prompt"] for r in forbidden}
+          assert len({r["prompt"] for r in fresh})==12
+          torch.set_num_threads(4)
+          torch.manual_seed(2709)
+          started=time.monotonic()
+          tk,model=neural.load_parent(parent,{"parent_adapter_sha256":parent_sha,"parent_lineage_sha256":parent_lineage},train=False)
+          a=neural.scores(tk,model,known);b=neural.scores(tk,model,fresh)
+          model.load_adapter(str(child),adapter_name="imported_g4",is_trainable=False)
+          model.set_adapter("imported_g4")
+          c=neural.scores(tk,model,known);d=neural.scores(tk,model,fresh)
+          model.set_adapter("default")
+          restored=neural.scores(tk,model,fresh[:2])
+          assert all(x["answer"]==y["answer"] and abs(x["loss"]-y["loss"])<.0001 for x,y in zip(b,restored))
+          historical=neural.metrics(a,c);local=neural.metrics(b,d)
+          lost=sum(x["exact"] and not y["exact"] for x,y in zip(a,c))
+          local_lost=sum(x["exact"] and not y["exact"] for x,y in zip(b,d))
+          report={"schema":"janus.conductor.neural_mesh.transfer.v2.7",
+                  "receiver":os.environ["GITHUB_REPOSITORY"],"run_id":os.environ["GITHUB_RUN_ID"],
+                  "source_repository":"Hawkar-usls/Janus-Demiurge","source_commit":"890a69e7b9abd8fd0886515490b4f237ada05dcf",
+                  "base_revision":oracle.LOCK["base_model_revision"],
+                  "parent_generation":3,"candidate_generation":4,
+                  "parent_sha256":parent_sha,"candidate_sha256":child_sha,
+                  "historical_replay":historical,"historical_previously_correct_lost":lost,
+                  "new_graph_exam":local,"new_graph_previously_correct_lost":local_lost,
+                  "parent_restored":True,"cpu_count":os.cpu_count(),"threads":4,
+                  "peak_rss_kib":resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+                  "exam_seconds":round(time.monotonic()-started,3),
+                  "status":"PASS_TRANSFER_REPLAY" if historical["child_exact"]>=26 and historical["parent_exact"]==12 and lost==0 else "HOLD_REPLAY_DIVERGENCE",
+                  "local_specialization":"PASS_PROFILE_GAIN" if local["child_exact"]>local["parent_exact"] and local_lost==0 else "HOLD_LOCAL_GAIN",
+                  "production_promotion":False,"new_training":False,"agent_migrations":0,"gs_delta":0,"authority_delta":0}
+          pathlib.Path("../neural-mesh-r27.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
+          print("CONDUCTOR_R27="+json.dumps(report,sort_keys=True))
+          assert report["status"]=="PASS_TRANSFER_REPLAY"
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: conductor-neural-mesh-r27-${{ github.run_id }}
+          path: neural-mesh-r27.json
+          retention-days: 30
+          if-no-files-found: error
