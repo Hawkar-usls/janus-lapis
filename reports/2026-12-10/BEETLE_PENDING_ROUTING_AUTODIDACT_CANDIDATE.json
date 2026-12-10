@@ -1,0 +1,122 @@
+{
+  "result": {
+    "schema": "janus.beetle.incident_learning_candidate.v1",
+    "candidate_id": "beetle-pending-routing-48653963769-48654409032",
+    "organ": "AUTODIDACT",
+    "state": "CANDIDATE__PENDING_INDEPENDENT_REVIEW",
+    "authority_delta": 0,
+    "claim_scope": "ENGINEERING_DEFECT_AND_REGRESSION_FIX__NOT_SCIENTIFIC_EVIDENCE",
+    "source": {
+      "repository": "Hawkar-usls/janus-lapis",
+      "reviewed_head_before_remediation": "1b19ee6a9b181591e18fc82f9d23e89bb00e0d3b",
+      "remediation_commit": "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+      "related_issues": [
+        "https://github.com/Hawkar-usls/Janus-Demiurge/issues/1139",
+        "https://github.com/Hawkar-usls/Janus-Demiurge/issues/1117"
+      ]
+    },
+    "incident": {
+      "producer_runs": [
+        {
+          "run_id": 48653963769,
+          "source_sha": "3d4840efbc9b393f1260411a7740ff56518be133",
+          "gate": "HOLD_STALE_RECEIVER_ACK",
+          "routing_step": "SKIPPED"
+        },
+        {
+          "run_id": 48654409032,
+          "source_sha": "20e6993971429b01a485a244184ca2309ebfa46e",
+          "gate": "ROUTING_ALLOWED",
+          "routed_contexts": 747,
+          "recipients": 16,
+          "demiurge_batch": {
+            "sequence": 111,
+            "batch_id": "a558c947258ceef1d3ff",
+            "item_count": 48,
+            "croft_item_count": 0
+          }
+        }
+      ],
+      "demiurge_latest_observed": {
+        "repository": "Hawkar-usls/Janus-Demiurge",
+        "inbox_ack_sequence": 110,
+        "inbox_ack_batch_id": "bcd63a74706f9809439d",
+        "runtime_context_sequence": 110,
+        "runtime_context_batch_id": "bcd63a74706f9809439d",
+        "post_fix_delivery": "NOT_OBSERVED"
+      }
+    },
+    "reproduction": {
+      "command": "python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v",
+      "test_file": "tests/test_beetle_pending_routing.py",
+      "cases": [
+        "hold then lane rotation and recovery",
+        "current base targets, revocation, stale effective lane and ad-hoc allowlist",
+        "fully-sent and mixed-window queue-sequence stability",
+        "crash after queue commit and multi-fragment retry",
+        "bounded cursor progress across shard migration and partial tail",
+        "fresh-tail upper bound behind older unsent contexts",
+        "CROFT candidate, projection and scheduler-generated relevance"
+      ],
+      "fixtures": "SYNTHETIC_OFFLINE__NOT_HISTORICAL_EVIDENCE"
+    },
+    "validation": {
+      "focused_test": {
+        "command": "python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v",
+        "result": "PASS",
+        "passed": 19
+      },
+      "related_regressions": [
+        {
+          "command": "python -m unittest discover -s tests -p 'test_beetle_shard_store.py' -v",
+          "result": "PASS",
+          "passed": 8
+        },
+        {
+          "command": "python -m unittest discover -s tests -p 'test_beetle_delivery.py' -v",
+          "result": "PASS",
+          "passed": 16
+        },
+        {
+          "command": "python -m unittest discover -s tests -p 'test_beetle_normal_routing_gate.py' -v",
+          "result": "PASS",
+          "passed": 11
+        }
+      ],
+      "github_actions": {
+        "workflow": "JANUS Beetle SPOILER shard validation",
+        "run_id": 48658382922,
+        "url": "https://github.com/Hawkar-usls/janus-lapis/actions/runs/48658382922",
+        "head_sha": "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+        "conclusion": "action_required",
+        "jobs_created": 0,
+        "execution": "NOT_RUN"
+      },
+      "codeql": {
+        "result": "PASS",
+        "alerts": 0
+      },
+      "actual_post_fix_receiver_ack": "NOT_VERIFIED",
+      "actual_post_fix_runtime_processing": "NOT_VERIFIED",
+      "weight_or_gradient_change": false,
+      "paid_or_external_model_calls": 0
+    },
+    "admission": {
+      "status": "HOLD__NOT_ADMITTED",
+      "reason": "A code regression suite and incident trace are not an AUTODIDACT learning result. Require original-trajectory provenance, independent blind teacher-off evaluation, generalization and retention evidence under DEMIURGE issue 1117.",
+      "direct_ingestion_claimed": false,
+      "gs_or_production_promotion": false
+    },
+    "compatibility": {
+      "convention": "Per-head machine-readable evidence record; candidate data only",
+      "original_autodidact_contract": "DEMIURGE issue 1117",
+      "rex_module_candidate": false,
+      "automatic_parser_or_admission_claimed": false
+    }
+  },
+  "execution": {
+    "command": "python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v",
+    "source_commit": "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+    "independent_review_required": true
+  }
+}

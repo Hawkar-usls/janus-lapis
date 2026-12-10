@@ -83,7 +83,9 @@ hold, rotation, bounded recovery, revocation and replay; they are synthetic,
 not historical evidence. This bug/fix/test delta is a **candidate** for the
 original AUTODIDACT's independent evidence review, not a training admission,
 weight change, proof, or claim of post-fix live delivery. The machine-readable
-candidate record under `reports/2026-12-10/` follows the existing per-head
+candidate record at
+`reports/2026-12-10/BEETLE_PENDING_ROUTING_AUTODIDACT_CANDIDATE.json` follows
+the existing per-head
 evidence/audit convention and links the required engineering-trajectory
 evidence; it is not a new learner or an automatic ingestion interface. It
 remains on HOLD until the separate blind teacher-off and generalization gates
