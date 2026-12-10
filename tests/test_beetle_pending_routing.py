@@ -13,6 +13,7 @@ from beetle_croft_relevance import relevant
 from beetle_mirror_router import compact
 from beetle_producer_routing_gate import evaluate
 from beetle_shard_store import migrate
+from universal_beetle import Budget, State, record_candidate
 from datetime import datetime, timezone
 
 CROFT = 'croft_bubastis_house_of_secrets'
@@ -138,6 +139,18 @@ class PendingRouting(unittest.TestCase):
             '--state-dir', str(self.root), '--effective-config', str(self.root / 'effective.json')],
             capture_output=True, text=True, check=True)
         self.assertEqual(json.loads(result.stdout)['new_contexts'], 0)
+
+    def test_native_candidate_requires_croft_relevance(self):
+        state = State(self.root)
+        budget = Budget(max_new_items=4)
+        lane = {'id': CROFT + '::CONTROL', 'base_direction_id': CROFT,
+                'keywords': ['control'], 'min_score': 1}
+        noise = {'source': 'zenodo', 'url': 'https://example.test/noise',
+                 'title': 'Independent validation control', 'summary': '', 'tags': []}
+        self.assertFalse(record_candidate(state, budget, lane, noise))
+        relevant_item = dict(noise, url='https://example.test/related',
+                             title='Bubastis archaeological control')
+        self.assertTrue(record_candidate(state, budget, lane, relevant_item))
 
 
 if __name__ == '__main__':
