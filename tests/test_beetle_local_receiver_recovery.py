@@ -103,6 +103,20 @@ class LocalReceiverWakeTests(unittest.TestCase):
             with self.assertRaises(m.Hold):
                 m.decide(q, a, rows, NOW)
 
+    def test_federated_pilots_keep_local_identity_and_exact_ack(self):
+        for repository in sorted(m.RECIPIENTS - {m.REPOSITORY}):
+            q, a = fixture()
+            q["target_repository"] = a["target_repository"] = repository
+            rr = dict(run(), head_repository={"full_name": repository})
+            self.assertTrue(m.decide(q, a, {"workflow_runs": [rr]}, NOW, repository)["dispatch"])
+            with self.assertRaises(m.Hold):
+                m.decide(q, a, {"workflow_runs": [run()]}, NOW, repository)
+            with self.assertRaises(m.Hold):
+                m.decide(q, dict(a, target_repository=m.REPOSITORY), {"workflow_runs": [rr]}, NOW, repository)
+        q, a = fixture()
+        with self.assertRaises(m.Hold):
+            m.decide(q, a, {"workflow_runs": [run()]}, NOW, "foreign/repo")
+
     def test_contract_wakes_existing_receiver_not_sender_while_hold(self):
         root = Path(__file__).resolve().parents[1]
         w = (root / ".github/workflows/beetle-producer-bounded-recovery.yml").read_text()
