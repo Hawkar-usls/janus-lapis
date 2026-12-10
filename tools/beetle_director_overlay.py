@@ -73,6 +73,24 @@ def adhoc_to_direction(row: dict[str,Any]) -> dict[str,Any]:
       'sources':[{'kind':'arxiv','enabled':True,'query':aq,'max_results':8},{'kind':'zenodo','enabled':True,'query':q,'max_results':8},{'kind':'github','enabled':True,'query':q,'max_results':8}]
     }
 
+def choose_lanes(ranked:list[tuple],max_lanes:int,fairness_direction:str|None=None)->list[tuple]:
+    selected=[]; selected_keys=set()
+    if fairness_direction:
+        fair=[x for x in ranked if x[3]['id']==fairness_direction]
+        if fair:
+            selected.append(fair[0]); selected_keys.add(fair[0][2])
+    if max_lanes>=4:
+        for required_lens in MIRROR_ORDER:
+            if any(x[4]==required_lens for x in selected): continue
+            options=[x for x in ranked if x[4]==required_lens and x[2] not in selected_keys]
+            if options:
+                pick=options[0]; selected.append(pick); selected_keys.add(pick[2])
+    for x in ranked:
+        if len(selected)>=max_lanes: break
+        if x[2] not in selected_keys:
+            selected.append(x); selected_keys.add(x[2])
+    return selected[:max_lanes]
+
 
 # No arbitrary Oracle/Demiurge-generated search terms may reach the worker.
 # Its only admitted input is a source-matched ID mapping to frozen queries here.
@@ -177,11 +195,13 @@ def main():
     by_priority=sorted(directions,key=lambda d:(priorities.get(d['id'],float(d.get('priority',0))),d['id']),reverse=True)
     priority_slots=max_primary-1 if fairness and max_primary>1 and len(directions)>1 else max_primary
     primary=by_priority[:priority_slots]
+    fairness_direction=None
     if fairness and len(primary)<max_primary and directions:
         def dir_stale(d):
             last=parse_time(sched['directions'].get(d['id'],{}).get('last_selected_at'))
             return (tnow-last).total_seconds()/3600 if last else 999999.0
         oldest=max(directions,key=lambda d:(dir_stale(d),d['id']))
+        fairness_direction=oldest['id']
         if oldest['id'] not in {x['id'] for x in primary}:
             primary.append(oldest)
         elif len(primary)<max_primary:
@@ -207,21 +227,7 @@ def main():
             candidates.append((rank,stale_h,key,d,lens,lc,p))
 
     ranked=sorted(candidates,key=lambda x:(x[0],x[1],x[2]),reverse=True)
-    selected=[]; selected_keys=set()
-    # Global all-sided invariant: if we have at least four lane slots, every cycle must
-    # contain at least one FORWARD, REVERSE, COUNTEREVIDENCE and CONTROL lane.
-    if max_lanes>=4:
-        for required_lens in MIRROR_ORDER:
-            options=[x for x in ranked if x[4]==required_lens and x[2] not in selected_keys]
-            if options:
-                pick=options[0]; selected.append(pick); selected_keys.add(pick[2])
-    for x in ranked:
-        if len(selected)>=max_lanes: break
-        if x[2] not in selected_keys:
-            selected.append(x); selected_keys.add(x[2])
-    # If fewer than four slots were configured, plain ranking is the only coherent mode.
-    if max_lanes<4:
-        selected=ranked[:max_lanes]
+    selected=choose_lanes(ranked,max_lanes,fairness_direction)
 
     lanes=[]
     lane_at=now()
@@ -243,6 +249,7 @@ def main():
       'ad_hoc_direction_ids':ad_hoc_ids,'allowed_target_repositories':sorted(allow),
       'all_four_mirror_lenses_present':all(x in active_lenses for x in MIRROR_ORDER) if max_lanes>=4 else False,
       'priority_semantics':'ATTENTION_ONLY_NOT_EVIDENCE','base_direction_fairness_slot':fairness,
+      'base_direction_fairness_lane':fairness_direction,
       'rowan_source_bound_focus':rowan_question or 'UNAVAILABLE_OR_STALE__BASE_QUERIES_ONLY',
       'rowan_council_authority_delta':0,
       'essence_core_bridge_verified':essence_core_verified,

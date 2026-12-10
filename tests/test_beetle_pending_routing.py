@@ -296,6 +296,20 @@ class PendingRouting(unittest.TestCase):
         self.assertEqual(routes['fresh-query::FORWARD'], [REPO])
         self.assertEqual(routes[CROFT + '::FORWARD'], [REPO])
 
+    def test_primary_fairness_direction_gets_a_lane_and_four_lenses_remain(self):
+        ranked = []
+        for did, priority in (('high', 100), ('fair', 42)):
+            for index, lens in enumerate(('FORWARD', 'REVERSE', 'COUNTEREVIDENCE', 'CONTROL')):
+                direction = {'id': did}
+                ranked.append((priority, 999, f'{did}::{lens}', direction, lens, {}, priority))
+        ranked.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+        selected = overlay.choose_lanes(ranked, 8, 'fair')
+        self.assertIn('fair', {x[3]['id'] for x in selected})
+        self.assertEqual({x[4] for x in selected}, {'FORWARD', 'REVERSE', 'COUNTEREVIDENCE', 'CONTROL'})
+        narrow = overlay.choose_lanes(ranked, 4, 'fair')
+        self.assertIn('fair', {x[3]['id'] for x in narrow})
+        self.assertEqual({x[4] for x in narrow}, {'FORWARD', 'REVERSE', 'COUNTEREVIDENCE', 'CONTROL'})
+
     def test_unsent_beats_sent_across_lenses(self):
         items = [{'context_id': 'sent', 'mirror_lens': 'FORWARD', 'score': 999},
                  {'context_id': 'new', 'mirror_lens': 'CONTROL', 'score': 1}]

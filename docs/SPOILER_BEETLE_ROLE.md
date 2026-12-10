@@ -59,7 +59,9 @@ not enough to authorize routing. Its durable
 `route_cursor.json` scans bounded windows of the append-only context ledger,
 revisiting a window until its currently eligible unsent contexts have been
 selected. A fixed end-of-cycle boundary ensures continuous appends cannot
-prevent a revisit for later target changes. Selection prioritizes unsent
+prevent a revisit for later target changes. The scheduler also reserves an
+emitted mirror lane for its least-recently selected base direction, without
+breaking the four-lens invariant. Selection prioritizes unsent
 contexts within the per-repository cap; a window with no new selections
 creates no packet. Mixed windows queue only newly selected contexts; already
 queued items do not inflate receiver ACK debt. Queue writes precede `route_seen`
