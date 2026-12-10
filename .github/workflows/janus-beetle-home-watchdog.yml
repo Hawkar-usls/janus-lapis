@@ -62,6 +62,9 @@ jobs:
            github.event.workflow_run.head_repository.full_name == github.repository) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 8
+    permissions:
+      contents: read
+      issues: read
     outputs:
       status: ${{ steps.classify.outputs.status }}
     steps:
@@ -74,6 +77,8 @@ jobs:
       - name: Verify normal and adversarial SLO scenarios
         run: python -m unittest -v tests.test_beetle_home_watchdog tests.test_beetle_incident_issues tests.test_beetle_observation_blindness tests.test_beetle_watchdog_receipt tests.test_beetle_home_highwater
       - name: Check real durable ACK and Cloud HOME without writes
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         # A trustworthy ALERT or transport UNKNOWN shows the observer ran;
         # delivery health is separately classified in the durable receipt.
