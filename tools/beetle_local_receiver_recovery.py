@@ -14,7 +14,7 @@ from pathlib import Path
 import re
 
 REPOSITORY = "Hawkar-usls/janus-lapis"
-RECIPIENTS = frozenset({REPOSITORY, "Hawkar-usls/Janus-Demiurge", "Hawkar-usls/Janus_Genesis", "Hawkar-usls/Demi_Head", "Hawkar-usls/AIFC"})
+RECIPIENTS = frozenset({REPOSITORY, "Hawkar-usls/Janus-Demiurge", "Hawkar-usls/Janus_Genesis", "Hawkar-usls/Demi_Head", "Hawkar-usls/AIFC", "Hawkar-usls/-Terminal-for-Janus", "Hawkar-usls/Echo-Pyramid", "Hawkar-usls/Fast-CAT-SHAiTan", "Hawkar-usls/Hrain", "Hawkar-usls/Janus-Cosmos", "Hawkar-usls/Janus-Fundamentum", "Hawkar-usls/The-Voice-of-Janus", "Hawkar-usls/iNaiHR", "Hawkar-usls/janus-distributed-ai-swarm", "Hawkar-usls/janus-meta-registry", "Hawkar-usls/tranception"})
 WORKFLOW = ".github/workflows/janus-beetle-memory-receiver.yml"
 ACK_STATUS = "INBOX_DURABLE_UNVERIFIED__NOT_RUNTIME_CONSUMPTION"
 MIN_LAST_ATTEMPT_SECONDS = 75 * 60
