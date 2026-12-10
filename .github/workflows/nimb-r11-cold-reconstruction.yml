@@ -1,0 +1,125 @@
+name: NIMB R1.1 cold dependency reconstruction proof
+on:
+  pull_request:
+    paths: ['.github/workflows/nimb-r11-cold-reconstruction.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: nimb-r11-cold-proof
+  cancel-in-progress: false
+jobs:
+  cold:
+    if: github.repository == 'Hawkar-usls/janus-lapis' && github.event.repository.private == false && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      HF_HUB_DOWNLOAD_TIMEOUT: '120'
+      PIP_NO_CACHE_DIR: '1'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Isolate a cold Hugging Face directory
+        run: echo "HF_HOME=$RUNNER_TEMP/nimb-cold-hf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 890a69e7b9abd8fd0886515490b4f237ada05dcf
+          path: weights
+          persist-credentials: false
+          sparse-checkout: |
+            models/v54gen0003
+            models/v57funcgen0004
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367822088
+          name: r28-g5-lapis-48367822088
+          path: candidates/72
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48372936881
+          name: r28c-g5c-lapis-48372936881
+          path: candidates/74
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48379155973
+          name: r28d-g5d-lapis-48379155973
+          path: candidates/76
+      - name: Install genuinely CPU-only dependencies on a cold runner
+        run: |
+          set -euo pipefail
+          test ! -d "$HF_HOME"
+          python -m pip install --disable-pip-version-check 'torch==2.5.1+cpu' --index-url https://download.pytorch.org/whl/cpu
+          printf '%s\n' 'torch==2.5.1+cpu' 'accelerate==1.2.1' 'numpy==1.26.4' > constraints.txt
+          python -m pip install --disable-pip-version-check -c constraints.txt transformers==4.48.3 peft==0.13.2 safetensors==0.5.3 accelerate==1.2.1 numpy==1.26.4
+          python -m pip check
+      - name: Verify pinned base, preserved parents and all three actual adapter artifacts
+        run: |
+          python - <<'PY'
+          import hashlib, importlib.metadata as md, json, os, pathlib
+          import torch
+          from transformers import AutoTokenizer, AutoModelForCausalLM
+          from peft import PeftModel
+          from safetensors.torch import load_file
+          from huggingface_hub import try_to_load_from_cache
+          P=pathlib.Path
+          def sha(p):
+              h=hashlib.sha256()
+              with p.open("rb") as f:
+                  for b in iter(lambda:f.read(1024*1024),b""):h.update(b)
+              return h.hexdigest()
+          assert torch.__version__=="2.5.1+cpu" and torch.version.cuda is None
+          packages={d.metadata["Name"].lower():d.version for d in md.distributions()}
+          assert not any(k.startswith(("nvidia-","cuda-")) or k=="triton" for k in packages)
+          rev="7ae557604adf67be50417f59c2c2f167def9a775"
+          model="Qwen/Qwen2.5-0.5B-Instruct"
+          tk=AutoTokenizer.from_pretrained(model,revision=rev,trust_remote_code=False)
+          base=AutoModelForCausalLM.from_pretrained(model,revision=rev,trust_remote_code=False,use_safetensors=True,torch_dtype=torch.float32).cpu().eval()
+          assert base.config._commit_hash==rev
+          cached=try_to_load_from_cache(model,"model.safetensors",revision=rev)
+          assert isinstance(cached,str)
+          base_file=P(cached)
+          # The pinned public Hugging Face large-file blob name is SHA-256.
+          digest=sha(base_file)
+          assert base_file.resolve().name==digest
+          parent3="bc05f07916cab24ae4fe814971b1de7e4b60a948bad1e99df19bbad720b2ef8d"
+          parent4="b9241064a6b0622df82c1402b256deee2a56cc87658f7e5cd3d02b2d6b6b4f1e"
+          assert sha(P("weights/models/v54gen0003/adapter_model.safetensors"))==parent3
+          assert sha(P("weights/models/v57funcgen0004/adapter_model.safetensors"))==parent4
+          cases=[("72",48367822088,"ac938dfb905f7122dab62e5ca08829f48e74a03e","G5-LAPIS"),("74",48372936881,"b3d099c3176957782116c7e880516704412572f1","G5C-LAPIS"),("76",48379155973,"2edd2cfad309a28763bf489c336853e2ae79e361","G5D-LAPIS")]
+          evidence=[]
+          for pr,run,source,name in cases:
+              root=P("candidates")/pr
+              receipt=json.loads((root/"training.json").read_text())
+              adapter=root/name
+              p=adapter/"adapter_model.safetensors"
+              h=sha(p)
+              assert str(receipt["run_id"])==str(run) and receipt["source_commit"]==source
+              assert receipt["parent_sha256"]==parent4 and receipt["candidate_sha256"]==h
+              tensors=load_file(p)
+              assert tensors and all(torch.isfinite(x).all() for x in tensors.values())
+              # Actual cold CPU inference, not a training exam or a promotion.
+              m=PeftModel.from_pretrained(base,str(adapter),is_trainable=False).eval()
+              with torch.no_grad():
+                  inp=tk("LAPIS recovery proof",return_tensors="pt")
+                  logits=m(**inp).logits
+                  assert torch.isfinite(logits).all()
+              base=m.unload().eval()
+              evidence.append({"pr":int(pr),"source_run":run,"source_commit":source,"adapter_sha256":h,"tensor_count":len(tensors),"cold_inference":"PASS"})
+          report={"schema":"janus.nimb.r11.cold_reconstruction.v1","run":os.environ["GITHUB_RUN_ID"],"base_revision":rev,"base_sha256":digest,"torch":torch.__version__,"cuda":None,"parents_verified":2,"candidates":evidence,"packages":packages,"cache_saved":False,"deleted_bytes":0,"production_promotion":False,"gs_delta":0,"status":"COLD_CPU_RUNTIME_AND_ADAPTER_CUSTODY_PASS","claim_ceiling":"FUNCTIONAL_RECONSTRUCTION_NOT_EXACT_OLD_CACHE_BYTES"}
+          P("cold-proof.json").write_text(json.dumps(report,sort_keys=True)+"\n")
+          print(json.dumps({k:v for k,v in report.items() if k!="packages"},sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nimb-r11-cold-proof
+          path: cold-proof.json
+          if-no-files-found: error
+          retention-days: 30
