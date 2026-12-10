@@ -1,0 +1,28 @@
+name: BEETLE R3.1 heritage real-source exam
+on:
+  pull_request:
+    paths:
+      - 'tools/beetle_heritage_scout.py'
+      - 'tools/universal_beetle.py'
+      - 'tools/beetle_context_projector.py'
+      - 'data/beetle/directions.json'
+      - 'tests/test_beetle_heritage_r31.py'
+      - '.github/workflows/beetle-heritage-r31.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  real-source-exam:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_heritage_r31.py' -v
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_memory_cortex_direction.py' -v
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_shard_store.py' -v
