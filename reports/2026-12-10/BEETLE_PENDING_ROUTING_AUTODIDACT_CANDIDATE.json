@@ -9,7 +9,10 @@
     "source": {
       "repository": "Hawkar-usls/janus-lapis",
       "reviewed_head_before_remediation": "1b19ee6a9b181591e18fc82f9d23e89bb00e0d3b",
-      "remediation_commit": "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+      "remediation_commits": [
+        "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+        "2bcf48254f6a5e7d4beebaf180bbb3a9f5bd5163"
+      ],
       "related_issues": [
         "https://github.com/Hawkar-usls/Janus-Demiurge/issues/1139",
         "https://github.com/Hawkar-usls/Janus-Demiurge/issues/1117"
@@ -56,6 +59,7 @@
         "crash after queue commit and multi-fragment retry",
         "bounded cursor progress across shard migration and partial tail",
         "fresh-tail upper bound behind older unsent contexts",
+        "scheduler fairness lane reservation while retaining four lenses",
         "CROFT candidate, projection and scheduler-generated relevance"
       ],
       "fixtures": "SYNTHETIC_OFFLINE__NOT_HISTORICAL_EVIDENCE"
@@ -64,7 +68,12 @@
       "focused_test": {
         "command": "python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v",
         "result": "PASS",
-        "passed": 19
+        "passed": 20
+      },
+      "scheduler_regression": {
+        "command": "python -m unittest discover -s tests -p 'test_beetle_memory_cortex_direction.py' -v",
+        "result": "PASS",
+        "passed": 1
       },
       "related_regressions": [
         {
@@ -85,9 +94,9 @@
       ],
       "github_actions": {
         "workflow": "JANUS Beetle SPOILER shard validation",
-        "run_id": 48658382922,
-        "url": "https://github.com/Hawkar-usls/janus-lapis/actions/runs/48658382922",
-        "head_sha": "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+        "run_id": 48659290244,
+        "url": "https://github.com/Hawkar-usls/janus-lapis/actions/runs/48659290244",
+        "head_sha": "2bcf48254f6a5e7d4beebaf180bbb3a9f5bd5163",
         "conclusion": "action_required",
         "jobs_created": 0,
         "execution": "NOT_RUN"
@@ -98,6 +107,7 @@
       },
       "actual_post_fix_receiver_ack": "NOT_VERIFIED",
       "actual_post_fix_runtime_processing": "NOT_VERIFIED",
+      "independent_code_review": "NO_SIGNIFICANT_ISSUES_FOUND",
       "weight_or_gradient_change": false,
       "paid_or_external_model_calls": 0
     },
@@ -116,7 +126,7 @@
   },
   "execution": {
     "command": "python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v",
-    "source_commit": "44bd6aabc25e38b54ae773c92121c07b902c85c4",
+    "source_commit": "2bcf48254f6a5e7d4beebaf180bbb3a9f5bd5163",
     "independent_review_required": true
   }
 }
