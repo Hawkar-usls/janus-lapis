@@ -52,14 +52,20 @@ sequence for historical pre-v1 snapshots.
 The normal router uses the enabled base directions' current destinations for
 rotated-out lanes, not destinations stored in old context rows. Selected
 lanes can further restrict those destinations; ad-hoc lanes retain the
-scheduler's allowlist and are routable only while selected. Its durable
+current allowlist recorded by the immediately generated effective config and
+are routable only while selected and explicitly marked ad hoc. Missing or
+malformed base configuration fails closed; an unknown stale effective lane is
+not enough to authorize routing. Its durable
 `route_cursor.json` scans bounded windows of the append-only context ledger,
 revisiting a window until its currently eligible unsent contexts have been
 selected. A fixed end-of-cycle boundary ensures continuous appends cannot
 prevent a revisit for later target changes. Selection prioritizes unsent
 contexts within the per-repository cap; a window with no new selections
-creates no packet, and the existing queue handles delivery replay. The ACK
-backpressure gate still controls packet creation.
+creates no packet. Mixed windows queue only newly selected contexts; already
+queued items do not inflate receiver ACK debt. Queue writes precede `route_seen`
+and cursor writes, so a crash after queueing replays the same immutable
+content-addressed fragment before marking it selected. The ACK backpressure
+gate still controls packet creation.
 CROFT contexts must also contain a domain-specific relevance anchor. This is
 only a noise filter, not a historical-evidence or authenticity check.
 
@@ -76,7 +82,13 @@ receipt or runtime processing of sequence 111. The regression fixtures model
 hold, rotation, bounded recovery, revocation and replay; they are synthetic,
 not historical evidence. This bug/fix/test delta is a **candidate** for the
 original AUTODIDACT's independent evidence review, not a training admission,
-weight change, proof, or claim of post-fix live delivery.
+weight change, proof, or claim of post-fix live delivery. The machine-readable
+candidate record under `reports/2026-12-10/` follows the existing per-head
+evidence/audit convention and links the required engineering-trajectory
+evidence; it is not a new learner or an automatic ingestion interface. It
+remains on HOLD until the separate blind teacher-off and generalization gates
+in [DEMIURGE #1117](https://github.com/Hawkar-usls/Janus-Demiurge/issues/1117)
+are independently met.
 
 ## Durability and recovery
 

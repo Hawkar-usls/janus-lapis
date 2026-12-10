@@ -232,11 +232,15 @@ def main():
         rec['times_selected']=int(rec.get('times_selected',0))+1
     sched['runs']=int(sched.get('runs',0))+1; sched['last_run_at']=now(); atomic(sched_path,sched)
     eff=copy.deepcopy(base); eff['version']=str(base.get('version','2.0'))+'-effective'; eff['directions']=lanes
+    base_ids={d['id'] for d in base.get('directions',[]) if isinstance(d,dict) and isinstance(d.get('id'),str)}
+    ad_hoc_ids=sorted({d.get('base_direction_id',d['id'].split('::',1)[0]) for d in lanes
+                       if d.get('base_direction_id',d['id'].split('::',1)[0]) not in base_ids})
     active_lenses=sorted({d.get('mirror_lens') for d in lanes if d.get('mirror_lens')})
     eff['effective_meta']={
       'generated_at':now(),'static_directives_loaded':bool(static),'live_priorities_loaded':bool(live),
       'live_source_scout_run_id':live.get('source_scout_run_id'),'selected_base_directions':[d['id'] for d in primary],
       'selected_lanes':[d['id'] for d in lanes], 'active_mirror_lenses':active_lenses,
+      'ad_hoc_direction_ids':ad_hoc_ids,'allowed_target_repositories':sorted(allow),
       'all_four_mirror_lenses_present':all(x in active_lenses for x in MIRROR_ORDER) if max_lanes>=4 else False,
       'priority_semantics':'ATTENTION_ONLY_NOT_EVIDENCE','base_direction_fairness_slot':fairness,
       'rowan_source_bound_focus':rowan_question or 'UNAVAILABLE_OR_STALE__BASE_QUERIES_ONLY',

@@ -159,26 +159,38 @@ def read_window(root:pathlib.Path,limit:int,cursor:dict)->tuple[list[dict],dict]
     if not paths: return [],{}
     name=cursor.get('file',paths[0].name); offset=cursor.get('offset',0)
     names=[p.name for p in paths]
-    # Legacy-to-shards migration restarts the scan; route_seen makes replay safe.
-    if name not in names:
-        if name != 'contexts.jsonl': raise ValueError('invalid routing cursor file')
-        name=names[0]; offset=0; cursor={}
+    end_name=cursor.get('end_file',names[-1])
+    # Migration changes ledger filenames; route_seen makes a bounded replay safe.
+    if name not in names or end_name not in names:
+        name=names[0]; offset=0; cursor={}; end_name=names[-1]
     if type(offset) is not int or offset<0: raise ValueError('invalid routing cursor offset')
-    end_name=cursor.get('end_file',names[-1]); end_offset=cursor.get('end_offset',paths[-1].stat().st_size)
-    if end_name not in names or type(end_offset) is not int or end_offset<0:
+    if 'end_offset' in cursor:
+        end_offset=cursor['end_offset']
+    else:
+        with paths[-1].open('rb') as f:
+            data=f.read()
+        end_offset=data.rfind(b'\n')+1
+    if type(end_offset) is not int or end_offset<0:
         raise ValueError('invalid routing cursor boundary')
     index=names.index(name); end_index=names.index(end_name); rows=[]
     if index>end_index or end_offset>paths[end_index].stat().st_size:
         raise ValueError('routing cursor boundary beyond ledger')
+    if offset and index < len(paths):
+        with paths[index].open('rb') as f:
+            f.seek(offset-1)
+            if f.read(1)!=b'\n': raise ValueError('routing cursor is not at a record boundary')
     while index<=end_index and len(rows)<limit:
         path=paths[index]
         with path.open('rb') as f:
             end=end_offset if index==end_index else path.stat().st_size
+            if index<end_index and end:
+                f.seek(end-1)
+                if f.read(1)!=b'\n': raise ValueError('unterminated record before routing boundary')
             if offset>end: raise ValueError('routing cursor beyond ledger')
             f.seek(offset)
             while len(rows)<limit and f.tell()<end:
                 line=f.readline()
-                if not line: break
+                if not line or not line.endswith(b'\n'): raise ValueError('incomplete context record')
                 offset=f.tell()
                 if offset>end: raise ValueError('routing cursor boundary inside record')
                 try:
@@ -195,37 +207,58 @@ def read_window(root:pathlib.Path,limit:int,cursor:dict)->tuple[list[dict],dict]
     if index>end_index: return rows,{}
     return rows,{'file':paths[index].name,'offset':offset,'end_file':end_name,'end_offset':end_offset}
 
-def route_map(effective:dict,base:dict|None)->dict:
-    active={d['id']:d for d in effective.get('directions',[]) if 'id' in d}
-    if base is None:
-        return {k:d.get('target_repositories',[]) for k,d in active.items() if d.get('enabled',True)}
-    bases={d['id']:d for d in base.get('directions',[]) if 'id' in d}
-    routes={}
+def route_map(effective:dict,base:dict)->dict:
+    if not isinstance(base,dict) or not isinstance(base.get('directions'),list) or not base['directions']:
+        raise ValueError('invalid or missing base directions')
+    if not isinstance(effective,dict) or not isinstance(effective.get('directions'),list):
+        raise ValueError('invalid effective directions')
+    active={d['id']:d for d in effective['directions'] if isinstance(d,dict) and isinstance(d.get('id'),str)}
+    bases={d['id']:d for d in base['directions'] if isinstance(d,dict) and isinstance(d.get('id'),str)}
+    meta=effective.get('effective_meta',{})
+    if not isinstance(meta,dict): raise ValueError('invalid effective metadata')
+    adhoc_ids=meta.get('ad_hoc_direction_ids',[])
+    raw_allow=meta.get('allowed_target_repositories',[])
+    if not isinstance(adhoc_ids,list) or not all(isinstance(x,str) for x in adhoc_ids):
+        raise ValueError('invalid ad-hoc direction authorization')
+    if not isinstance(raw_allow,list) or not all(isinstance(x,str) for x in raw_allow):
+        raise ValueError('invalid target allowlist')
+    allowed=set(raw_allow); routes={}
     for did,d in bases.items():
         if not d.get('enabled',True): continue
+        selected_base=active.get(did)
+        if selected_base is not None and not selected_base.get('enabled',True): continue
+        base_targets=d.get('target_repositories',[])
+        if not isinstance(base_targets,list) or not all(isinstance(x,str) for x in base_targets):
+            raise ValueError(f'invalid targets for {did}')
+        if selected_base is not None:
+            selected_targets=selected_base.get('target_repositories',[])
+            if not isinstance(selected_targets,list): raise ValueError(f'invalid selected targets for {did}')
+            base_targets=[r for r in base_targets if r in selected_targets]
         for lens in d.get('mirror_lenses',base.get('default_mirror_lenses',['FORWARD'])):
             lane=f'{did}::{lens}'; selected=active.get(lane)
             if selected is not None and not selected.get('enabled',True): continue
-            targets=d.get('target_repositories',[])
+            targets=base_targets
             if selected is not None:
-                targets=[r for r in targets if r in selected.get('target_repositories',[])]
+                selected_targets=selected.get('target_repositories',[])
+                if not isinstance(selected_targets,list): raise ValueError(f'invalid selected targets for {lane}')
+                targets=[r for r in targets if r in selected_targets]
             routes[lane]=targets
-        selected=active.get(did)
-        if selected is None:
-            routes[did]=d.get('target_repositories',[])
-        elif selected.get('enabled',True):
-            routes[did]=[r for r in d.get('target_repositories',[]) if r in selected.get('target_repositories',[])]
+        routes[did]=base_targets
     for lane,d in active.items():
         did=lane.split('::',1)[0]
-        if did not in bases and d.get('base_direction_id',did)==did and d.get('enabled',True):
-            routes[lane]=d.get('target_repositories',[])
+        if (did not in bases and did in adhoc_ids and
+                d.get('base_direction_id',did)==did and d.get('enabled',True)):
+            targets=d.get('target_repositories',[])
+            if not isinstance(targets,list) or not all(isinstance(x,str) for x in targets):
+                raise ValueError(f'invalid ad-hoc targets for {lane}')
+            routes[lane]=[r for r in targets if r in allowed]
     return routes
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--state-dir',required=True); ap.add_argument('--effective-config',required=True); ap.add_argument('--base-config'); ap.add_argument('--max-contexts',type=int,default=1200); ap.add_argument('--max-items-per-repo',type=int,default=48); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--state-dir',required=True); ap.add_argument('--effective-config',required=True); ap.add_argument('--base-config',required=True); ap.add_argument('--max-contexts',type=int,default=1200); ap.add_argument('--max-items-per-repo',type=int,default=48); a=ap.parse_args()
     if a.max_contexts<1 or a.max_items_per_repo<1: ap.error('limits must be positive')
     root=pathlib.Path(a.state_dir); cfg=load_json(pathlib.Path(a.effective_config),{})
-    base=load_json(pathlib.Path(a.base_config),{}) if a.base_config else None
+    base=load_json(pathlib.Path(a.base_config),{})
     routes=route_map(cfg,base)
     seen_path=root/'route_seen.json'; seen=load_json(seen_path,{})
     cursor_path=root/'route_cursor.json'
@@ -238,8 +271,9 @@ def main():
         for repo in routes[did]: eligible.setdefault(repo,[]).append(to_item(c,repo))
     summary={'schema':'janus.beetle.mirror_router.run.v3','at':now(),'repositories':{},'total_snapshot_items':0,'total_newly_selected_contexts':0,'input':'contexts.parts/','snapshot_cap_per_repo':a.max_items_per_repo}
     for repo,items in sorted(eligible.items()):
-        if not any(f"{x['context_id']}|{repo}" not in seen for x in items): continue
-        selected=compact(items,a.max_items_per_repo,seen,repo)
+        selected=[x for x in compact(items,a.max_items_per_repo,seen,repo)
+                  if f"{x['context_id']}|{repo}" not in seen]
+        if not selected: continue
         d=root/'mirrors'/safe_repo(repo)
         sent=queue_snapshot(d,repo,selected,a.max_items_per_repo,summary['at'])
         payload,sequence=sent[-1]
