@@ -1,0 +1,201 @@
+name: NIMB R1.2 hereditary immunity and bounded reclaim
+on:
+  pull_request:
+    paths: ['.github/workflows/nimb-r12-hereditary-immunity.yml']
+  push:
+    branches: [main]
+    paths: ['.github/workflows/nimb-r12-hereditary-immunity.yml']
+permissions: {}
+concurrency:
+  group: nimb-r12-one-shot-custody-reclaim
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'Hawkar-usls/janus-lapis' && github.event.repository.private == false && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48631607898
+          name: nimb-r11-cold-proof
+          path: proof
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367822088
+          name: r28-g5-lapis-48367822088
+          path: source/72
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48372936881
+          name: r28c-g5c-lapis-48372936881
+          path: source/74
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48379155973
+          name: r28d-g5d-lapis-48379155973
+          path: source/76
+      - name: Verify exact cold proof and stage only allowlisted intellectual inheritance
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,pathlib,shutil
+          P=pathlib.Path
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          proof=json.loads(P("proof/cold-proof.json").read_bytes())
+          assert proof["status"]=="COLD_CPU_RUNTIME_AND_ADAPTER_CUSTODY_PASS" and str(proof["run"])=="48631607898"
+          assert proof["torch"]=="2.5.1+cpu" and proof["cuda"] is None and proof["parents_verified"]==2
+          assert proof["base_sha256"]=="fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+          assert proof["cache_saved"] is False and proof["production_promotion"] is False
+          expected=[(72,48367822088,"G5-LAPIS","8005219fe105d98b146be138501f103648e06c4eb165023ea3a8668aa7439db7"),(74,48372936881,"G5C-LAPIS","6877304f1f2c9080e2730536889b90421b695b7a9028e2f4f5468512f95cafb9"),(76,48379155973,"G5D-LAPIS","0aeb3ba0e5dc9a59ce61e80abaddd78eb94eed4d1e60d8d278781f0020c1798f")]
+          assert len(proof["candidates"])==3
+          root=P("inheritance");root.mkdir()
+          for pr,run,name,digest in expected:
+              matches=[r for r in proof["candidates"] if r["pr"]==pr and r["source_run"]==run and r["adapter_sha256"]==digest and r["cold_inference"]=="PASS"]
+              assert len(matches)==1
+              src=P("source")/str(pr)
+              t=json.loads((src/"training.json").read_bytes())
+              assert str(t["run_id"])==str(run) and t["candidate_sha256"]==digest and t["source_commit"]==matches[0]["source_commit"]
+              assert sha(src/name/"adapter_model.safetensors")==digest
+              for rel in ["training.json",name+"/adapter_model.safetensors",name+"/adapter_config.json"]:
+                  p=src/rel;assert p.is_file() and not p.is_symlink() and p.stat().st_size<=5000000
+                  dest=root/str(pr)/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
+          shutil.copyfile("proof/cold-proof.json",root/"cold-proof.json")
+          files={str(p.relative_to(root)):sha(p) for p in sorted(root.rglob("*")) if p.is_file()}
+          report={"schema":"janus.nimb.r12.inheritance.v1","source_proof_run":48631607898,"files":files,"authority_delta":0,"production_promotion":False,"native_training_admitted":False}
+          (root/"manifest.json").write_text(json.dumps(report,sort_keys=True)+"\n")
+          print("NIMB_R12_VERIFIED_ADAPTERS=3;FILES="+str(len(files)))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nimb-r12-inheritance
+          path: inheritance/
+          if-no-files-found: error
+          retention-days: 30
+  custody:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Hawkar-usls/janus-lapis' && github.event.repository.private == false && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      custody_sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: nimb-r12-inheritance
+          path: inheritance
+      - name: Preserve unique adapters on immutable-by-policy NIMB branch
+        id: commit
+        run: |
+          set -euo pipefail
+          branch=refs/heads/janus/nimb-recovery-custody-r12
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          r=pathlib.Path("inheritance")
+          m=json.loads((r/"manifest.json").read_bytes())
+          assert m["schema"]=="janus.nimb.r12.inheritance.v1" and len(m["files"])==10
+          assert {str(p.relative_to(r)) for p in r.rglob("*") if p.is_file()}==set(m["files"])|{"manifest.json"}
+          for name,digest in m["files"].items():
+              p=r/name;assert not p.is_symlink() and hashlib.sha256(p.read_bytes()).hexdigest()==digest
+          PY
+          target=research/nimb/critical-recovery-r12
+          if git ls-remote --exit-code --heads origin "$branch" > remote.txt; then
+            git fetch --depth=1 origin "$branch"
+            git worktree add --detach "$RUNNER_TEMP/old-custody" FETCH_HEAD
+            diff -r inheritance "$RUNNER_TEMP/old-custody/$target"
+            sha=$(git -C "$RUNNER_TEMP/old-custody" rev-parse HEAD)
+          else
+            test ! -e "$target"
+            mkdir -p "$target"
+            cp -a inheritance/. "$target/"
+            git config user.name janus-nimb-custody
+            git config user.email janus-nimb-custody@users.noreply.github.com
+            git add -f -- "$target"
+            git diff --cached --name-only
+            git commit -m 'NIMB R1.2 preserve three exact LAPIS experimental adapters'
+            git push origin "HEAD:$branch"
+            sha=$(git rev-parse HEAD)
+          fi
+          test "$(git ls-remote --heads origin "$branch" | cut -f1)" = "$sha"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "NIMB_R12_CUSTODY_SHA=$sha"
+  reclaim:
+    needs: custody
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Hawkar-usls/janus-lapis' && github.event.repository.private == false && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.custody.outputs.custody_sha }}
+          persist-credentials: false
+          sparse-checkout: research/nimb/critical-recovery-r12
+      - name: Read back custody and reclaim exactly one preidentified dependency cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          r=pathlib.Path("research/nimb/critical-recovery-r12")
+          m=json.loads((r/"manifest.json").read_bytes())
+          assert m["source_proof_run"]==48631607898 and len(m["files"])==10 and m["production_promotion"] is False
+          for n,h in m["files"].items():
+              p=r/n;assert p.is_file() and not p.is_symlink() and hashlib.sha256(p.read_bytes()).hexdigest()==h
+          expected={"72/G5-LAPIS/adapter_model.safetensors":"8005219fe105d98b146be138501f103648e06c4eb165023ea3a8668aa7439db7","74/G5C-LAPIS/adapter_model.safetensors":"6877304f1f2c9080e2730536889b90421b695b7a9028e2f4f5468512f95cafb9","76/G5D-LAPIS/adapter_model.safetensors":"0aeb3ba0e5dc9a59ce61e80abaddd78eb94eed4d1e60d8d278781f0020c1798f"}
+          assert all(m["files"][n]==h for n,h in expected.items())
+          repo=os.environ["GITHUB_REPOSITORY"];assert repo=="Hawkar-usls/janus-lapis"
+          def get(path):return json.loads(subprocess.check_output(["gh","api","--method","GET",f"repos/{repo}/{path}"]))
+          target=11857355905
+          key="conductor-r28-cpu-py311-torch251-peft0132-qwen05b-7ae5576-v1"
+          usage=get("actions/cache/usage")["active_caches_size_in_bytes"]
+          assert type(usage) is int and usage>=0
+          report={"schema":"janus.nimb.r12.reclaim.v1","run":os.environ["GITHUB_RUN_ID"],"before":usage,"deleted_id":None,"deleted_bytes":0,"custody_verified":True,"production_promotion":False}
+          if usage+29694186+1048576<=9000000000:
+              report["status"]="NOOP_CAPACITY_SUFFICIENT"
+          else:
+              listing=get(f"actions/caches?key={key}&per_page=100")
+              assert listing["total_count"]==len(listing["actions_caches"])<=100
+              rows=[x for x in listing["actions_caches"] if x["id"]==target]
+              if not rows:
+                  report["status"]="HOLD_EXACT_CACHE_ABSENT"
+              else:
+                  assert len(rows)==1
+                  x=rows[0]
+                  assert x["key"]==key and x["ref"]=="refs/pull/72/merge" and x["version"]=="3cbb61b31883f1b99a6a39b4bd924d1cd58e5255dd47bbf6cea321b4beebcce7"
+                  assert x["size_in_bytes"]==3912049979 and x["last_accessed_at"]=="2026-12-09T18:05:42.114035Z"
+                  assert usage-x["size_in_bytes"]+29694186+1048576<=9000000000
+                  for b in ["research/conductor-r28-lapis-specialization"]:
+                      runs=get(f"actions/runs?branch={b}&per_page=100")
+                      assert runs["total_count"]<=100 and all(y["status"]=="completed" for y in runs["workflow_runs"])
+                  # Keep both other dependency-cache copies and all durable weights.
+                  for other in [11858708207,11860614712]:
+                      assert any(y["id"]==other and y["key"]==key and y["version"]==x["version"] for y in listing["actions_caches"])
+                  subprocess.run(["gh","api","--method","DELETE",f"repos/{repo}/actions/caches/{target}"],check=True)
+                  after=get(f"actions/caches?key={key}&per_page=100")
+                  assert after["total_count"]==len(after["actions_caches"]) and not any(y["id"]==target for y in after["actions_caches"])
+                  report.update(status="EXACT_DEPENDENCY_CACHE_DELETED",deleted_id=target,deleted_bytes=x["size_in_bytes"])
+          report["after"]=get("actions/cache/usage")["active_caches_size_in_bytes"]
+          pathlib.Path("reclaim-receipt.json").write_text(json.dumps(report,sort_keys=True)+"\n")
+          print(json.dumps(report,sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nimb-r12-reclaim-receipt
+          path: reclaim-receipt.json
+          if-no-files-found: error
+          retention-days: 30
