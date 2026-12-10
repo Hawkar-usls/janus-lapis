@@ -35,6 +35,7 @@ from typing import Any, Iterable
 
 import requests
 from beetle_shard_store import append as append_ledger, latest_row
+from beetle_chronosync import ChronoConflict
 from wolfram_public_sources import FEED_URL, REPO_URL, FEED_MAX_BYTES, REPO_MAX_BYTES, discover, validate_final_url
 from wolfram_mcp_one_shot import CASES as WOLFRAM_MCP_CASES, MCPHold, MCP_CLIENT_REVISION, one_shot
 
@@ -489,6 +490,9 @@ def run_scout(config: dict[str, Any], state: State, only_direction: str | None,
                 break
             try:
                 fn(sess, state, budget, d, src)
+            except ChronoConflict:
+                # A proven historical conflict must stop normal projection/routing.
+                raise
             except Exception as exc:
                 err = {"direction": d.get("id", "?"), "source": str(src.get("kind")), "error": f"{type(exc).__name__}: {exc}"}
                 errors.append(err)
