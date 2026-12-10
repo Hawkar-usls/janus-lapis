@@ -456,7 +456,12 @@ def scout_wolfram_mcp_once(sess: requests.Session, state: State, budget: Budget,
             atomic_json(receipt_path, attestation)
 
 
-SCOUTERS = {"arxiv": scout_arxiv, "zenodo": scout_zenodo, "github": scout_github,
+def scout_heritage(sess, state, budget, direction, source_cfg):
+    from beetle_heritage_scout import scout
+    return scout(sess, state, budget, direction, source_cfg, record_candidate)
+
+
+SCOUTERS = {"janus_heritage": scout_heritage, "arxiv": scout_arxiv, "zenodo": scout_zenodo, "github": scout_github,
             "feed": scout_feed,
             "wolfram_public_feed": scout_wolfram_public,
             "wolfram_public_repo": scout_wolfram_public,
