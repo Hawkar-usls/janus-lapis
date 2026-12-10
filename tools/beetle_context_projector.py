@@ -37,6 +37,11 @@ def main():
         if not cid: continue
         for d in cfg.get('directions',[]):
             if not d.get('enabled',True): continue
+            heritage = c.get('source') == 'janus_heritage_catalog'
+            heritage_lane = d.get('base_direction_id', d['id'].split('::',1)[0]) == 'heritage_temporal_archaeology'
+            # Historical proposals must never be reinterpreted as independent
+            # external observations by an unrelated research lane.
+            if heritage != heritage_lane: continue
             s,hits=score(d,c); threshold=float(d.get('min_score',1.0))
             if s<threshold: continue
             ctx=hid(cid,str(d['id']));
@@ -51,6 +56,11 @@ def main():
               'epistemic_status':'DISCOVERY_CONTEXT__NOT_VERIFIED__NO_PROOF_AUTHORITY',
               'firewall':['SAME_SOURCE_MAY_HAVE_MULTIPLE_DISCOVERY_CONTEXTS','CONTEXT_MATCH_NE_INDEPENDENT_EVIDENCE','MIRROR_LENS_NE_CONFIRMATION']
             }
+            if heritage:
+                for key in ('heritage_idea_id','heritage_catalog_commit','heritage_catalog_blob','heritage_catalog_sha256','heritage_status'):
+                    row[key] = c[key]
+                row['historical_only'] = True
+                row['firewall'].append('HISTORICAL_PROPOSAL_NE_EMPIRICAL_EVIDENCE')
             append_ledger(root,'contexts',row); seen[ctx]={'candidate_id':cid,'direction_id':d['id']}; added+=1
     atomic(seen_path,seen); out={'schema':'janus.universal_beetle.context_projection_run.v1','new_contexts':added,'source_candidates_scanned':len(rows),'active_lanes':len(cfg.get('directions',[])),'context_ledger':'contexts.parts/'}; atomic(root/'latest_context_projection.json',out); print(json.dumps(out,ensure_ascii=False)); return 0
 if __name__=='__main__': raise SystemExit(main())
