@@ -17,10 +17,11 @@ jobs:
     env:
       HF_HUB_DISABLE_TELEMETRY: '1'
       HF_HUB_DOWNLOAD_TIMEOUT: '120'
-      HF_HOME: ${{ runner.temp }}/nimb-cold-hf
       PIP_NO_CACHE_DIR: '1'
       OMP_NUM_THREADS: '2'
     steps:
+      - name: Isolate a cold Hugging Face directory
+        run: echo "HF_HOME=$RUNNER_TEMP/nimb-cold-hf" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
