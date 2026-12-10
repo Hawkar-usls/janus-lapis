@@ -48,8 +48,8 @@ jobs:
                   r = subprocess.run(["bash", "-c", script], env=env, text=True, capture_output=True)
                   assert r.returncode == status, (used, r.returncode, r.stderr)
                   assert out.read_text() == (f"admitted={expected}\n" if expected else ""), (used, out.read_text())
-          assert "steps.quota.outputs.admitted == 'true'" in source.split("      - uses: actions/cache/save@v4",1)[1].split("  verify:",1)[0]
-          assert "exit 1" in source.split("      - name: Preserve explicit HOLD",1)[1].split("      - name: Refill",1)[0]
+          assert "steps.quota.outputs.admitted == 'true'" in source.split("\n      - uses: actions/cache/save@v4\n",1)[1].split("\n  verify:\n",1)[0]
+          assert "exit 1" in source.split("\n      - name: Preserve explicit HOLD when cache capacity is unavailable\n",1)[1].split("\n      - name: Refill",1)[0]
           print("NIMB_R31_QUOTA_CONTRACT=6/6")
           PY
   seed:
