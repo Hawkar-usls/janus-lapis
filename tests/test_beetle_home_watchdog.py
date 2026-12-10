@@ -530,5 +530,24 @@ class BeetleHomeWatchdogTests(unittest.TestCase):
         self.assertIn('"status": "UNKNOWN"', output.getvalue())
 
 
+
+class ScopedTransportTests(unittest.TestCase):
+    def test_api_token_only_on_fixed_github_scope(self):
+        from beetle_home_watchdog import telemetry_request, HOME_COMMIT_URL, HIGHWATER_URL, STATE_URL
+        with mock.patch.dict("os.environ", {"GH_TOKEN":"test-token"}):
+            for url in (HOME_COMMIT_URL, HIGHWATER_URL):
+                self.assertEqual(telemetry_request(url).get_header("Authorization"), "Bearer test-token")
+            self.assertIsNone(telemetry_request(STATE_URL).get_header("Authorization"))
+            for url in ("https://example.org/api", "https://api.github.com/repos/other/repo/issues/1", "https://api.github.com@evil.org/repos/Hawkar-usls/Janus_Genesis/commits"):
+                with self.assertRaises(ValueError):
+                    telemetry_request(url)
+
+    def test_redirect_is_never_followed(self):
+        from beetle_home_watchdog import NoRedirect, telemetry_request, HOME_COMMIT_URL
+        import urllib.error
+        with self.assertRaises(urllib.error.HTTPError):
+            NoRedirect().redirect_request(telemetry_request(HOME_COMMIT_URL), None, 302, "redirect", {}, "https://example.org/")
+
+
 if __name__ == '__main__':
     unittest.main()
