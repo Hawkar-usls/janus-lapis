@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'tools/beetle_heritage_scout.py'
+      - 'tools/beetle_chronosync.py'
+      - 'tests/test_beetle_chronosync_r31b.py'
       - 'tools/universal_beetle.py'
       - 'tools/beetle_context_projector.py'
       - 'data/beetle/directions.json'
@@ -24,5 +26,6 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install requests
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_heritage_r31.py' -v
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_chronosync_r31b.py' -v
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_memory_cortex_direction.py' -v
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_shard_store.py' -v
