@@ -15,6 +15,51 @@ concurrency:
   group: nimb-overflow-cache-r31
   cancel-in-progress: false
 jobs:
+  inventory:
+    if: github.repository == 'Hawkar-usls/janus-lapis' && github.event.repository.private == false && github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Read cache IDs and capacity without mutation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --method GET "repos/$GITHUB_REPOSITORY/actions/cache/usage" > usage.json
+          python3 - <<'PY'
+          import collections, hashlib, json, os, subprocess
+          repo=os.environ["GITHUB_REPOSITORY"]
+          rows=[]; total=None
+          for page in range(1,11):
+              data=json.loads(subprocess.check_output(["gh","api","--method","GET",f"repos/{repo}/actions/caches?per_page=100&page={page}"]))
+              if total is None: total=data["total_count"]
+              assert total==data["total_count"]
+              rows.extend(data["actions_caches"])
+              if len(rows)>=total: break
+          assert len(rows)==total==len({r["id"] for r in rows}),"INVENTORY_UNSTABLE_OR_TRUNCATED"
+          usage=json.load(open("usage.json"))["active_caches_size_in_bytes"]
+          known="nimb-pair-v1-linux-3b4b0c13acb17ac41220223a0ac4041489cab529772829a26437a3d1be6ee0fd"
+          stats=collections.Counter(); items=[]
+          for r in rows:
+              k=r["key"]
+              category="PINNED_NIMB_V1_RECONSTRUCTION_CANDIDATE" if k==known and r["ref"]=="refs/heads/main" else "UNPROVEN_KEEP"
+              size=r["size_in_bytes"]; assert type(size) is int and size>=0
+              stats[category]+=size
+              items.append({"id":r["id"],"key_sha256":hashlib.sha256(k.encode()).hexdigest(),"key":k if k==known else None,"ref":r["ref"],"version":r["version"],"bytes":size,"last_accessed_at":r["last_accessed_at"],"category":category})
+          report={"schema":"janus.nimb.cache.inventory.r11","run":os.environ["GITHUB_RUN_ID"],"usage_bytes":usage,"limit_bytes":9000000000,"listed_bytes":sum(x["bytes"] for x in items),"count":len(items),"classes_bytes":dict(stats),"rows":items,"deletion_authorized":False,"deleted_bytes":0}
+          with open("cache-inventory.json","w") as f: json.dump(report,f,sort_keys=True)
+          print(json.dumps({k:v for k,v in report.items() if k!="rows"},sort_keys=True))
+          print(json.dumps(sorted(items,key=lambda x:x["bytes"],reverse=True)[:12],sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nimb-r11-readonly-cache-inventory
+          path: cache-inventory.json
+          if-no-files-found: error
+          retention-days: 7
   quota-contract:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04
