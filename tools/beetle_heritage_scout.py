@@ -31,11 +31,16 @@ def read_catalog(sess, budget):
                   headers={"Accept": "application/json", "Accept-Encoding": "identity"}) as response:
         if response.status_code != 200:
             raise ValueError("HERITAGE_HTTP_STATUS")
-        for chunk in response.iter_content(chunk_size=4096):
+        if response.headers.get("Content-Encoding", "identity").lower() != "identity":
+            raise ValueError("HERITAGE_ENCODING")
+        while len(raw) < remaining:
+            chunk = response.raw.read(min(4096, remaining - len(raw)))
+            if not chunk:
+                break
             budget.metadata_bytes += len(chunk)
-            if len(raw) + len(chunk) > remaining:
-                raise ValueError("HERITAGE_BYTE_LIMIT")
             raw.extend(chunk)
+        if len(raw) == remaining:
+            raise ValueError("HERITAGE_BYTE_LIMIT")
     raw = bytes(raw)
     git_blob = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
     if git_blob != BLOB:
@@ -66,7 +71,16 @@ def read_catalog(sess, budget):
         if not isinstance(row.get("sources"), list) or not row["sources"] or not all(
                 isinstance(v, str) and re.fullmatch(r"[A-Z][0-9]{2}", v) for v in row["sources"]):
             raise ValueError("HERITAGE_SOURCE_IDS")
-    return sorted(ideas, key=lambda row: (row["priority"], row["id"])), hashlib.sha256(raw).hexdigest()
+    line_numbers = {}
+    for n, line in enumerate(raw.decode("utf-8").splitlines(), 1):
+        m = re.fullmatch(r'\s*"id": "(I[0-9]{2})",\s*', line)
+        if m:
+            if m.group(1) in line_numbers:
+                raise ValueError("HERITAGE_LINE_DUPLICATE")
+            line_numbers[m.group(1)] = n
+    if set(line_numbers) != ids:
+        raise ValueError("HERITAGE_LINE_BINDING")
+    return sorted(ideas, key=lambda row: (row["priority"], row["id"])), hashlib.sha256(raw).hexdigest(), line_numbers
 
 
 def scout(sess, state, budget, direction, source_cfg, record_candidate):
@@ -76,7 +90,7 @@ def scout(sess, state, budget, direction, source_cfg, record_candidate):
     if direction.get("base_direction_id", direction.get("id", "").split("::", 1)[0]) != LANE:
         raise ValueError("HERITAGE_WRONG_LANE")
     budget._heritage_attempted = True
-    ideas, digest = read_catalog(sess, budget)
+    ideas, digest, line_numbers = read_catalog(sess, budget)
     added = 0
     for row in ideas:
         if added >= MAX_NEW or not budget.can_add():
@@ -86,7 +100,7 @@ def scout(sess, state, budget, direction, source_cfg, record_candidate):
         # Only curated public idea fields; never donor paths, weights or raw content.
         item = {
             "source": "janus_heritage_catalog",
-            "url": SOURCE_URL + "#idea-" + iid,
+            "url": SOURCE_URL + "#L" + str(line_numbers[iid]),
             "title": "JANUS heritage " + iid + ": " + row["title"],
             "summary": "Historical proposal only. " + row["proposal"] + " Proposed exam: " + row["exam"],
             "tags": ["heritage", "temporal memory", "provenance", "discovery", "historical proposal"],
