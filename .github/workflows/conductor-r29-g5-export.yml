@@ -1,0 +1,101 @@
+name: CONDUCTOR R2.9 guarded G5 export
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/conductor-r29-g5-export.yml'
+permissions:
+  contents: read
+concurrency:
+  group: conductor-r29-g5-export-48367822088
+  cancel-in-progress: false
+jobs:
+  export:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN: '48367822088'
+      SOURCE_HEAD: ac938dfb905f7122dab62e5ca08829f48e74a03e
+      EXPORT_BRANCH: neural-mesh/g5-lapis-48367822088
+    steps:
+      - name: Require completed original train and independent exam
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" > /tmp/source-run.json
+          jq -e --arg h "$SOURCE_HEAD" '.head_sha == $h and .event == "pull_request" and .status == "completed" and .conclusion == "success"' /tmp/source-run.json
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/jobs" | jq -e '[.jobs[] | select(.name=="train" or .name=="exam") | select(.conclusion=="success")]|length==2'
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367822088
+          name: r28-g5-lapis-48367822088
+          path: /tmp/g5-training
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367822088
+          name: r28-exam-48367822088
+          path: /tmp/g5-exam
+      - name: Verify actual trained weights and all acceptance gates
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,shutil,math
+          from pathlib import Path
+          tdir=Path("/tmp/g5-training"); edir=Path("/tmp/g5-exam")
+          t=json.loads((tdir/"training.json").read_text())
+          e=json.loads((edir/"exam.json").read_text())
+          model=tdir/"G5-LAPIS"
+          parent="b9241064a6b0622df82c1402b256deee2a56cc87658f7e5cd3d02b2d6b6b4f1e"
+          assert t["schema"]=="janus.conductor.r28.training.v1" and e["schema"]=="janus.conductor.r28.exam.v1"
+          assert t["run_id"]==e["run_id"]==os.environ["SOURCE_RUN"]
+          assert t["source_commit"]==e["source_commit"]==os.environ["SOURCE_HEAD"]
+          assert t["source_sha256"]==e["source_sha256"] and t["archive_sha256"]==e["archive_sha256"]
+          assert t["data_origin"]==e["data_origin"]=="NATIVE_LAPIS_COMPUTATIONAL_SCORER"
+          assert t["parent_sha256"]==e["parent_sha256"]==parent
+          assert t["steps"]==128 and t["trainable_parameters"]==270336
+          assert len(t["losses"])==128 and all(math.isfinite(x) for x in t["losses"])
+          assert e["status"]=="PASS_SHADOW_PROFILE" and e["full_rollback"] is True
+          assert e["protected_lost"]==e["profile_lost"]==0
+          assert e["profile_count"]==24 and len(e["per_task"])==24+e["protected_count"]
+          assert e["profile_gain"]>=3 and e["production_promotion"] is False
+          rows=e["per_task"]; profile=rows[:24]; protected=rows[24:]
+          assert all(not x["G4"]["exact"] or x["G5"]["exact"] for x in rows)
+          counts={k:sum(x[k]["exact"] for x in profile) for k in ("base","G3","G4","G5")}
+          assert counts["G5"]-counts["G4"]>=3 and counts["G5"]>max(counts["base"],counts["G3"])
+          assert counts["G5"]==e["metrics"]["G5-LAPIS"]["profile_exact"]
+          dest=Path("neural_mesh/g5-lapis-48367822088")
+          assert not dest.exists()
+          dest.mkdir(parents=True)
+          files={}
+          for name in ("adapter_model.safetensors","adapter_config.json"):
+              p=model/name
+              assert p.is_file() and not p.is_symlink() and p.stat().st_size<6_000_000
+              files[name]=hashlib.sha256(p.read_bytes()).hexdigest()
+              shutil.copyfile(p,dest/name)
+          assert files["adapter_model.safetensors"]==t["candidate_sha256"]==e["candidate_sha256"]!=parent
+          cfg=json.loads((dest/"adapter_config.json").read_text())
+          assert cfg["base_model_name_or_path"]=="Qwen/Qwen2.5-0.5B-Instruct" and cfg["r"]==4 and set(cfg["target_modules"])=={"q_proj","v_proj"}
+          for name,p in (("training.json",tdir/"training.json"),("exam.json",edir/"exam.json")):
+              shutil.copyfile(p,dest/name);files[name]=hashlib.sha256(p.read_bytes()).hexdigest()
+          receipt={"schema":"janus.conductor.r29.export.v1","source_repository":os.environ["GITHUB_REPOSITORY"],"source_run":os.environ["SOURCE_RUN"],"source_head":os.environ["SOURCE_HEAD"],"export_run":os.environ["GITHUB_RUN_ID"],"generation":"G5-LAPIS","parent_sha256":parent,"candidate_sha256":files["adapter_model.safetensors"],"files":files,"production_promotion":False,"canonical_gs_delta":0}
+          (dest/"export.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n")
+          print(json.dumps(receipt,sort_keys=True))
+          PY
+      - name: Publish immutable-by-policy candidate branch only
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin "refs/heads/$EXPORT_BRANCH" >/dev/null; then
+            echo "Export branch already exists; no overwrite permitted"; exit 1
+          fi
+          git config user.name 'janus-conductor[bot]'
+          git config user.email 'janus-conductor@users.noreply.github.com'
+          git add neural_mesh/g5-lapis-48367822088/
+          git commit -m 'CONDUCTOR: publish gated G5-LAPIS research candidate, no promotion'
+          git push origin "HEAD:refs/heads/$EXPORT_BRANCH"
