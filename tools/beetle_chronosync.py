@@ -29,7 +29,7 @@ def cid(item):
         "utf-8", "replace")).hexdigest()[:24]
 
 
-def inspect(state, items):
+def _inspect(state, items):
     """Reconcile pinned catalogue, durable candidates, seen and receipt chain."""
     expected = {cid(item): item for item in items}
     if len(expected) != len(items):
@@ -64,6 +64,8 @@ def inspect(state, items):
         entries.append(entry)
         seen_ids.add(key)
         prev = entry["entry_sha256"]
+    if [e["candidate_id"] for e in entries] != list(expected)[:len(entries)]:
+        raise ChronoConflict("CHRONOSYNC_PRIORITY_ORDER")
     if set(expected).intersection(state.seen) != seen_ids:
         raise ChronoConflict("CHRONOSYNC_SEEN_WITHOUT_CANDIDATE")
 
@@ -105,6 +107,15 @@ def inspect(state, items):
     if observed != [e["candidate_id"] for e in entries]:
         raise ChronoConflict("CHRONOSYNC_MISSING_ACQUISITION_RECEIPT")
     return entries, sealed, len(seals), previous_seal
+
+
+def inspect(state, items):
+    try:
+        return _inspect(state, items)
+    except ChronoConflict:
+        raise
+    except (ValueError, TypeError, KeyError, AttributeError) as exc:
+        raise ChronoConflict("CHRONOSYNC_MALFORMED_LEDGER") from exc
 
 
 def payload(entries, start, end, batch, previous_seal, catalogue_sha):
