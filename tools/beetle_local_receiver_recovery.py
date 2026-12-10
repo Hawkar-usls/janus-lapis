@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 
 REPOSITORY = "Hawkar-usls/janus-lapis"
+RECIPIENTS = frozenset({REPOSITORY, "Hawkar-usls/Janus-Demiurge", "Hawkar-usls/Janus_Genesis", "Hawkar-usls/Demi_Head", "Hawkar-usls/AIFC"})
 WORKFLOW = ".github/workflows/janus-beetle-memory-receiver.yml"
 ACK_STATUS = "INBOX_DURABLE_UNVERIFIED__NOT_RUNTIME_CONSUMPTION"
 MIN_LAST_ATTEMPT_SECONDS = 75 * 60
@@ -41,17 +42,19 @@ def utc(s):
     return t
 
 
-def pending_exact(queue, ack):
+def pending_exact(queue, ack, repository=REPOSITORY):
+    if repository not in RECIPIENTS:
+        raise Hold("RECIPIENT_NOT_ADMITTED")
     if (not isinstance(queue, dict) or
         queue.get("schema") != "janus.beetle.delivery_queue.v1" or
-        queue.get("target_repository") != REPOSITORY or
+        queue.get("target_repository") != repository or
         not isinstance(queue.get("entries"), list) or
         type(queue.get("next_sequence")) is not int or
         queue["next_sequence"] != len(queue["entries"]) + 1):
         raise Hold("UNTRUSTED_SENDER_QUEUE")
     if (not isinstance(ack, dict) or
         ack.get("schema") != "janus.beetle.inbox_ack.v1" or
-        ack.get("target_repository") != REPOSITORY or
+        ack.get("target_repository") != repository or
         ack.get("status") != ACK_STATUS or
         ack.get("scientific_authority_delta") != 0 or
         type(ack.get("last_sequence")) is not int or
@@ -69,8 +72,8 @@ def pending_exact(queue, ack):
     return len(queue["entries"]) - acknowledged
 
 
-def decide(queue, ack, runs, now):
-    behind = pending_exact(queue, ack)
+def decide(queue, ack, runs, now, repository=REPOSITORY):
+    behind = pending_exact(queue, ack, repository)
     if (not isinstance(runs, dict) or not isinstance(runs.get("workflow_runs"), list) or
         not isinstance(now, datetime) or now.tzinfo is None):
         raise Hold("RUN_COLLECTION_UNVERIFIED")
@@ -84,7 +87,7 @@ def decide(queue, ack, runs, now):
         origin = run.get("head_repository")
         if not isinstance(origin, dict) or not origin.get("full_name"):
             raise Hold("RUN_ORIGIN_UNVERIFIED")
-        if origin["full_name"] != REPOSITORY:
+        if origin["full_name"] != repository:
             continue
         if (type(run.get("id")) is not int or run["id"] < 1 or
             run.get("status") not in ALLOWED_STATUSES):
@@ -120,17 +123,20 @@ def main():
     ap.add_argument("--sender-queue", type=Path, required=True)
     ap.add_argument("--ack", type=Path, required=True)
     ap.add_argument("--runs", type=Path, required=True)
+    ap.add_argument("--repository", choices=sorted(RECIPIENTS), default=REPOSITORY)
     args = ap.parse_args()
     try:
         queue = json.loads(args.sender_queue.read_bytes())
         ack = json.loads(args.ack.read_bytes())
         runs = json.loads(args.runs.read_bytes())
-        result = decide(queue, ack, runs, datetime.now(timezone.utc))
+        if os.environ.get("GITHUB_REPOSITORY", REPOSITORY) != args.repository:
+            raise Hold("RECIPIENT_EXECUTION_SCOPE")
+        result = decide(queue, ack, runs, datetime.now(timezone.utc), args.repository)
     except (OSError, ValueError, Hold) as e:
         print("JANUS_LOCAL_RECEIVER_RECOVERY=HOLD_UNTRUSTED_SOURCE:" + type(e).__name__)
         return 2
     print(json.dumps({"schema": "janus.lapis.receiver_recovery_decision.v1",
-                      **result, "authority_delta": 0}, sort_keys=True))
+                      **result, "target_repository": args.repository, "authority_delta": 0}, sort_keys=True))
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as f:
