@@ -83,6 +83,28 @@ def read_catalog(sess, budget):
     return sorted(ideas, key=lambda row: (row["priority"], row["id"])), hashlib.sha256(raw).hexdigest(), line_numbers
 
 
+def catalogue_item(row, digest, line_numbers):
+    iid = row["id"]
+    # Stable URL and title across mirror lenses and repeated observations.
+    # Only curated public idea fields; never donor paths, weights or raw content.
+    item = {
+        "source": "janus_heritage_catalog",
+        "url": SOURCE_URL + "#L" + str(line_numbers[iid]),
+        "title": "JANUS heritage " + iid + ": " + row["title"],
+        "summary": "Historical proposal only. " + row["proposal"] + " Proposed exam: " + row["exam"],
+        "tags": ["heritage", "temporal memory", "provenance", "discovery", "historical proposal"],
+        "heritage_idea_id": iid,
+        "heritage_source_ids": row["sources"],
+        "heritage_catalog_commit": COMMIT,
+        "heritage_catalog_blob": BLOB,
+        "heritage_catalog_sha256": digest,
+        "heritage_status": "PROPOSED_NOT_IMPLEMENTED",
+        "heritage_priority": row["priority"],
+        "historical_only": True,
+    }
+    return item
+
+
 def scout(sess, state, budget, direction, source_cfg, record_candidate):
     # One attempt per scout cycle, even if several mirror lenses select us.
     if getattr(budget, "_heritage_attempted", False):
@@ -91,33 +113,24 @@ def scout(sess, state, budget, direction, source_cfg, record_candidate):
         raise ValueError("HERITAGE_WRONG_LANE")
     budget._heritage_attempted = True
     ideas, digest, line_numbers = read_catalog(sess, budget)
+    from beetle_chronosync import inspect, seal, cid
+    items = [catalogue_item(row, digest, line_numbers) for row in ideas]
+    entries, _, _, _ = inspect(state, items)
+    sequence = len(entries)
     added = 0
-    for row in ideas:
+    for item in items:
         if added >= MAX_NEW or not budget.can_add():
             break
-        iid = row["id"]
-        # Stable URL and title across mirror lenses and repeated observations.
-        # Only curated public idea fields; never donor paths, weights or raw content.
-        item = {
-            "source": "janus_heritage_catalog",
-            "url": SOURCE_URL + "#L" + str(line_numbers[iid]),
-            "title": "JANUS heritage " + iid + ": " + row["title"],
-            "summary": "Historical proposal only. " + row["proposal"] + " Proposed exam: " + row["exam"],
-            "tags": ["heritage", "temporal memory", "provenance", "discovery", "historical proposal"],
-            "heritage_idea_id": iid,
-            "heritage_source_ids": row["sources"],
-            "heritage_catalog_commit": COMMIT,
-            "heritage_catalog_blob": BLOB,
-            "heritage_catalog_sha256": digest,
-            "heritage_status": "PROPOSED_NOT_IMPLEMENTED",
-            "heritage_priority": row["priority"],
-            "historical_only": True,
-        }
-        if record_candidate(state, budget, direction, item):
+        if cid(item) in state.seen:
+            continue
+        candidate = dict(item, chronosync_sequence=sequence+1)
+        if record_candidate(state, budget, direction, candidate):
             added += 1
+            sequence += 1
+    sync = seal(state, items)
     state.receipt("HERITAGE_SCOUT_R31", {
         "catalog_commit": COMMIT, "catalog_blob": BLOB, "catalog_sha256": digest,
-        "ideas_validated": len(ideas), "new_candidates": added,
+        "ideas_validated": len(ideas), "new_candidates": added, "chronosync": sync,
         "historical_only": True, "proof_authority_delta": 0,
         "runtime_authority_delta": 0, "paid_calls": 0,
     })
