@@ -36,6 +36,7 @@ from typing import Any, Iterable
 import requests
 from beetle_shard_store import append as append_ledger, latest_row
 from beetle_chronosync import ChronoConflict
+from beetle_croft_relevance import relevant
 from wolfram_public_sources import FEED_URL, REPO_URL, FEED_MAX_BYTES, REPO_MAX_BYTES, discover, validate_final_url
 from wolfram_mcp_one_shot import CASES as WOLFRAM_MCP_CASES, MCPHold, MCP_CLIENT_REVISION, one_shot
 
@@ -193,7 +194,7 @@ def rowan_domain_scope(direction: dict[str, Any], item: dict[str, Any]) -> bool:
 
 
 def record_candidate(state: State, budget: Budget, direction: dict[str, Any], item: dict[str, Any]) -> bool:
-    if not rowan_domain_scope(direction, item):
+    if not rowan_domain_scope(direction, item) or not relevant(direction, item):
         return False
     iid = item_id(item["source"], item["url"], item.get("title", ""))
     if iid in state.seen:

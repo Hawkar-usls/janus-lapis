@@ -27,6 +27,7 @@ on:
       - "tests/test_beetle_essence_core_binding.py"
       - "tools/beetle_context_projector.py"
       - "tools/beetle_mirror_router.py"
+      - "tools/beetle_croft_relevance.py"
       - "tools/beetle_memory_receiver.py"
       - "tools/beetle_partial_checkpoint.py"
       - "tools/beetle_git_push.py"
@@ -110,6 +111,7 @@ jobs:
           PYTHONPATH=tools python -m unittest discover -s tests -p 'test_wolfram_numeric_verification.py' -v
           PYTHONPATH=tools python -m unittest discover -s tests -p 'test_beetle_wolfram_v3.py' -v
           python -m unittest discover -s tests -p 'test_beetle_normal_routing_gate.py' -v
+          python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v
 
       - name: Ask Demiurge for current attention and build mirrored schedule
         run: |
@@ -309,6 +311,7 @@ jobs:
           python lapis/tools/beetle_mirror_router.py \
             --state-dir beetle-memory/data/beetle-state \
             --effective-config lapis/runtime/effective_directions.json \
+            --base-config lapis/data/beetle/directions.json \
             | tee beetle-memory/data/beetle-state/last_routing_console.json
 
       - name: Observe persisted receiver ACKs and delivery lag

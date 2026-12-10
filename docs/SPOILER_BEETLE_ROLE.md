@@ -49,6 +49,33 @@ guards apply to the queue and health files too; overflow fails closed rather
 than truncating a backlog. The v1 queue begins at cutover, not at an invented
 sequence for historical pre-v1 snapshots.
 
+The normal router uses the enabled base directions' current destinations for
+rotated-out lanes, not destinations stored in old context rows. Selected
+lanes can further restrict those destinations; ad-hoc lanes retain the
+scheduler's allowlist and are routable only while selected. Its durable
+`route_cursor.json` scans bounded windows of the append-only context ledger,
+revisiting a window until its currently eligible unsent contexts have been
+selected. It then cycles through the ledger again so later target changes can
+take effect. Selection prioritizes unsent contexts within the per-repository
+cap; the existing ACK backpressure gate still controls packet creation.
+CROFT contexts must also contain a domain-specific relevance anchor. This is
+only a noise filter, not a historical-evidence or authenticity check.
+
+### Candidate learning material (review required)
+
+In [producer run 48653963769](https://github.com/Hawkar-usls/janus-lapis/actions/runs/48653963769)
+the ACK gate held routing after projection. In
+[run 48654409032](https://github.com/Hawkar-usls/janus-lapis/actions/runs/48654409032)
+the gate allowed routing, but DEMIURGE sequence 111, batch
+`a558c947258ceef1d3ff`, had 48 items and no CROFT contexts. The actual
+DEMIURGE inbox ACK and runtime processing context observed during this review
+both ended at sequence 110 (`bcd63a74706f9809439d`); they do not establish
+receipt or runtime processing of sequence 111. The regression fixtures model
+hold, rotation, bounded recovery, revocation and replay; they are synthetic,
+not historical evidence. This bug/fix/test delta is a **candidate** for the
+original AUTODIDACT's independent evidence review, not a training admission,
+weight change, proof, or claim of post-fix live delivery.
+
 ## Durability and recovery
 
 The formerly monolithic `candidates.jsonl`, `contexts.jsonl`, and
@@ -77,6 +104,7 @@ byte-for-byte verified `tools/beetle_shard_store.py` mechanism.
 ```bash
 python -m unittest discover -s tests -p 'test_beetle_shard_store.py' -v
 python -m unittest discover -s tests -p 'test_beetle_delivery.py' -v
+python -m unittest discover -s tests -p 'test_beetle_pending_routing.py' -v
 python tools/beetle_shard_store.py migrate --state-dir /path/to/state
 python tools/beetle_shard_store.py seal --state-dir /path/to/state
 ```

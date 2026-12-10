@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 import argparse, datetime as dt, hashlib, json, pathlib, re
-from collections import deque
 from typing import Any
-from beetle_shard_store import iter_lines
+from beetle_shard_store import ledger_paths
+from beetle_croft_relevance import relevant
 
 LENSES=("FORWARD","REVERSE","COUNTEREVIDENCE","CONTROL")
 MAX_BATCH_BYTES=4_000_000  # Must agree with every Beetle memory receiver.
@@ -136,38 +136,97 @@ def to_item(c:dict[str,Any],repo:str)->dict[str,Any]:
         any(isinstance(c.get(k),list) and len(c[k])>32 for k in ('tags','context_keyword_hits')),
     ])
     return item
-def compact(items:list[dict[str,Any]],limit:int)->list[dict[str,Any]]:
-    # Stable rank: scientific relevance score first, then context id.
-    ranked=sorted(items,key=lambda x:(float(x.get('score') or 0),str(x.get('context_id') or '')),reverse=True)
+def compact(items:list[dict[str,Any]],limit:int,seen:dict|None=None,repo:str='')->list[dict[str,Any]]:
+    seen=seen or {}
     quota=max(1,limit//len(LENSES)); chosen=[]; ids=set()
-    for lens in LENSES:
-        lane=[x for x in ranked if x.get('mirror_lens')==lens]
-        for x in lane[:quota]:
+    for pending in (True,False):
+        ranked=sorted((x for x in items if (f"{x.get('context_id')}|{repo}" not in seen)==pending),
+                      key=lambda x:(float(x.get('score') or 0),str(x.get('context_id') or '')),reverse=True)
+        for lens in LENSES:
+            lane=[x for x in ranked if x.get('mirror_lens')==lens]
+            for x in lane[:quota]:
+                if len(chosen)>=limit: break
+                cid=x.get('context_id')
+                if cid not in ids: chosen.append(x); ids.add(cid)
+        for x in ranked:
+            if len(chosen)>=limit: break
             cid=x.get('context_id')
             if cid not in ids: chosen.append(x); ids.add(cid)
-    for x in ranked:
-        if len(chosen)>=limit: break
-        cid=x.get('context_id')
-        if cid not in ids: chosen.append(x); ids.add(cid)
     return chosen[:limit]
+
+def read_window(root:pathlib.Path,limit:int,cursor:dict)->tuple[list[dict],dict]:
+    paths=ledger_paths(root,'contexts')
+    if not paths: return [],{}
+    name=cursor.get('file',paths[0].name); offset=cursor.get('offset',0)
+    names=[p.name for p in paths]
+    # Legacy-to-shards migration restarts the scan; route_seen makes replay safe.
+    if name not in names:
+        if name != 'contexts.jsonl': raise ValueError('invalid routing cursor file')
+        name=names[0]; offset=0
+    if type(offset) is not int or offset<0: raise ValueError('invalid routing cursor offset')
+    index=names.index(name); rows=[]; visited=0
+    while visited<len(paths) and len(rows)<limit:
+        path=paths[index]
+        with path.open('rb') as f:
+            if offset>path.stat().st_size: raise ValueError('routing cursor beyond ledger')
+            f.seek(offset)
+            while len(rows)<limit:
+                line=f.readline()
+                if not line: break
+                offset=f.tell()
+                try:
+                    row=json.loads(line)
+                    rows.append(row if isinstance(row,dict) else {})
+                except (ValueError,UnicodeDecodeError):
+                    rows.append({})
+        if len(rows)>=limit: break
+        index=(index+1)%len(paths); offset=0; visited+=1
+    return rows,{'file':paths[index].name,'offset':offset}
+
+def route_map(effective:dict,base:dict|None)->dict:
+    active={d['id']:d for d in effective.get('directions',[]) if 'id' in d}
+    if base is None:
+        return {k:d.get('target_repositories',[]) for k,d in active.items() if d.get('enabled',True)}
+    bases={d['id']:d for d in base.get('directions',[]) if 'id' in d}
+    routes={}
+    for did,d in bases.items():
+        if not d.get('enabled',True): continue
+        for lens in d.get('mirror_lenses',base.get('default_mirror_lenses',['FORWARD'])):
+            lane=f'{did}::{lens}'; selected=active.get(lane)
+            if selected is not None and not selected.get('enabled',True): continue
+            targets=d.get('target_repositories',[])
+            if selected is not None:
+                targets=[r for r in targets if r in selected.get('target_repositories',[])]
+            routes[lane]=targets
+        selected=active.get(did)
+        if selected is None:
+            routes[did]=d.get('target_repositories',[])
+        elif selected.get('enabled',True):
+            routes[did]=[r for r in d.get('target_repositories',[]) if r in selected.get('target_repositories',[])]
+    for lane,d in active.items():
+        did=lane.split('::',1)[0]
+        if did not in bases and d.get('base_direction_id',did)==did and d.get('enabled',True):
+            routes[lane]=d.get('target_repositories',[])
+    return routes
+
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--state-dir',required=True); ap.add_argument('--effective-config',required=True); ap.add_argument('--max-contexts',type=int,default=1200); ap.add_argument('--max-items-per-repo',type=int,default=48); a=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--state-dir',required=True); ap.add_argument('--effective-config',required=True); ap.add_argument('--base-config'); ap.add_argument('--max-contexts',type=int,default=1200); ap.add_argument('--max-items-per-repo',type=int,default=48); a=ap.parse_args()
+    if a.max_contexts<1 or a.max_items_per_repo<1: ap.error('limits must be positive')
     root=pathlib.Path(a.state_dir); cfg=load_json(pathlib.Path(a.effective_config),{})
-    routes={d['id']:d.get('target_repositories',[]) for d in cfg.get('directions',[])}
+    base=load_json(pathlib.Path(a.base_config),{}) if a.base_config else None
+    routes=route_map(cfg,base)
     seen_path=root/'route_seen.json'; seen=load_json(seen_path,{})
-    rows=deque(maxlen=a.max_contexts)
-    for line in iter_lines(root,'contexts'):
-        if line.strip():
-            try: rows.append(json.loads(line))
-            except Exception: pass
+    cursor_path=root/'route_cursor.json'
+    cursor=load_json(cursor_path,{})
+    rows,next_cursor=read_window(root,a.max_contexts,cursor)
     eligible:dict[str,list[dict[str,Any]]]={}
     for c in rows:
         did=c.get('direction_id'); cid=c.get('candidate_id'); ctx=c.get('context_id')
-        if not did or not cid or not ctx or did not in routes: continue
+        if not did or not cid or not ctx or did not in routes or not relevant({'id':did},c): continue
         for repo in routes[did]: eligible.setdefault(repo,[]).append(to_item(c,repo))
     summary={'schema':'janus.beetle.mirror_router.run.v3','at':now(),'repositories':{},'total_snapshot_items':0,'total_newly_selected_contexts':0,'input':'contexts.parts/','snapshot_cap_per_repo':a.max_items_per_repo}
     for repo,items in sorted(eligible.items()):
-        selected=compact(items,a.max_items_per_repo)
+        selected=compact(items,a.max_items_per_repo,seen,repo)
         d=root/'mirrors'/safe_repo(repo)
         sent=queue_snapshot(d,repo,selected,a.max_items_per_repo,summary['at'])
         payload,sequence=sent[-1]
@@ -185,5 +244,6 @@ def main():
             'fragment_count':len(sent),'snapshot_items':len(selected),
             'newly_selected_contexts':new_count,'lens_counts':lens_counts,'eligible_contexts':len(items)}
         summary['total_snapshot_items']+=len(selected); summary['total_newly_selected_contexts']+=new_count
-    atomic(seen_path,seen); atomic(root/'latest_routing.json',summary); print(json.dumps(summary,ensure_ascii=False)); return 0
+    pending=any(f"{x['context_id']}|{repo}" not in seen for repo,items in eligible.items() for x in items)
+    atomic(seen_path,seen); atomic(cursor_path,cursor if pending else next_cursor); atomic(root/'latest_routing.json',summary); print(json.dumps(summary,ensure_ascii=False)); return 0
 if __name__=='__main__': raise SystemExit(main())

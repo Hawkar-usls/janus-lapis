@@ -4,6 +4,7 @@ import argparse, hashlib, json, pathlib
 from collections import deque
 from typing import Any
 from beetle_shard_store import append as append_ledger, iter_lines
+from beetle_croft_relevance import relevant
 
 def canon(obj: Any)->bytes: return json.dumps(obj,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
 def hid(*parts: str)->str: return hashlib.sha256('\n'.join(parts).encode()).hexdigest()[:24]
@@ -37,6 +38,7 @@ def main():
         if not cid: continue
         for d in cfg.get('directions',[]):
             if not d.get('enabled',True): continue
+            if not relevant(d,c): continue
             heritage = c.get('source') == 'janus_heritage_catalog'
             heritage_lane = d.get('base_direction_id', d['id'].split('::',1)[0]) == 'heritage_temporal_archaeology'
             # Historical proposals must never be reinterpreted as independent
