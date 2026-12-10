@@ -55,9 +55,11 @@ lanes can further restrict those destinations; ad-hoc lanes retain the
 scheduler's allowlist and are routable only while selected. Its durable
 `route_cursor.json` scans bounded windows of the append-only context ledger,
 revisiting a window until its currently eligible unsent contexts have been
-selected. It then cycles through the ledger again so later target changes can
-take effect. Selection prioritizes unsent contexts within the per-repository
-cap; the existing ACK backpressure gate still controls packet creation.
+selected. A fixed end-of-cycle boundary ensures continuous appends cannot
+prevent a revisit for later target changes. Selection prioritizes unsent
+contexts within the per-repository cap; a window with no new selections
+creates no packet, and the existing queue handles delivery replay. The ACK
+backpressure gate still controls packet creation.
 CROFT contexts must also contain a domain-specific relevance anchor. This is
 only a noise filter, not a historical-evidence or authenticity check.
 

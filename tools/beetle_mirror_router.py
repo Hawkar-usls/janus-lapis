@@ -162,26 +162,38 @@ def read_window(root:pathlib.Path,limit:int,cursor:dict)->tuple[list[dict],dict]
     # Legacy-to-shards migration restarts the scan; route_seen makes replay safe.
     if name not in names:
         if name != 'contexts.jsonl': raise ValueError('invalid routing cursor file')
-        name=names[0]; offset=0
+        name=names[0]; offset=0; cursor={}
     if type(offset) is not int or offset<0: raise ValueError('invalid routing cursor offset')
-    index=names.index(name); rows=[]; visited=0
-    while visited<len(paths) and len(rows)<limit:
+    end_name=cursor.get('end_file',names[-1]); end_offset=cursor.get('end_offset',paths[-1].stat().st_size)
+    if end_name not in names or type(end_offset) is not int or end_offset<0:
+        raise ValueError('invalid routing cursor boundary')
+    index=names.index(name); end_index=names.index(end_name); rows=[]
+    if index>end_index or end_offset>paths[end_index].stat().st_size:
+        raise ValueError('routing cursor boundary beyond ledger')
+    while index<=end_index and len(rows)<limit:
         path=paths[index]
         with path.open('rb') as f:
-            if offset>path.stat().st_size: raise ValueError('routing cursor beyond ledger')
+            end=end_offset if index==end_index else path.stat().st_size
+            if offset>end: raise ValueError('routing cursor beyond ledger')
             f.seek(offset)
-            while len(rows)<limit:
+            while len(rows)<limit and f.tell()<end:
                 line=f.readline()
                 if not line: break
                 offset=f.tell()
+                if offset>end: raise ValueError('routing cursor boundary inside record')
                 try:
                     row=json.loads(line)
                     rows.append(row if isinstance(row,dict) else {})
                 except (ValueError,UnicodeDecodeError):
                     rows.append({})
-        if len(rows)>=limit: break
-        index=(index+1)%len(paths); offset=0; visited+=1
-    return rows,{'file':paths[index].name,'offset':offset}
+        if offset==end:
+            index+=1; offset=0
+        elif len(rows)>=limit:
+            break
+        else:
+            raise ValueError('routing cursor could not read ledger')
+    if index>end_index: return rows,{}
+    return rows,{'file':paths[index].name,'offset':offset,'end_file':end_name,'end_offset':end_offset}
 
 def route_map(effective:dict,base:dict|None)->dict:
     active={d['id']:d for d in effective.get('directions',[]) if 'id' in d}
@@ -226,6 +238,7 @@ def main():
         for repo in routes[did]: eligible.setdefault(repo,[]).append(to_item(c,repo))
     summary={'schema':'janus.beetle.mirror_router.run.v3','at':now(),'repositories':{},'total_snapshot_items':0,'total_newly_selected_contexts':0,'input':'contexts.parts/','snapshot_cap_per_repo':a.max_items_per_repo}
     for repo,items in sorted(eligible.items()):
+        if not any(f"{x['context_id']}|{repo}" not in seen for x in items): continue
         selected=compact(items,a.max_items_per_repo,seen,repo)
         d=root/'mirrors'/safe_repo(repo)
         sent=queue_snapshot(d,repo,selected,a.max_items_per_repo,summary['at'])

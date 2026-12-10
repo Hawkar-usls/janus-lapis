@@ -12,6 +12,7 @@ sys.path.insert(0, str(TOOLS))
 from beetle_croft_relevance import relevant
 from beetle_mirror_router import compact
 from beetle_producer_routing_gate import evaluate
+from beetle_shard_store import migrate
 from datetime import datetime, timezone
 
 CROFT = 'croft_bubastis_house_of_secrets'
@@ -74,6 +75,7 @@ class PendingRouting(unittest.TestCase):
         for _ in range(205):
             self.route(limit=6, cap=2)
         self.assertEqual(len(self.seen()), before)
+        self.assertEqual(json.loads(queue.read_text()), data)
 
     def test_revocation_target_changes_and_current_lane_restriction(self):
         self.rows([self.row(1)])
@@ -105,6 +107,37 @@ class PendingRouting(unittest.TestCase):
         self.route()
         self.assertNotIn('context-1|' + REPO, self.seen())
         self.assertIn('context-2|' + REPO, self.seen())
+
+    def test_appends_do_not_prevent_revisiting_changed_targets(self):
+        self.rows([self.row(i) for i in range(4)])
+        self.route(limit=1)
+        self.base['directions'][0]['target_repositories'] = ['example/new']
+        self.write_configs()
+        for i in range(8):
+            with (self.root / 'contexts.jsonl').open('a') as f:
+                f.write(json.dumps(self.row('appended-' + str(i))) + '\n')
+            self.route(limit=1)
+        self.assertIn('context-0|example/new', self.seen())
+
+    def test_cursor_survives_legacy_migration(self):
+        self.rows([self.row(i) for i in range(3)])
+        self.route(limit=1)
+        migrate(self.root, 'contexts', limit=1024)
+        for _ in range(5): self.route(limit=1)
+        self.assertEqual(len(self.seen()), 3)
+
+    def test_projector_rejects_mirror_noise(self):
+        candidate = {'candidate_id': 'synthetic', 'title': 'Independent validation benchmark',
+                     'summary': 'Unrelated control experiment', 'tags': []}
+        (self.root / 'candidates.jsonl').write_text(json.dumps(candidate) + '\n')
+        self.effective['directions'] = [{'id': CROFT + '::CONTROL',
+            'base_direction_id': CROFT, 'mirror_lens': 'CONTROL',
+            'keywords': ['control'], 'target_repositories': [REPO]}]
+        self.write_configs()
+        result = subprocess.run([sys.executable, str(TOOLS / 'beetle_context_projector.py'),
+            '--state-dir', str(self.root), '--effective-config', str(self.root / 'effective.json')],
+            capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(result.stdout)['new_contexts'], 0)
 
 
 if __name__ == '__main__':
