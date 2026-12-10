@@ -12,7 +12,9 @@ import copy
 import datetime as dt
 import hashlib
 import json
+import os
 import re
+import urllib.parse
 import urllib.error
 import urllib.request
 
@@ -43,12 +45,34 @@ RECEIPT_PATH = re.compile(
     r'state/habitat_cloud_home/receipts/([0-9]{8})-([1-9][0-9]*)-([1-9][0-9]*)\.json\Z')
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise urllib.error.HTTPError(req.full_url, code, "redirect forbidden", headers, fp)
+
+
+def telemetry_request(url: str):
+    u = urllib.parse.urlsplit(url)
+    if u.scheme != 'https' or u.username or u.password or u.port is not None or u.fragment:
+        raise ValueError('untrusted telemetry URL')
+    headers = {'User-Agent': 'JANUS-Beetle-HOME-SLO/1',
+               'Accept': 'application/vnd.github+json'}
+    if u.netloc == 'api.github.com':
+        if not (u.path == '/repos/Hawkar-usls/Janus_Genesis/commits' or
+                re.fullmatch(r'/repos/Hawkar-usls/Janus_Genesis/compare/[0-9a-f]{40}\.\.\.[0-9a-f]{40}', u.path) or
+                u.path == f'/repos/Hawkar-usls/janus-lapis/issues/{ISSUE_NUMBER}'):
+            raise ValueError('untrusted telemetry API scope')
+        token = os.environ.get('GH_TOKEN')
+        if token:
+            headers['Authorization'] = 'Bearer ' + token
+    elif u.netloc != 'raw.githubusercontent.com':
+        raise ValueError('untrusted telemetry host')
+    return urllib.request.Request(url, headers=headers)
+
+
 def fetch_json(url: str, max_bytes: int = 500_000):
-    request = urllib.request.Request(url, headers={
-        'User-Agent': 'JANUS-Beetle-HOME-SLO/1',
-        'Accept': 'application/vnd.github+json',
-    })
-    with urllib.request.urlopen(request, timeout=20) as response:
+    request = telemetry_request(url)
+    # Do not forward credentials to redirects, and do not silently retry.
+    with urllib.request.build_opener(NoRedirect()).open(request, timeout=20) as response:
         raw = response.read(max_bytes + 1)
     if len(raw) > max_bytes:
         raise ValueError('telemetry payload exceeds limit')
@@ -421,7 +445,9 @@ def main(now: dt.datetime | None = None) -> int:
     except (OSError, ValueError, TypeError, KeyError, json.JSONDecodeError) as exc:
         # A transport error cannot establish a delivery failure; flag separately.
         print(json.dumps({'schema': 'janus.beetle_home_watchdog.v1', 'status': 'UNKNOWN',
-                          'reason': type(exc).__name__, 'scientific_authority_delta': 0}))
+                          'reason': type(exc).__name__,
+                          'http_status': exc.code if isinstance(exc, urllib.error.HTTPError) else None,
+                          'scientific_authority_delta': 0}))
         print(f'::error::JANUS Beetle/HOME telemetry UNKNOWN: {type(exc).__name__}')
         return 2
     print(json.dumps(result, sort_keys=True))
