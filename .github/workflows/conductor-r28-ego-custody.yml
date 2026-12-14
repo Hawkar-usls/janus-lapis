@@ -1,0 +1,83 @@
+name: CONDUCTOR original EGO and AUTODIDACT custody
+on:
+  pull_request:
+    paths:
+      - 'research/conductor/r28_ego_custody.py'
+      - '.github/workflows/conductor-r28-ego-custody.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - mode: b
+            run: '48367822088'
+            head: ac938dfb905f7122dab62e5ca08829f48e74a03e
+            train: r28-g5-lapis-48367822088
+            exam: r28-exam-48367822088
+          - mode: c
+            run: '48372936881'
+            head: b3d099c3176957782116c7e880516704412572f1
+            train: r28c-g5c-lapis-48372936881
+            exam: r28c-exam-48372936881
+    steps:
+      - name: Require source completion and exact head (HOLD otherwise)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN: ${{ matrix.run }}
+          SOURCE_HEAD: ${{ matrix.head }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" | jq -e --arg h "$SOURCE_HEAD" '.head_sha==$h and .status=="completed"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/jobs" | jq -e 'any(.jobs[]; .name=="train" and .conclusion=="success") and any(.jobs[]; .name=="exam" and (.conclusion=="success" or .conclusion=="failure"))'
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/-Terminal-for-Janus
+          ref: c6174ee45e6d113aca3b413c661047738ffdfa79
+          path: autodidact
+          sparse-checkout: tools/janus_autodidact_method_memory.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 0c774fa8ae44a30790f15df900ff7ccd9fb78f21
+          path: ego
+          sparse-checkout: research/ego
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run original EGO regression tests
+        working-directory: ego/research/ego
+        run: python -m unittest test_critic test_incorruptible
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.train }}
+          path: source-train
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ matrix.run }}
+          name: ${{ matrix.exam }}
+          path: source-exam
+      - name: Recompute paired metrics and run original organ code
+        run: python research/conductor/r28_ego_custody.py ${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conductor-ego-audit-${{ matrix.mode }}-${{ github.run_id }}
+          path: audit.json
+          retention-days: 30
+          if-no-files-found: error
