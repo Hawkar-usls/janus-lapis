@@ -92,16 +92,18 @@ class BeetleShardedStorageTest(unittest.TestCase):
                      "tags": ["research"], "source": "arxiv", "url": "https://arxiv.org/abs/test"}
         append(self.root, "candidates", candidate)
         cfg = self.root / "directions.json"
-        cfg.write_text(json.dumps({"directions": [{"id": lens.lower(), "enabled": True, "keywords": ["inverse"],
+        config = {"directions": [{"id": lens.lower(), "enabled": True, "keywords": ["inverse"],
                    "priority_keywords": [], "min_score": 1, "mirror_lens": lens,
                    "target_repositories": ["Hawkar-usls/Janus_Genesis"]}
-                   for lens in ("FORWARD", "REVERSE", "COUNTEREVIDENCE", "CONTROL")]}, indent=2), encoding="utf-8")
+                   for lens in ("FORWARD", "REVERSE", "COUNTEREVIDENCE", "CONTROL")]}
+        cfg.write_text(json.dumps(config, indent=2), encoding="utf-8")
         project = subprocess.run([sys.executable, str(TOOLS / "beetle_context_projector.py"),
                     "--state-dir", str(self.root), "--effective-config", str(cfg)], capture_output=True, text=True)
         self.assertEqual(project.returncode, 0, project.stderr)
         self.assertEqual(json.loads(project.stdout)["new_contexts"], 4)
         route = subprocess.run([sys.executable, str(TOOLS / "beetle_mirror_router.py"),
-                    "--state-dir", str(self.root), "--effective-config", str(cfg)], capture_output=True, text=True)
+                    "--state-dir", str(self.root), "--effective-config", str(cfg),
+                    "--base-config", str(cfg)], capture_output=True, text=True)
         self.assertEqual(route.returncode, 0, route.stderr)
         path = self.root / "mirrors" / "Hawkar-usls__Janus_Genesis" / "latest.json"
         packet = json.loads(path.read_text(encoding="utf-8"))

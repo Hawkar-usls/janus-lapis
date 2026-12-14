@@ -193,13 +193,16 @@ def append(root: Path, name: str, row: dict[str, Any], limit: int = PART_BYTES) 
         os.fsync(stream.fileno())
 
 
-def iter_lines(root: Path, name: str) -> Iterator[str]:
+def ledger_paths(root: Path, name: str) -> list[Path]:
     legacy = _legacy(root, name)
     files = _files(root, name)
     if legacy.exists() and files:
         raise ValueError(f"ambiguous legacy + shards state: {name}")
-    paths = files if files else [legacy] if legacy.exists() else []
-    for path in paths:
+    return files if files else [legacy] if legacy.exists() else []
+
+
+def iter_lines(root: Path, name: str) -> Iterator[str]:
+    for path in ledger_paths(root, name):
         with path.open("r", encoding="utf-8") as stream:
             yield from stream
 
