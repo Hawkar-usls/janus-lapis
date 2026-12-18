@@ -1,621 +1,9 @@
 {
-  "batch_id": "54a253bb41d824dd8286",
+  "batch_id": "869dd469f569ba3bddf3",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "a2d3a7990c4e0fce88a5f1f8",
-      "context_id": "beb4c4f16c4b838101b87d1c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "f209e11e68e6f0c1a03311c31224657007584159197411ef3baed546319fa2e3",
-      "source_published": "2026-12-16T11:21:24Z",
-      "source_updated": "2026-12-16T11:21:24Z",
-      "summary": "Multi-agent LLM systems are a promising interface for automated machine learning engineering (MLE), yet simply adding more agents does not yield stronger search: shared scalar rewards collapse proposal diversity prematurely, and credit that accrues only to the final submitter encourages information hoarding. Existing frameworks mitigate these failures from the agent side---designing workflows, communication topologies, or orchestration policies that prescribe how agents should act. We pursue a complementary, system-side direction: rather than evolving individual agents, we evolve the rules of the environment in which they act. We instantiate this principle in AMMA (Auto Mechanism-Driven Multi-Agent MLE), a framework that treats mechanism rules as a search object that evolves across rounds. Drawing on primitives from mechanism design, information design, and dynamic mechanism design, AMMA defines coordination through five coupled rule facets---proposal, allocation, reward, information disclosure, and contribution attribution. Each round's rules are committed before Workers act; real code execution and a private audit set then produce verifiable feedback that may update only the next round's rules, while the final test set remains untouched throughout search. On KuaiRec and MLE-Bench-Lite, budget-aligned comparisons attribute consistent gains in ranking, diversity, sharing efficiency, and scaling to the mechanism layer, without which performance degrades as Workers increase. Evolvable mechanism rules induce collective search, complementing agent-side evolution for multi-agent MLE.",
-      "tags": [
-        "cs.MA",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE",
-      "url": "https://arxiv.org/abs/2612.28492v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "c899789f385b1041789b7e3d",
-      "context_id": "669c9443c9e5b86681385fd7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "consensus"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "cb41859686bad5e544698e39fc8d320e4f8eff2bd05febac03078db70a98c0e4",
-      "source_published": "2026-12-17T18:59:57Z",
-      "source_updated": "2026-12-17T18:59:57Z",
-      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "url": "https://arxiv.org/abs/2612.29446v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "e500e1b9da10fc91bd9dc254",
-      "context_id": "556cad468d5e2241ecbb875d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "consensus"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "050ac2903e088a588185c97b9ebb9ac78361e80340f791b9cca856083e566498",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "Disclaimer (unverified AI-generated preprint). This preprint was generated by AI models, as an exercise during my research on Consensus-Gated Lateral Prompting ( doi:10.48550/arXiv.2612.17067 ; also on Zenodo, doi:10.5281/zenodo.25061495 ). I commissioned and deposited it on Zenodo, but I have not checked the proofs, and I make no claim that they are correct, complete, or new. It is not peer reviewed, will not be submitted to a journal in its current form, and depositing it here is not an endorsement. Words such as \"proof\" or \"certified\" in the title or text describe what the AI pipeline produced, not a verification of mine. I offer it to the community only in case some argument or construction turns out to be a useful starting point: please check any statement yourself before relying on it or citing it. Errata and prior-art notices are welcome. Consolidation note (2026-12-17): This record consolidates seven earlier individual December 2026 Zenodo deposits from the same exploratory experiment (Concept DOIs: 10.5281/zenodo.25110468 , 25249117 , 25250053 , 25262126 , 25262528 , 25262694 , and 25263089 ); it is not a separate new priority claim. All 15 companion verification files (7 Pure Lean 4.36.0 archives, 7 standalone zero-float Python scripts, 1 C++17 Bareiss certifier) plus README_SUPPLEMENT.md are bundled in delta_modular_ip_supplement.zip . We settle coupled small-determinant invariants of &Delta;-modular standard-form integer programs and rational cones via basis-scaled quotient groups, Hermite normal forms, column fusion, exact integer elimination, and Pure Lean 4.36.0 certification. First, without boundedness, we prove &pi; &infin; (3,3) = 2 (3/2 when |det A B | = 2) and &pi; 1 (2,&Delta;) = 3&Delta; &minus; 4 + 1/&Delta; (&Delta; &le; 7), with the complete basis-determinant table P (&Delta;, d ), a &Delta; = 2 d + 2 phase transition, and all 12 reduced equality patterns. Second, we prove the two-row Strong and Weak Hilbert Basis Conjectures for &Delta;/gcd &le; 7, sharpen Kuhlmann–Xu's Strong counterexample to &Delta; = 19, lift sharp three-row Graver bounds, establish strict separation &sigma; feas ( m ,3) &lt; &sigma; opt ( m ,3) ( m &isin; {2,3,4}) while realizing Kuhlmann–Weismantel's transfer remark in totally &Delta;-modular form at m 0 = C(&Delta;&minus;1, 2) + 1, and determine rank-3 Graver norms G 1 (3, D ) = 4 D &minus; 1 (2 &le; D &le; 4). Third, we establish unimodular Hilbert covers (UHC) and the integer Carathéodory property (ICP) for simplicial cones whose dual character subgroup generated by coordinate characters of order &gt; 2 has size at most 28 (in particular all simplicial cones of multiplicity &Delta; &le; 28 via exact C++17 certification—resolving Firla–Ziegler Example 11—and all elementary abelian 2-group cones (Z/2Z) k computer-free), 4D ray- and facet-3-modular cones (sharp dual determinant 54, partially answering Problem 2 of Bruns, Gubeladze, and Trung), and ray-3-modular cones with n &le; d + 1 rays.",
-      "tags": [
-        "Delta-modular integer programming",
-        "proximity bounds",
-        "Hilbert basis",
-        "Graver basis",
-        "integer support",
-        "unimodular Hilbert cover",
-        "integer Caratheodory property",
-        "Lean 4",
-        "AI-assisted mathematics"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Small-Determinant Structure of Delta-Modular Integer Programs: Unconditional Proximity, Hilbert and Graver Bases, Support Separation, and Unimodular Hilbert Covers",
-      "url": "https://zenodo.org/records/25343060"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "397ddcdbb15208a295ac5a79",
-      "context_id": "542c23eb1c2c6a26ee8dac91",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "consensus"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "cb565356b13de6c64cfd0d31686e2b54e7a0bb6d4c50591cc1ea2b21dc05ce32",
-      "source_published": "2026-12-15",
-      "source_updated": "",
-      "summary": "&nbsp;Climatic suitability of Capsicum pubescens (rocoto) in the Amazonas region of Peru under climate change: code, rasters and tables - Presence records: 59 compiled records; 23 retained after removal of records in the same 90 m cell, 500 m thinning, environmental outliers (|z| &gt; 3.5) and 1 km thinning (Table S2). The coordinates of the records are not included because most correspond to farmers&rsquo; plots; they are available from the corresponding author on reasonable request. - Predictors: WorldClim v2.1 BIO7, BIO10, BIO14 and BIO16 (BIO3 removed, r = 0.84 with BIO10 on background points), baseline 1970&ndash;2000 and CMIP6 projections, resampled bilinearly to 90 m. - Calibration area: 50 km buffer around presences (13,210 km&sup2;); 10 pseudo-absence sets (1:3, &ge; 1 km from presences). - Algorithms: MaxEnt (elapid 1.0.4; linear, hinge and product features; regularization multiplier 1.5; cloglog), Random Forest (scikit-learn 1.9.1; 500 trees; mtry = &radic;p) and SVM (radial kernel; C and &gamma; tuned by inner cross-validation). Python 3.13. - Validation: five spatial blocks (k-means of presence coordinates) &times; 10 pseudo-absence sets = 50 test partitions; random five-fold cross-validation for comparison. - Ensemble: AUC-weighted mean of the three algorithms (weights 0.325, 0.331, 0.343), averaged over the 10 pseudo-absence sets; future consensus = unweighted mean of three GCMs.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Climatic suitability of Capsicum pubescens (rocoto) in the Amazonas region of Peru under climate change: code, rasters and tables",
-      "url": "https://zenodo.org/records/25249458"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "46a1e4b25ff9e0c597ef980b",
-      "context_id": "996db3aabf5b8e3ee31b49c1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "decentralized"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.5417,
-      "source": "zenodo",
-      "source_context_sha256": "987d5b03e19446908d87b4c7f872ba15e09fd02278415a06fbbae961767c0154",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "Data provenance and licensing: The third-party experimental dataset obtained from the public classEx repository retains its original CC BY-SA license and attribution requirements. The original licensing conditions take precedence over the general license assigned to this reproducibility package. The authors' original contributions are distributed under CC BY-SA 4.0. We acknowledge Marcus Giamattei and Johann Graf Lambsdorff, developers of classEx. Giamattei, M., &amp; Lambsdorff, J. G. (2019). classEx &mdash; An online tool for lab-in-the-field experiments with smartphones. Journal of Behavioral and Experimental Finance, 22, 223&ndash;231. https://doi.org/10.1016/j.jbef.2019.04.008 The authors of this reproducibility package do not claim authorship or ownership of the original experimental dataset. Code and data are under anonymous peer review. &nbsp;",
-      "tags": [],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Reproducibility package for decentralized bilateral price formation",
-      "url": "https://zenodo.org/records/25344768"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "a88e61084f20edc83430eb14",
-      "context_id": "c710b742a4ec05fd1dbcf0e6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.2083,
-      "source": "zenodo",
-      "source_context_sha256": "e733d799ee4688058bc74fe02cb54cd3f755144e73b79f3b6f9442891c357bd6",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Let \\(z_r=\\sum_j c_jv_j e^{-irh\\lambda_j}\\) with simple real levels and orthonormal modes in dimension \\(n\\ge2\\), with \\(h&gt;0\\) and \\(\\sigma&gt;0\\). The first-difference matrix \\(D\\) removes \\(u=\\mathbf1/\\sqrt n\\). Castillo, §12.12, question 1 , asks how many noisy samples identify the levels. Under Theorem 12.19 alone aliasing and arbitrarily weak modes preclude a uniform finite budget. Fix a band strictly inside \\((-\\pi,\\pi)\\) for \\(h\\lambda_j\\), positive circular spacing, a total amplitude bound and a positive minimum effective amplitude \\(a\\). With independent centred proper noise of covariance \\(\\sigma^2I\\), the amplitudes are \\(|c_j|\\) directly and \\(|c_j|\\sqrt{1-|u^*v_j|^2}\\) after whitening differences. At fixed dimension, geometry and confidence the sample cost for maximum matched error \\(\\epsilon\\downarrow0\\) is \\(O((\\sigma/(ah\\epsilon))^{2/3})\\), with matching order if a weakest mode has room to move. Three blocks localise the tones and two further blocks refine their phases. Question 4 compares correlation readouts. For \\(L=I\\) or \\(D\\), set \\(x_r=Lz_r\\), \\(\\tau=\\sigma^2\\operatorname{tr}(LL^*)\\) and \\(R=N^{-1}\\sum_{r=0}^{N-1}x_{r+p}x_r^*\\). At lag \\(p&gt;0\\) the mean squared Frobenius error of its noisy analogue is \\[ \\frac{\\tau}{N}\\left[\\tau+\\frac1N\\sum_r(\\|x_r\\|^2+\\|x_{r+p}\\|^2)\\right]. \\] Divide \\(\\|R\\|_F^2\\) by this error. For one nonzero mode, differencing increases this ratio precisely when \\(\\|Dv\\|^2&gt;2(n-1)/n\\). Zero lag requires bias subtraction and third and fourth moments. Direct vectors can reproduce every differenced readout. Question 3 concerns the full shape matrix \\(S(t)=(Dz(t))(Dz(t))^*\\) and its samples \\(S_r=S(rh)\\). Every positive gap between visible modes (\\(c_jDv_j\\ne0\\)) occurs in the continuous-time matrix \\(S(t)\\), even for repeated gaps. With \\(|c_j|\\ge b&gt;0\\), \\(1-|u^*v_j|^2\\ge\\kappa&gt;0\\), minimum spacing at least \\(g_0&gt;0\\) and spectral diameter at most \\(\\pi/(2h)\\), put \\(m=2(1+n(n-1))\\). Assume both the true system and the fitted system satisfy these same margins and each lies within Frobenius error \\(\\eta\\) per observation at samples \\(0,\\ldots,m\\). Their discrepancy is then at most \\(2\\eta\\) per sample. The fit recovers the minimum gap to within \\[ \\frac{\\pi}{h}\\left(\\frac{16\\|D^\\dagger\\|_{\\rm op}^2\\eta}{b^2\\kappa^{3/2}}\\right)^{1/m} \\] when this quantity is below \\(g_0/2\\). Question 2 needs stronger separation for grouping all columns. Assume distinct nonzero ordered gaps, minimum circular spacing \\(\\Delta\\) of all angular tones including zero, angular diameter at most \\(\\pi-\\zeta\\), minimum coefficient norm \\(a\\) in Frobenius norm, sum of norms \\(B\\), and minimum projector separation \\(\\rho\\) between the lines of \\(c_jDv_j\\). Take \\(a,\\rho,\\Delta,\\zeta&gt;0\\) and \\(0&lt;\\delta&lt;1\\). Include zero as one tone, giving \\(k=1+n(n-1)\\). For independent centred matrix errors of second Frobenius moment at most \\(V\\) plus deterministic errors bounded by \\(e\\), put \\(M=\\lfloor N/4\\rfloor\\ge128\\), \\(L=\\lfloor M/64\\rfloor\\). Require \\[ 48M(256V/(Ma^2))^2\\le\\delta/2,\\quad 4\\pi B/(M\\Delta)+e\\le a/16,\\quad 4\\pi/M&lt;\\Delta/8 . \\] With \\(E=\\sqrt{4kV/(\\delta L)}+4\\pi B/(L\\Delta)+e\\le a/16\\), require \\(E/(0.98a-E)&lt;\\rho/4\\) and \\(r=6E/(aL)&lt;\\min(\\zeta,\\Delta/3)\\). After block refinement and removal of zero, joining leading left projectors within \\(\\rho/2\\) recovers the groups and gives spectral error at most \\(r/h\\) modulo translation with probability at least \\(1-\\delta\\). Shape survives arbitrary per-sample phase rotations that can erase fixed-lag phase correlations. Relative sample times remain necessary. For question 5 and Theorem 12.12(c) , assume all \\(n\\) modes are visible with separated labelled atoms. Normalise \\(D^\\dagger Dv_j\\) to \\(w_j\\) and set \\(G_{jk}=|w_j^*w_k|^2\\). The real scaling problem \\(\\sum x_jw_jw_j^*=I-uu^*\\) is injective precisely when at least three \\(u^*v_j\\) are nonzero. Under this injectivity condition its exact inverse norm for perturbations in the rang",
-      "tags": [
-        "spectral recovery",
-        "matrix-valued signals",
-        "frequency estimation",
-        "conditioning"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Visibility and stability in spectral reconstruction from linkage data",
-      "url": "https://zenodo.org/records/25363275"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "41923d4e3ec30fb66a2906df",
-      "context_id": "00e11856d1a745afb943559d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.2083,
-      "source": "arxiv",
-      "source_context_sha256": "08e4eee95597f778e6da04ae6c205eddd87033f1301f534f343164b1158e91c3",
-      "source_published": "2026-12-16T23:04:42Z",
-      "source_updated": "2026-12-16T23:04:42Z",
-      "summary": "Recovering spatially varying pool fractions and exchange rates from finitely sampled chemical exchange saturation transfer (CEST) Z-spectra is a nonlinear parameter-identification problem with coupled and repeatedly evaluated Bloch-McConnell (BM) dynamics. We formulate this problem using an implicit neural representation (INR) of the unknown parameter field and a differentiable BM forward map. The coordinate network provides a shared spatial parameterization, while spectral fidelity and frequency-derivative terms define the data discrepancy. For the stiff, radio-frequency-driven forward system, we compare different differentiable solvers, with Radau IIA providing the best overall performance among those considered. A contractivity analysis of the underlying dynamics validates the empirical evidence, explaining that the forward stability of the numerical solver is fundamental for an efficient reconstruction of the desired parameter fields. We numerically investigate both the forward discretization and the parameter-recovery inverse problems. Our proposed framework achieves prescribed accuracy on substantially coarser temporal grids than previously considered approaches across various forcing settings, establishing it as an efficient pathway for the inverse problem of BM quantification.",
-      "tags": [
-        "cs.LG",
-        "math.NA"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Solving the Inverse Problem for the Bloch--McConnell Equations in Quantitative CEST MRI",
-      "url": "https://arxiv.org/abs/2612.27629v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f9f7b1ef2a2cd8b799626a20",
-      "context_id": "541d15b131d551d1399171e2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "identifiability",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.2083,
-      "source": "arxiv",
-      "source_context_sha256": "05dd89f2e501bca9e904ec303f51adf90072cd0144c59591bbfc90cb0433f7be",
-      "source_published": "2026-12-16T20:53:02Z",
-      "source_updated": "2026-12-16T20:53:02Z",
-      "summary": "We develop an ancilla-assisted optomechanical framework for the complete reconstruction of a general central commutation algebra of mechanical phase-space observables. Controlled sequences of pulsed optomechanical interactions encode projected mechanical commutators into nonlinear Kerr-like optical phases that are independent of the initial mechanical state in the ideal impulsive regime. We establish a identifiability criterion and demonstrate that conventional position-dependent interactions remain insufficient for complete reconstruction, even when unequal-time commutators are accessible. To overcome this limitation, we construct a momentum-sensitive effective optomechanical Hamiltonian motivated by the moving-boundary formulation of multimode radiation pressure. Simultaneous excitation of two optical supermodes enables the realization of four linearly independent phase-space interaction directions. The reconstruction is independent of the particular optical detection mechanism, with mode-resolved Stokes-like measurements presented as an experimental realization. Explicit analytical expressions are obtained for all six independent components of the commutation matrix of a four dimensional phase-space. Subject to the realization and independent calibration of the effective interaction Hamiltonian, the proposed framework provides an operational route towards investigating departures from canonical phase-space commutation relations.",
-      "tags": [
-        "quant-ph",
-        "math-ph",
-        "physics.optics"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Optomechanical reconstruction of phase-space commutation algebras",
-      "url": "https://arxiv.org/abs/2612.27522v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "4f693a154c8d2903e1a48b90",
-      "context_id": "0fd11022896c74ca6871ed22",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "bidirectional",
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.125,
-      "source": "arxiv",
-      "source_context_sha256": "07849cbc37b2b79cfcb6ad59ec67442188caa65f4b0269361d6df2b7d37b98a4",
-      "source_published": "2026-12-17T06:40:49Z",
-      "source_updated": "2026-12-17T06:40:49Z",
-      "summary": "Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained video and motion generators interact, without jointly retraining them. To this end, we propose Visuomotor Bridges (VMBs), a bidirectional conditioning mechanism that connects frozen generators through joint attention, allowing either modality to serve as a condition or generation target while mutually exchanging information. Furthermore, VMB exploits temporal correspondence through Temporally Local Grouped (TLG) Attention, improving both performance and computational efficiency. By keeping both generators frozen, SeeMo preserves their pretrained generative priors and retains their original conditioning capabilities, enabling flexible inference pipelines such as text-guided motion reconstruction without additional training. Extensive experiments show that SeeMo achieves 6.6% lower PA-MPJPE than the strongest GT camera conditioned baseline without requiring camera trajectories, while reducing motion conditioned video FVD by 28.9% compared with EgoControl.",
-      "tags": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "See as I Move, Move as I See: World Modeling with Human Motion",
-      "url": "https://arxiv.org/abs/2612.28024v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f933bae4257d0d91d7b60a41",
-      "context_id": "ea10f803402f262cea3cfa54",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "identifiability",
-        "inverse"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9167,
-      "source": "zenodo",
-      "source_context_sha256": "2f1bbfa62b1e955c6a27d855c9075924c58aaf91267cef19ceaff78d41f41a53",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "In Nosa and Sosa's fair tournament model, §2.2 and the question before §3 , draw \\(M=1+\\operatorname{Pois}(\\theta)\\), \\(\\theta&gt;0\\), and one independent fair result per unordered pair. Given \\(M=m\\) and win counts \\(D_i\\), assign subjects independently with probabilities \\(p_i=1/m+\\omega(2D_i-m+1)/m^2\\), \\(0\\le\\omega\\le1\\). Equal labels form blocks. Three subjects are necessary and sufficient for identification from the partition law . The pair and triple collision probabilities are expectations over \\(M\\) of \\[ A_m=1/m+\\omega^2(m-1)/m^3,\\qquad B_m=1/m^2+3\\omega^2(m-1)/m^4. \\] The source's pair moment alone does not separate both parameters. The two moments together have a strict global inverse. For the first concluding question on joint priors , use independent \\(\\operatorname{Gamma}(a,b)\\) in shape–rate form, \\(a,b&gt;0\\), and uniform \\(\\omega\\). One growing partition learns its realised \\(m\\) almost surely. The posterior of \\(\\theta\\) converges in total variation to \\(\\operatorname{Gamma}(a+m-1,b+1)\\), retaining just one Poisson count. With nonuniform limiting frequencies the posterior concentrates on the finitely many compatible \\(\\omega\\) values after allowing label permutations. With uniform frequencies, even \\(m\\) forces concentration at zero, while for odd \\(m\\) regular tournaments yield convergence back to the uniform prior in total variation in probability. Independent three-subject partitions with fresh counts and tournaments at common parameters instead give almost sure posterior consistency for both. For the Dirichlet approximation in §3.3, Example 3.4 , let \\(P_n,Q_n\\) be the exact and moment-matched partition laws, \\(\\pi_j=\\Pr(M=j)\\), \\(p=1/2+\\omega/4\\), \\(v=p(1-p)\\), and \\(f\\) the beta density with both shapes \\(2/\\omega^2-1/2\\). For fixed \\(\\omega&gt;0\\), \\[ 1-\\mathrm{TV}(P_n,Q_n)=\\pi_1+4\\pi_2 f(p)\\sqrt{v\\log n/n}+o(\\sqrt{\\log n/n}). \\] Thus TV tends to \\(1-e^{-\\theta}\\). Even though expected block counts differ by less than \\(0.0004\\) at \\(n=50,\\theta=5,\\omega=1/2\\), the full laws can separate substantially. At \\(\\omega=0\\) they coincide for every size.",
-      "tags": [
-        "tournament models",
-        "random partitions",
-        "identifiability",
-        "posterior concentration"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "The partition law on three subjects identifies the tournament parameters, but one growing partition need not",
-      "url": "https://zenodo.org/records/25363322"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "485a0b3d019824d97c5a252b",
-      "context_id": "6ad07665a615707c5df2197f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "inverse",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.625,
-      "source": "arxiv",
-      "source_context_sha256": "892ba932f9f4da1043b25a2d9d94580ae54ce685df98156323ee8616a317b061",
-      "source_published": "2026-12-17T00:18:21Z",
-      "source_updated": "2026-12-17T00:18:21Z",
-      "summary": "Inverse folding uses a target biomolecular structure to design sequences that can fold into it. In complexes, sequence design also needs to account for interactions between components. Here we present ComplexMPNN, a unified model for protein, RNA and DNA inverse folding. Its hierarchical encoder integrates structural and chemical information across the complex, and its coupled flow decoder refines sequences at selected positions. It can design individual chains or multiple components together and complete partially specified sequences. Across monomer and complex benchmarks, ComplexMPNN improves sequence recovery and refolding performance. Context analyses show that its predictions respond to partner sequences and local chemistry. Experimental tests identified rhodopsin designs with pigmentation indicating successful expression and zinc-finger designs with DNA-binding activity. By allowing interacting proteins and nucleic acids to be designed together, ComplexMPNN provides a basis for developing new protein-RNA and protein-DNA recognition pairs. Such pairs could support synthetic gene circuits in which individual regulators recognize distinct target sequences, allowing different genes to be controlled separately.",
-      "tags": [
-        "q-bio.BM"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
-      "url": "https://arxiv.org/abs/2612.27676v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "c5cf26e528c72bd6ed47ace7",
-      "context_id": "e46f1c09ccfb80b8b91d195f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "1fe380d781a41f9af01bda17b7bf270292fcb1fa870a70944137f9a0c4045c3f",
-      "source_published": "2026-12-17T15:38:24Z",
-      "source_updated": "2026-12-17T15:38:24Z",
-      "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
-      "tags": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
-      "url": "https://arxiv.org/abs/2612.28948v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "6571cfeed49b719c2a3550d5",
-      "context_id": "d17734bb8b3e1dff8ab8e442",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "33bd0d197dafd8019a67e80185975c8395c8fb93a35e6e054d4619812293bccb",
-      "source_published": "2026-12-17T02:58:15Z",
-      "source_updated": "2026-12-17T02:58:15Z",
-      "summary": "Low-count dynamic single-photon emission computed tomography (SPECT) denoising is usually optimized for image similarity, although its downstream purpose is often quantitative physiology. We introduce DynaSPECT-Bench, a reproducible benchmark containing 200 synthetic identities, paired rest (REST) and pharmacologic-stress (STRESS) sessions, 22 dynamic frames, and four count ratios. Anatomy and kinetics are sampled independently, and all count levels pass through a fixed projection-reconstruction chain. Seven published restoration architectures are retrained from scratch on the synthetic training split and evaluated on 20 synthetic test identities and previously reported aggregate results from eight independent real identities. The best models reduced pooled image normalized mean-square error (NMSE) by more than 50% in both domains, yet the unprocessed low-count baseline (B0) outperformed every network on the real image-derived myocardial time-activity curve (TAC), Cmyo, and uptake parameter K1. This exposes a quantitative blind spot: pixelwise denoising can disrupt regional noise cancellation and oversmooth early dynamics. Model ordering was identical for Cmyo (Spearman 1.000, Kendall 1.000, 21/21 concordant pairs) and strongly consistent for k2 (Spearman 0.821, Kendall 0.619, 17/21 concordant pairs), whereas K1 transfer was weak (Spearman -0.143, Kendall -0.048, 10/21 concordant model pairs). The discrepancy was mainly associated with the early blood-pool input function, Cp. Error analyses implicated patient-specific attenuation and scatter, residual correction errors, and nonlinear maximum-likelihood expectation-maximization (MLEM) reconstruction as major contributors to a more complex and variable real-data noise distribution. DynaSPECT-Bench supports comparative claims about myocardial Cmyo and k2 behavior and identifies when K1-based conclusions require real validation.",
-      "tags": [
-        "eess.IV"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT",
-      "url": "https://arxiv.org/abs/2612.27796v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "c43009d2e4d287f155564ea3",
-      "context_id": "b7bb550dc5a14f7bfbbffa7a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "89f23e55af51a2bd261e639123a09f4ae534fb2246033d1bfb903327ed56faa1",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "Braille Scan 1.9.1-repro.5 incorpora los scripts y recuentos de 570 entradas evaluadas con Android 1.9.1 y perfiles experimentales de 1.9.1 Lab. En DSBI, 35 caras se usaron para desarrollo y 98 para evaluaci&oacute;n. En estas &uacute;ltimas, el CER micro fue del 26,07 % en General, del 1,72 % al indicar la cara en Lab y del 13,30 % al elegir siempre el frente. En 437 recortes iberoamericanos de una letra fue del 3,89 % con plantillas latinas y del 0,46 % con la adaptaci&oacute;n al corpus. Estas cifras corresponden a escaneos y recortes, sin estimar el error de fotos nuevas de p&aacute;ginas completas en espa&ntilde;ol. El ZIP repro.5 permite recalcular las m&eacute;tricas sin im&aacute;genes. Conservamos la base repro.3 con los pesos anteriores y la ablaci&oacute;n repro.4. Para reconstruir el repositorio completo, consulte LEEME.md del archivo repro.5. Braille Scan 1.9.1-repro.5 adds scripts and counts for 570 inputs evaluated in an offline emulator. Of the DSBI scan sides, 35 were used for development and 98 for evaluation. On the latter, micro CER was 26.07% in General mode, 1.72% with the target side specified in Lab, and 13.30% when always selecting the front. On 437 Ibero-American single-letter crops, micro CER was 3.89% with Latin templates and 0.46% after adapting to the corpus. These tests do not measure performance on new photographs of full pages in Spanish. The repro.5 archive reproduces the statistics without images. Earlier weights and the seed ablation are preserved in the repro.3 and repro.4 archives. See LEEME.md in the repro.5 archive for reconstruction instructions. C&oacute;digo propio y pesos publicados bajo AGPL-3.0-only. Angelina v1.1, Ilya G. Ovodov, https://github.com/IlyaOvodov/AngelinaDataset, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Se reagruparon documentos y se calcularon errores. Braille-Iberoamericano v8, Edwin Hurtado, ODbL 1.0 para la base. DSBI, Li et al. (2018), https://doi.org/10.1145/3301506.3301532. La consulta sobre uso y distribuci&oacute;n sigue abierta. No se incluyen las im&aacute;genes ni las anotaciones originales, la APK Lab ni los nuevos pesos entrenados con DSBI. Original images, annotations, the Lab APK and its new DSBI-trained weights are excluded. Software https://github.com/gonzalo3453252/braille-scan/tree/v1.9.1-repro.5 Commit b97d358f8b17c5e600ef111c4f6b8eb284b7ff01 Datos sint&eacute;ticos / Synthetic data https://doi.org/10.5281/zenodo.25067034",
-      "tags": [
-        "Braille Recognition",
-        "Optical Character Recognition (OCR)",
-        "Computer Vision",
-        "Assistive Technology",
-        "Accessibility",
-        "Deep Learning",
-        "Spanish Braille",
-        "Synthetic Dataset",
-        "Android"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Braille Scan: software, pesos y reproducción del estudio",
-      "url": "https://zenodo.org/records/25359286"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "9a2c2e84a8b6e07b4329e4c7",
-      "context_id": "acf17be6426450bab868dc86",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "9d2f0edd7de589cceddcf1cf98efb9de4cdd88ea8dcbd000d6b74144134d439d",
-      "source_published": "2026-12-17T10:20:36Z",
-      "source_updated": "2026-12-17T10:20:36Z",
-      "summary": "Latent video world models typically rely on a frozen image autoencoder pretrained solely for per-frame pixel reconstruction. Yet a latent space optimized to compress static appearance does not automatically make future states easy to forecast under control inputs. We introduce Control-Aware Tokenization (CAT), a dynamics-aware tokenizer adaptation recipe tailored to each subcategory of physical dynamics. Before training the world model, CAT fine-tunes the autoencoder with an action-conditioned latent prediction loss (backpropagating into the encoder through both input and target frames) alongside SIGReg regularization, then refits the decoder with the encoder frozen to restore sharpness. Under a controlled protocol that fixes the causal diffusion transformer, dataset, and compute budget, whitens every adapted latent space via channel-wise ZCA, and gives a reconstruction-only control matching decoder refinement, reconstruction fidelity and rollout predictability decouple across five ACWM-Phys regimes. Domain adaptation alone drives the largest jump over a frozen SD-VAE and is the necessary baseline. Over this budget-matched control, CAT consistently improves rollouts on articulated arm, deformable cloth, and rope pushing while matching it on passive fluid and granular scenes, despite reconstructing static frames less accurately. Finally, we show that predictive training aligns latent speed with visual motion and straightens latent trajectories, and we identify a temporal motion-collapse failure mode on rigid scenes with a simple diagnostic and mitigation. Project website in https://xavihart.github.io/CAT/.",
-      "tags": [
-        "cs.CV"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
-      "url": "https://arxiv.org/abs/2612.28335v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "dda188fb3d32f2715c121e26",
-      "context_id": "8c93ff7907393220d1aef046",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "b5aabc1fee79080f7a01c6fbfa67dd5c3d2ee9be384a399d4811080c2d4f498c",
-      "source_published": "2026-12-17T13:03:36Z",
-      "source_updated": "2026-12-17T13:03:36Z",
-      "summary": "Low-dimensional structure in language-model alone does not determine how much of a language model's width is needed to preserve its predictions. Nor does failure of a narrow reconstruction establish that more directions are needed. We measure the smallest rank of a shared linear map that preserves next-token distributions within a fixed KL tolerance, which we call the context requirement dimension. Across 21 models from nine families, our fitted maps need 58-80% of the final-state width to preserve predictions across prefixes, even though sensitivity at each prefix concentrates in only a few directions. These sensitive directions change from one prefix to another while intermediate layers generally require less width. Smaller subspaces can nevertheless contain accurate reconstructions that shared maps fail to recover. We also use a low-rank prediction to identify likely next tokens, then refine their probabilities using the original state. A rough prediction can guide an adaptive readout that preserves predictions more accurately than a fixed readout using the same number of scalar projections. This correction also reduces the shift towards frequent tokens during generation. These results support improving how directions are selected and used before increasing the rank of a shared map.",
-      "tags": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "The Dimensional Cost of Context in Language Models",
-      "url": "https://arxiv.org/abs/2612.28600v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "405daf7369dce67c6853cb96",
-      "context_id": "7fcc3801b181d8833d5424de",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "arxiv",
-      "source_context_sha256": "8905594a4b29ad3d915f9d0db31763663e8fbf19f49bc77d30a04d8ec09cc411",
-      "source_published": "2026-12-17T08:34:29Z",
-      "source_updated": "2026-12-17T08:34:29Z",
-      "summary": "Host offloading enables 3D Gaussian Splatting (3DGS) training beyond GPU memory capacity by storing appearance parameters (81% of all Gaussian parameters) and their optimizer states in host memory. However, full-gradient transfers and coarse-grained synchronization leave the GPU compute-idle for 79.8% and 48.8% of a training step in GS-Scale (batch size 1) and CLM (batch size 8), respectively, on a 28.2M-Gaussian scene. We present Graft, a host-offloading system that aligns gradient representation and scheduling with the per-primitive dependencies of sparse 3DGS training. Graft reduces each per-view appearance gradient from 48 to 6 FP32 values and fuses gradient reconstruction with host optimizer updates to reduce host memory traffic. It further overlaps host updates with backward computation and first-use appearance restoration with the subsequent forward pass. Across six scenes with up to 39.4M Gaussians, Graft achieves geometric-mean throughput speedups of 3.27x over GS-Scale and 1.87x over CLM at matched batch sizes, without stale updates or changes to optimizer semantics, while maintaining comparable GPU memory usage and rendering quality.",
-      "tags": [
-        "cs.LG",
-        "cs.OS"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Graft: Scaling Gaussian Splatting Training through Gradient Factorization",
-      "url": "https://arxiv.org/abs/2612.28181v1"
-    },
     {
       "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "c899789f385b1041789b7e3d",
@@ -1476,6 +864,39 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "b55a43382598d7e4efb07646",
+      "context_id": "ed9173fb0939d96d51c30009",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "647924d668e25fb8f2059e462624a22fe1f10a73f0278a61f8bc580fa6dc1cd6",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "🌟 Summary YOLO-OCR is faster and easier to use for images and dense documents, with new recognition runtime options and better support for per-image settings. 📊 Key Changes Simpler inputs: Reuse one OCR instance to read image paths, PIL images, or NumPy arrays. Turn off box drawing when you only need extracted text. More control per image: Override detector settings such as image size and detection limit without reloading the models. Results also include detector timing information. New runtime choices: OpenVINO enables faster CPU recognition, while TensorRT remains an option for NVIDIA GPUs. The default pipeline still uses the YOLO26m-Text detector and PP-OCRv6 Medium recognizer. Better handling of dense text: Updates to text grouping, crop processing, and rotated-box suppression help with crowded pages. Higher image sizes and detection limits can also help recover small or numerous words. Broader compatibility: The OCR guide now documents CPU support on Python 3.8+, along with updated PDF scanning instructions. 🎯 Purpose &amp; Impact Faster processing: On the documented benchmark, OpenVINO reduced CPU time from 1,322 ms to 900 ms per image while keeping word F1 nearly unchanged. The PR also reports CPU time improving from 2.48 to 2.18 seconds per image on a separate validation set. More accurate text reading: Word F1 increased from 80.64% to 81.08% on that validation set, and from 79.25% to 79.66% on the test set. Easier document workflows: A reusable OCR pipeline and page-by-page PDF guidance make it simpler to process receipts, forms, and dense tables without writing custom prediction and crop-handling code. No detector replacement: The release improves the OCR workflow and runtimes; it keeps the existing YOLO26m-Text detector rather than introducing a new OCR model. What's Changed Ultralytics 8.4.248 Read text faster from images and dense PDFs with YOLO-OCR by @glenn-jocher in https://github.com/ultralytics/ultralytics/pull/27840 Full Changelog : https://github.com/ultralytics/ultralytics/compare/v8.4.247...v8.4.248",
+      "tags": [],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Ultralytics YOLO",
+      "url": "https://zenodo.org/records/25397116"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "9f826c832b0a53322d0d27d0",
       "context_id": "c13f585995b82e7edf939920",
       "delivery_preview_only": true,
@@ -1762,6 +1183,570 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
       "url": "https://arxiv.org/abs/2612.28335v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "d75bb6f2fe97f2b31702829f",
+      "context_id": "bf7c3a1dedb1f41dfa799329",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "c071ae7757cf135f1db11008ca10ac670181f618df5519349de61fc713a0171e",
+      "source_published": "2026-12-17T12:14:09Z",
+      "source_updated": "2026-12-17T12:14:09Z",
+      "summary": "Retrieval-Augmented Generation has rapidly emerged as a cornerstone for grounding Large Language Models (LLMs) in domain-specific knowledge. In this context, query-focused retrieval over related documents requires selecting content that is both relevant to a user query and minimally redundant, so that a bounded context window is not spent on near-duplicates. This paper investigates whether quantum and quantum-inspired reranking mechanisms can improve this relevance--redundancy trade-off, and at what computational cost. We frame our approach within a query-focused, multi-document summarisation task and propose a retrieve-then-rerank pipeline that retrieves candidate passages and reranks them using four alternatives: 1) a BGE-based baseline without explicit redundancy control; 2) Classical MMR; 3) QMMR-pure, which estimates similarities with a SWAP test; and 4) QMMR-inspired, which represents the selected set as a density matrix. The selected passages are then used either directly, as an extractive summary, or as context for an LLM to generate an abstractive summary. Experiments across six summarisation datasets covering biomedical, news, scientific, and opinion domains show that all redundancy-aware strategies reduce semantic redundancy with respect to the relevance-only baseline, by up to 35.9% in the extractive setting and up to 46.5% in the abstractive one, at the cost of a moderate drop in BERTScore. QMMR-pure yields the lowest redundancy and the best quality--redundancy balance on the news datasets in the extractive setting, whereas Classical MMR loses the least quality in most settings and offers the best balance in most abstractive ones. Redundancy-aware reranking is most beneficial in extractive settings, while LLM generation naturally mitigates redundancy in short abstractive summaries.",
+      "tags": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.28510v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "991d90a148763d571bdc0550",
+      "context_id": "bdab919b8e2bc35a314db7a4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "4afcc2c9f5f7b127498e07829d171f5827b09ddaa4db7b339f39fdeab11a3d77",
+      "source_published": "2026-12-17T16:05:59Z",
+      "source_updated": "2026-12-17T16:05:59Z",
+      "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pipeline with a learnable policy router. Conditioned on the memory context and downstream questions, the router selects a structured skill specifying the writing preference, conflict policy, topic policy, retrieval mode, fusion policy, and answer policy. Each skill component is then dispatched to its corresponding stage of the execution pipeline, enabling finite and verifiable control without relying on free-form instructions. The shared execution pipeline represents information as Faceted Memory Units and organizes related or conflicting units through persistent main and secondary topic links, providing a common substrate on which different skill configurations can be executed. Because optimal skills are not directly annotated, we initialize the router with utility-ranked teacher demonstrations and further optimize it with GRPO using end-to-end question-answering utility and format compliance as rewards. On the full 120-row MemoryAgentBench test set, MemDirector uses a unified, data-source-agnostic prompt to achieve the best performance on seven of ten data sources and a macro-average score of 0.450, 17.5 percentage points above the strongest reproduced system-level baseline.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+      "url": "https://arxiv.org/abs/2612.29028v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "6ef66917606cc7e0c3df9812",
+      "context_id": "ad4991eca0bae7aa51164b59",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "bf28736a42ba87147cb187dc94008b75ea538f59cea22871833342a9e4d60f09",
+      "source_published": "2026-12-16T19:00:01Z",
+      "source_updated": "2026-12-16T19:00:01Z",
+      "summary": "Neural networks with nonlinear activation functions can approximate any continuous function to arbitrary accuracy if made wide enough. But what happens if the activation function is perturbatively close to being linear? Through numerical experiments and theoretical analysis, we investigate learning in such a setting, where the nonlinearity of the activation is controlled by a small parameter $p$. We find that nonlinear features are learned parametrically slower in $p$ than linear ones, leading to a threshold phenomenon: for a fixed training time, the loss remains close to its linear baseline until $p$ crosses a finite value $p_{*}$. We demonstrate this across different tasks and activation functions, and derive an effective description for the origin of the different rates in solvable limits. We also observe hysteresis during up and down sweeps of $p$; the networks end up in different states after the respective sweeps. We show that this coexistence is not controlled by multiple minima in the loss function. Our results provide a controlled handle on the theory of learning around a solvable limit, and pave the way for further analysis of learning and memory effects in neural networks.",
+      "tags": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Hysteretic dynamics of nonlinear learning in neural networks",
+      "url": "https://arxiv.org/abs/2612.27349v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "4dc5c55518e3c6adf4c85bf1",
+      "context_id": "927c50647946bcc210d8c6ef",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "11f190785ded325a1784b2e60c2f3c39cb99aa13a617b324a7266ee12d3059d0",
+      "source_published": "2026-12-17T16:08:43Z",
+      "source_updated": "2026-12-17T16:08:43Z",
+      "summary": "Beamforming is a key control function in NextG terrestrial and non-terrestrial networks, but existing neural beam management methods can be costly for edge and on-board platforms due to their latency, memory traffic, and inference-energy demands. This paper presents HyperBeam, a Hyperdimensional Computing (HDC) framework for digital codebook-based beamforming. HyperBeam encodes radar, channel, or communication features into high-dimensional vectors using Fourier feature encoding, learns beam-class prototypes, and performs beam selection through associative search over the learned codebook representations. We evaluate HyperBeam on terrestrial 6G and satellite beamforming datasets and compare it against MLP, CNN, LSTM, and transformer-based baselines. Experimental results on three datasets show that HyperBeam achieves an average top-1 accuracy within 2% of the strongest deep-learning baseline while improving average top-5 accuracy by more than 1%, requiring only 132 KB and improving CPU/GPU beam-decision latency by 28-2,465x. Despite occasional beam-index errors, HyperBeam incurs only 0.097 b/s/Hz average rate loss, in line with the strongest neural baselines. We further demonstrate the accelerator compatibility of HyperBeam by mapping its complete inference graph to the Qualcomm Snapdragon X Elite Hexagon NPU through ONNX/QNN, achieving 53 us inference latency without CPU fallback. These results demonstrate that the regular vector operations underlying HDC are well suited to commercial inference-oriented accelerators for real-time edge beamforming.",
+      "tags": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "HyperBeam: Codebook-based beamforming for NextG networks",
+      "url": "https://arxiv.org/abs/2612.29033v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "fd606df7d3ca413d3b748949",
+      "context_id": "7b4a899d944ad3a45e161c02",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "c87efd4873f6c90fa69062d0c9b85ceac9a43b8efc5edc23e091da39d5555100",
+      "source_published": "2026-12-17T18:34:37Z",
+      "source_updated": "2026-12-17T18:34:37Z",
+      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "url": "https://arxiv.org/abs/2612.29342v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "e4e752294921ba183df29fe8",
+      "context_id": "68a2816d43087e5ddff21ba4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "zenodo",
+      "source_context_sha256": "19d81dcf084575d965ab27299d665a7a77187fee3aba7aab683aecf0530d1eb2",
+      "source_published": "2026",
+      "source_updated": "",
+      "summary": "Background:&nbsp; Psychological treatments for chronic pain are effective, but the processes associated with therapeutic change, and whether these are shared across treatments or treatment-specific, remain unclear. This exploratory secondary analysis examined whether changes in pain acceptance, pain catastrophizing facets and self-compassion were associated with clinical outcomes in Mindful Self-Compassion (MSC) versus Cognitive-Behavioural Therapy (CBT). Methods:&nbsp; Data were drawn from a randomized trial comparing MSC (n = 61) and CBT (n = 59) in adults with chronic pain and elevated emotional distress. Processes and outcomes were assessed at baseline and post-treatment. Single and theoretically ordered multiple-mediator models examined whether changes in pain acceptance, rumination, magnification, helplessness and self-compassion were associated with changes in anxiety, depression, quality of life, pain interference and pain intensity. Results:&nbsp; Compared with CBT, MSC produced larger increases in pain acceptance and reductions in helplessness. These processes statistically accounted for improvements in self-compassion, depression, mental quality of life and pain interference; acceptance additionally accounted for reduced pain intensity, and helplessness for reduced anxiety. Rumination and magnification predicted improvements across treatments but did not explain between-group differences. Multiple-mediator models indicated that acceptance/self-compassion and helplessness/self-compassion pathways favoured MSC for depression, anxiety and mental quality of life, explaining up to 51% of change. No mediator accounted for physical quality of life. Conclusions:&nbsp; MSC and CBT appeared to engage overlapping processes, with differential associations mainly involving pain acceptance and helplessness. Acceptance may be more relevant to functional and pain-related outcomes, whereas helplessness/self-compassion pathways may be more relevant to emotional recovery. Significance statement:&nbsp; This study identifies pain acceptance and reduced helplessness as candidate processes associated with treatment response in MSC and CBT, with acceptance more closely linked to pain-related and functional change and helplessness to emotional outcomes. These findings support more precise, process-based psychological treatment for chronic pain.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Shared and Differential Psychological Processes Associated With Treatment Response in Mindful Self-Compassion and Cognitive-Behavioural Therapy for Chronic Pain: An Exploratory Secondary Analysis of a Randomized Controlled Trial",
+      "url": "https://zenodo.org/records/25374503"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "4f693a154c8d2903e1a48b90",
+      "context_id": "16b9a89257c66a9dd2490fee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "551baff01fdd8061e37960bf5e388b84e0f49cc06f5284060f416b8de1896d0a",
+      "source_published": "2026-12-17T06:40:49Z",
+      "source_updated": "2026-12-17T06:40:49Z",
+      "summary": "Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained video and motion generators interact, without jointly retraining them. To this end, we propose Visuomotor Bridges (VMBs), a bidirectional conditioning mechanism that connects frozen generators through joint attention, allowing either modality to serve as a condition or generation target while mutually exchanging information. Furthermore, VMB exploits temporal correspondence through Temporally Local Grouped (TLG) Attention, improving both performance and computational efficiency. By keeping both generators frozen, SeeMo preserves their pretrained generative priors and retains their original conditioning capabilities, enabling flexible inference pipelines such as text-guided motion reconstruction without additional training. Extensive experiments show that SeeMo achieves 6.6% lower PA-MPJPE than the strongest GT camera conditioned baseline without requiring camera trajectories, while reducing motion conditioned video FVD by 28.9% compared with EgoControl.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+      "url": "https://arxiv.org/abs/2612.28024v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "1ba4829791513bb6a1080be5",
+      "context_id": "fac0ce4e43051ab5bd64346c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "abecbbdfe4e4b865afb0581da3e72a7c253fafeba5941bb8fc2efd0cfce31648",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Outputs of the adapt_decomp v2.0.0 benchmark on the 100 FDSI recordings (10.5281/zenodo.22882346): the CBSS calibrations, the five hyperparameter searches (every trial and the chosen config), and the spikes, sources and per-unit scores of the six applied configs (no adaptation and each search's best config). With the FDSI recordings, they allow the benchmark to be re-scored, or rerun from any stage. Unpack into data/, or run: adapt-decomp data get fdsi_benchmark-outputs-v2.0.0. The folder layout differs from version 1.0.0, whose outputs go with the notebooks at the v1.0.0 tag of the repository.",
+      "tags": [
+        "EMG",
+        "Motor units",
+        "Neuromuscular simulations"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Neuromotion FDSI dataset (adapt_decomp outputs)",
+      "url": "https://zenodo.org/records/25392938"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c5cf26e528c72bd6ed47ace7",
+      "context_id": "3e897380adea5797b5a4ae31",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "3388d61abc9ee803eab59c9c42c29b2da2399717631b9982775f52a972cc3309",
+      "source_published": "2026-12-17T15:38:24Z",
+      "source_updated": "2026-12-17T15:38:24Z",
+      "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+      "tags": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "url": "https://arxiv.org/abs/2612.28948v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "eb13b6f32dd6cc7995dd1824",
+      "context_id": "084a2a64442a92d2dc89c3e9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "43641a2d511c31cd0ab3f5c73f9affebbcc8505e5a0be72ba0c5cde236ad5dc6",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Data and code for the article \"When does bibliometric change become detectable? Corpus size, signal strength and observation-window effects\" (submitted manuscript). The deposit contains monthly counts and denominators of Education articles in OpenAlex with English, Spanish or Portuguese metadata, 2017 to 2025, for signals of the COVID-19 pandemic and of generative AI in five metadata channels (titles, abstracts, keywords, topics and reference lists), retrieved on 9 and 10 December 2026, with counts of records dated 1 January retrieved on 18 December 2026, the API filter strings, anchor lists, journal panel, precision sample and Crossref dates. Python scripts reproduce every statistical result, table and figure of the article from these archived files, without new queries: the Monte Carlo study of count-based onsets, the benchmark with Kleinberg's burst model used retrospectively and prospectively, the comparison at matched false-alarm rates, and the delay-compatibility analysis with its calibration. Online_Resource_1.xlsx is the article's Online Resource 1. README.md gives the order of execution, the random seeds and the software versions (requirements.txt). Version 5. Earlier versions accompanied earlier versions of the manuscript.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Data and code for \"When does bibliometric change become detectable? Corpus size, signal strength and observation-window effects\"",
+      "url": "https://zenodo.org/records/25384852"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f9f7b1ef2a2cd8b799626a20",
+      "context_id": "0aa8d6c404064f655d4eefa1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "arxiv",
+      "source_context_sha256": "01512f2f9ec74a67e361d67a04f7ac7ad8c56fa2b22fd2df8c78487df71b8e77",
+      "source_published": "2026-12-16T20:53:02Z",
+      "source_updated": "2026-12-16T20:53:02Z",
+      "summary": "We develop an ancilla-assisted optomechanical framework for the complete reconstruction of a general central commutation algebra of mechanical phase-space observables. Controlled sequences of pulsed optomechanical interactions encode projected mechanical commutators into nonlinear Kerr-like optical phases that are independent of the initial mechanical state in the ideal impulsive regime. We establish a identifiability criterion and demonstrate that conventional position-dependent interactions remain insufficient for complete reconstruction, even when unequal-time commutators are accessible. To overcome this limitation, we construct a momentum-sensitive effective optomechanical Hamiltonian motivated by the moving-boundary formulation of multimode radiation pressure. Simultaneous excitation of two optical supermodes enables the realization of four linearly independent phase-space interaction directions. The reconstruction is independent of the particular optical detection mechanism, with mode-resolved Stokes-like measurements presented as an experimental realization. Explicit analytical expressions are obtained for all six independent components of the commutation matrix of a four dimensional phase-space. Subject to the realization and independent calibration of the effective interaction Hamiltonian, the proposed framework provides an operational route towards investigating departures from canonical phase-space commutation relations.",
+      "tags": [
+        "quant-ph",
+        "math-ph",
+        "physics.optics"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Optomechanical reconstruction of phase-space commutation algebras",
+      "url": "https://arxiv.org/abs/2612.27522v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "5b9c6f7d66c0c06efba60f1f",
+      "context_id": "974ac4869138aaba19385930",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "4d12664f2ff898fe9b5dabe5839a8df09efdd4fc35111e1f28d2b5e61f9dc4e0",
+      "source_published": "2026-12-17T17:34:12Z",
+      "source_updated": "2026-12-17T17:34:12Z",
+      "summary": "Learning to bargain within a larger sequential decision problem requires agents to identify which exchanges to make and which proposals others will accept. When the value of an exchange is endogenous to the surrounding task, agents face sparse and high variance reward signals during bargaining. We introduce a hierarchical reinforcement-learning framework that addresses this by learning an allocation-sensitive value bridge that provides immediate post-bargaining feedback without prescribing agent behavior or relying on negotiation demonstrations. We test this framework in a four-player variant of the board game Settlers of Catan with two independently seeded self-play league runs. Our experiments demonstrate that agents trained with the value bridge win more often against common opponents, reach agreement more often, and rely more on negotiated player exchange. This performance improvement is attributable to gains in bargainer ability. Ablations show that without the value bridge the bargainer loses selectivity, performs no better than a random bargainer, and the complete agent wins well below par. These results show that economically recognizable bargaining behavior can emerge from task-oriented self-play using a learned interface between negotiation and long-horizon control.",
+      "tags": [
+        "cs.MA",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
+      "url": "https://arxiv.org/abs/2612.29219v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f9582c86f821147f978c4a55",
+      "context_id": "1465473aca2e1f6ea2fd50da",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "0e3c5c3b6ca6e4dccd6111cc88321549b0b8faab790e470a30ce7a8451843c3f",
+      "source_published": "2026-12-17T16:16:40Z",
+      "source_updated": "2026-12-17T16:16:40Z",
+      "summary": "We prove the dispersive estimate with decay~$|t|^{-3/2}$ for the Schrödinger equation outside a smooth strictly convex obstacle in~$\\R^3$, with Dirichlet or Neumann boundary conditions. The estimate holds for the full propagator, uniformly in both points up to the boundary. We use the wave kernel to identify the frequencies which contribute at time~$t$ and retain the oscillation in the wave frequency up to the last integration. We also show that non-trapping alone does not imply the free Strichartz estimates for the classical Schrödinger equation. We construct a strictly star-shaped plane obstacle for which concentration along a short boundary arc forces a loss of at least~$1/24$ of a derivative in~$L^4$. In dimension~$d$ a single strictly gliding direction forces a loss of at least~$1/(3dq)$ derivatives for every admissible pair~$(q,r)$ with~$q<\\infty$, for either boundary condition.",
+      "tags": [
+        "math.AP"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Dispersion for the Schrödinger equation outside a strictly convex obstacle and a non-trapping counterexample to Strichartz",
+      "url": "https://arxiv.org/abs/2612.29051v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "0982902cd8aed2db802b65cc",
+      "context_id": "11e44b6c6d966e2ba10e9a8e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "c85def5068b9159ab7135494a454451fb5daedf42475334951fecd5f25a4f6f8",
+      "source_published": "2026-12-17T17:15:00Z",
+      "source_updated": "2026-12-17T17:15:00Z",
+      "summary": "We revisit the assumptions underlying a recently proposed constraint on extremal bulk couplings in scale-separated AdS vacua, dual to holographic CFTs at large central charge $c$. While uniform large-$c$ factorisation of certain exact primaries is a sufficient condition for the vanishing of leading extremal cubic couplings, this condition is not established by bulk loop counting alone due to resonant mixing between one- and two-particle states. For an isolated extremal arrangement, we show that it suffices to impose factorisation on a single mixed four-point function. We also identify a weaker sufficient condition in terms of an $O(1/c)$ bound on the binding energies of two-particle states in AdS units, and discuss its interpretation in terms of clouds of light bosons. Our analysis accommodates subleading large-$c$ corrections that arise already at tree level in the bulk, such as $α'$ effects. We conclude by discussing possible counterexamples with and without scale separation, with particular attention to Freund--Rubin vacua and DGKT.",
+      "tags": [
+        "hep-th"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Revisiting holographic constraints on extremal cubic couplings",
+      "url": "https://arxiv.org/abs/2612.29173v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "d0569776fb6afc90b18b2ab8",
+      "context_id": "e178b6af3bc24b30e3094371",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "f0c96180c141a08d3501e60eccf43f7fe5ab3f0c2adff13bf7064c98e9a6fbaa",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Data and code used for \"Time of day may not matter for immunotherapy administration\" by Adam M Rochussen.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "AdamRochussen/chrono-immunotherapy-replication: v1.0.0",
+      "url": "https://zenodo.org/records/25363790"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "a2d3a7990c4e0fce88a5f1f8",
+      "context_id": "e0e0a776be3277be1ca18b81",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "ffbbef989a69466d89a2128daee01f759a15ab2ce10cc096f90b0d8788fad35d",
+      "source_published": "2026-12-16T11:21:24Z",
+      "source_updated": "2026-12-16T11:21:24Z",
+      "summary": "Multi-agent LLM systems are a promising interface for automated machine learning engineering (MLE), yet simply adding more agents does not yield stronger search: shared scalar rewards collapse proposal diversity prematurely, and credit that accrues only to the final submitter encourages information hoarding. Existing frameworks mitigate these failures from the agent side---designing workflows, communication topologies, or orchestration policies that prescribe how agents should act. We pursue a complementary, system-side direction: rather than evolving individual agents, we evolve the rules of the environment in which they act. We instantiate this principle in AMMA (Auto Mechanism-Driven Multi-Agent MLE), a framework that treats mechanism rules as a search object that evolves across rounds. Drawing on primitives from mechanism design, information design, and dynamic mechanism design, AMMA defines coordination through five coupled rule facets---proposal, allocation, reward, information disclosure, and contribution attribution. Each round's rules are committed before Workers act; real code execution and a private audit set then produce verifiable feedback that may update only the next round's rules, while the final test set remains untouched throughout search. On KuaiRec and MLE-Bench-Lite, budget-aligned comparisons attribute consistent gains in ranking, diversity, sharing efficiency, and scaling to the mechanism layer, without which performance degrades as Workers increase. Evolvable mechanism rules induce collective search, complementing agent-side evolution for multi-agent MLE.",
+      "tags": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE",
+      "url": "https://arxiv.org/abs/2612.28492v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
