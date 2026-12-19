@@ -1,596 +1,9 @@
 {
-  "batch_id": "3a05d046fa2ed06d2e3c",
+  "batch_id": "681de02bde1922f9d2e0",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "670a4ce5e95853cc7e6ee3fb",
-      "context_id": "c76f76f5850e49b5fe86b1f1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "fe3685c8922db78728f71a5b1a5d3fb34e0153ee3990a8626ffbe5820b06afd9",
-      "source_published": "2026-12-17T17:57:48Z",
-      "source_updated": "2026-12-17T17:57:48Z",
-      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
-      "tags": [
-        "cs.RO",
-        "cs.LG",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
-      "url": "https://arxiv.org/abs/2612.29267v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "6ecbdeb3aeb3e9930cb35fa2",
-      "context_id": "5272d001eb786f9c010b8535",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "consensus"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "0a4759da332b3a753c71ea67cf646c0c39fb9e6c735361a559e4c1e4341a1863",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Audio and video recordings of 365 sound-producing actions, one made every day through 2022 by Alexander Refsum Jensenius, with independent labels from three raters describing each sound by its shape on Pierre Schaeffer's typology: impulsive, sustained, or iterative. The collection accompanies the book Sound Actions: Conceptualizing Musical Instruments (MIT Press, 2022) and contains examples of couplings between sound-producing objects and (inter)actions. Creators: Alexander Refsum Jensenius (ORCID 0000-0001-6171-8743), recordings; Jinyue Guo (ORCID 0009-0003-7438-1483), annotation and analysis Publisher: fourMs Lab, University of Oslo Data collected: 1 January to 31 December 2022, in everyday indoor and outdoor settings Licence: CC BY 4.0 How the recordings were made One recording a day, with mobile equipment: a Røde VideoMic Me-C microphone on a Samsung Galaxy S21 Ultra phone, usually on a tripod. The phone recorded H.264 video at 3840×2160 and 60 frames per second, with stereo AAC audio at 48 kHz. Each take was trimmed at the beginning and end with FFmpeg by stream copy, and a few had hum removed from the audio. The files in MP4/ are scaled down to 1920×1080 and re-encoded as H.264 with x264 at CRF 23, to keep the record small, but keep the phone's frame timing: 357 run at 60 frames per second, 7 at an average of 59 or 61, since the phone's frame rate varies a little, and 030 at 25: its camera take is damaged, so that file is the one from version 1. The full-resolution takes are not deposited. This is version 2.1 of the record. It adds a Freesound link and the series to overview.csv and sections 2 and 8 on single-file downloads and on reuse; the data files are those of version 2. Version 1 holds the same files, except that its videos were resampled to 25 frames per second. The recordings are close-miked and isolated, so they capture the sound action, not the room it happened in. Each file is one action but often several operations: locking a basement storage room is closing the door, closing the hatch, inserting the lock and closing it, with keys in the hand throughout. Treating one file as a single atomic event is often wrong. Some actions were recorded as deliberate series, consecutive steps of one activity, such as boiling an egg (253 to 257). The series column of overview.csv names the 8 series, which hold 20 actions. Contents WAV/ : 365 audio files, mono, 48 kHz, 16-bit PCM. MP4/ : 365 video files with audio. JPG/ : 365 still frames, one from each recording. Labels/ : 5 files of human annotations (section 3). overview.csv : one row per action, with title, duration, labels, the three filenames, a video link, a Freesound link and the series it belongs to, if any. statistics.json : the summary figures in section 4, machine-readable. label-corrections.csv and correct-labels.py : the rule that derives the consensus columns from the rater columns, and every cell it changed (section 5). blogpost-2022-01-01.txt and blogpost-2022-12-31.txt : the project's statement of intent and its account of the finished year. SHA256SUMS.txt and self_check.py : checksums of every data file, and a script that checks a download against them. Files are named SoundAction NNN - Title , with NNN running 001 to 365 and matching across the three media folders. overview.csv is the index. In all, 1106 files and about 2288 MB, not counting this README and the metadata files. The files come as four archives, so a reader can take only what they need: sound-actions-audio.zip ( WAV/ ; 326 MB), sound-actions-video.zip ( MP4/ ; 1.9 GB), sound-actions-stills.zip ( JPG/ ; 84 MB) and sound-actions-labels.zip ( Labels/ , label-corrections.csv , correct-labels.py ; under 1 MB). The README, overview.csv , statistics.json , the two blog posts, SHA256SUMS.txt , self_check.py , CITATION.cff and LICENSE.txt are loose. Unpacking the archives into the folder that holds the loose files gives the tree described here; self_check.py checks whichever parts are present. Zenodo ",
-      "tags": [
-        "sound action",
-        "reduced listening",
-        "Schaeffer",
-        "sound object",
-        "everyday sound",
-        "audio",
-        "video",
-        "annotated dataset",
-        "embodied music cognition",
-        "musical instruments",
-        "music technology",
-        "sound and music computing",
-        "fourMs"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "365 Sound Actions",
-      "url": "https://zenodo.org/records/25398502"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "1fadbd23051703a2b4f86021",
-      "context_id": "2ff99ebe1e176c3c51cb75ba",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::FORWARD",
-      "direction_title": "Distributed agents / swarm / resilient coordination [FORWARD]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "swarm"
-      ],
-      "mirror_lens": "FORWARD",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 1.2083,
-      "source": "zenodo",
-      "source_context_sha256": "a999b547c8430e5b92d6016eda4504fa81441d277cb7f59bf9351453db69a78a",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "The rapid evolution of cyber threats has significantly challenged traditional cybersecurity mechanisms, particularly in addressing zero-day attacks that exploit previously unknown vulnerabilities before security patches or signatures become available. Conventional defence systems, which primarily depend on signature-based detection and centralised decision-making, often fail to identify and mitigate these novel threats in a timely manner. This study proposes, develops, and evaluates the Swarm Intelligence Autonomous Cyber Defence System (SI-ACDS), a bio-inspired framework employing a decentralised network of five specialised software agent types — Scout, Analyst, Responder, Coordinator, and Learning Agents — that collectively monitor network traffic, system calls, user behaviour, and application processes to detect and respond to zero-day attacks in real time. The framework integrates three swarm intelligence algorithms; Ant Colony Optimisation (ACO), Particle Swarm Optimisation (PSO), and Artificial Bee Colony (ABC) with machine learning classifiers, specifically an XGBoost+ACO hybrid, an LSTM sequence model, and an Isolation Forest anomaly detector, in a four-class classification pipeline distinguishing Normal, Known Attack, Zero-Day, and Adversarial Evasion traffic. Experiments are conducted on the NSL-KDD, CIC-IDS-2018, and UNSW-NB15 benchmark datasets supplemented by a purpose-built zero-day simulation corpus of 60,000 samples. SI-ACDS achieves a zero-day detection rate of 97.7%, overall accuracy of 96.3%, macro-F1 of 0.958, AUC-ROC of 0.989, and a mean response time of 84 milliseconds across 5,000-node simulated networks, substantially outperforming all evaluated baseline systems. SHAP analysis identifies ACO pheromone concentration, packet inter-arrival variance, and syscall entropy as the most discriminative zero-day indicators. The system's sub-linear scaling property confirms its suitability for large-scale deployment in cloud, IoT, critical infrastructure, and enterprise network environments.",
-      "tags": [
-        "Swarm Intelligence",
-        "Autonomous Cyber Defence",
-        "Zero-Day Attacks",
-        "Ant Colony Optimisation",
-        "Anomaly Detection",
-        "Bio-Inspired Computing",
-        "Adaptive Security. 1.0"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Swarm Intelligence for Autonomous Cyber Defence Against Zero-Day Attacks",
-      "url": "https://zenodo.org/records/25390967"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "ddaddfff31b883105e8e62a5",
-      "context_id": "ae5123527708a16eb81204d1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction",
-        "recovery"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.9167,
-      "source": "zenodo",
-      "source_context_sha256": "a9912b49e3b54718f22292401604b1c0d88d0f381072feaae44ce9006058a99c",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
-      "tags": [
-        "time-series foundation models",
-        "sensor dropout",
-        "missing data",
-        "probabilistic forecasting",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
-      "url": "https://zenodo.org/records/25400777"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "454af5d33bdf98079f0767d9",
-      "context_id": "f139b1626e50a283c643bfea",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "f3472a27971d202751125c5209187d9155fd70394761b20eebd6ff31b72d5674",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "This software archive accompanies the study entitled &ldquo;Cross-Cancer Transcriptional Architecture Reveals Distinct Patterns of Gene-Contribution Concordance in Three Gynecologic Malignancies.&rdquo; The study investigates dominant transcriptional organization and functional gene-contribution concordance across 1,271 primary tumors from three publicly available The Cancer Genome Atlas (TCGA) cohorts: cervical cancer (TCGA-CESC, n = 304), ovarian cancer (TCGA-OV, n = 426), and uterine corpus endometrial carcinoma (TCGA-UCEC, n = 541). The analytical framework integrates independent within-cancer principal component analysis, principal-angle-based subspace comparisons, gene-contribution quantification, Hallmark-based functional attribution, normalization sensitivity, tumor-purity-associated transcriptional analyses, and clinicopathological associations. Additional analyses conducted during manuscript revision include conditional gene-label permutation calibration, constant-direction sensitivity analysis, expression- and variance-matched gene-set background calibration, and quantitative assessment of the influence of excluding five ovarian samples flagged for measurement heterogeneity. Archive contents The computational reproducibility package contains: 10 R analytical source-code files. 15 archived analytical data objects. A README document describing analytical components, execution requirements, and verification procedures. A file manifest containing file-integrity information. The archive supports the reconstruction and verification of key analytical components and provides documented analytical resources associated with the study. Computational verification was conducted using R version 4.5.2 (ucrt) in a Windows environment. Relevant software versions include edgeR version 4.8.2 and msigdbr version 26.1.0. All 27 files in the final archive passed post-extraction MD5 checksum verification. Original data source The original TCGA transcriptomic and associated clinical data are available through the National Cancer Institute Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/ Release information Version: 1.0.0 This release provides the computational code, archived analytical resources, and supporting documentation associated with the revised manuscript. The MIT License applies to the original analytical code. Third-party data and resources remain subject to their respective terms of use.",
-      "tags": [
-        "Gynecologic malignancies",
-        "Cross-cancer transcriptomics",
-        "Transcriptional architecture",
-        "Gene-contribution concordance",
-        "Principal component analysis",
-        "Hallmark gene sets",
-        "Tumor purity",
-        "The Cancer Genome Atlas",
-        "Bulk RNA sequencing",
-        "Computational reproducibility",
-        "R programming",
-        "Subspace geometry"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Computational Code and Resources for Cross-Cancer Transcriptional Architecture Analysis in Three Gynecologic Malignancies",
-      "url": "https://zenodo.org/records/25407839"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b6d16ec4ce7ff3ee3dec7f44",
-      "context_id": "ddedca38f60ad759ad012157",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "b6a6c4f7bff7d3e9033f814fd8a84f7628be3d2d9e4a29b540e02a4347cc36bf",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Python code, notebooks, synthetic experiments, saved optimization certificates and historical research protocols accompany the two linked preprints. The materials include rational arithmetic checks of market accounting, majority capacity and reporting precision, alongside linear programming checks of synthetic attribution decisions. Extract the complete ZIP to a short path, verify SHA256SUMS, install the pinned requirements in a fresh virtual environment and follow README.txt to run python -m scripts.phase12_verify and python -m scripts.phase14_certify --verify from the specified certificate directory. Keep assertions enabled. The first command rewrites a comparison file, so repeat integrity checks on a fresh extraction. Verification.txt reports successful local checks by the author using Python 3.14.7. These checks verify saved synthetic certificates. They do not establish independent external replication or proof review. Licensed CRSP/WRDS records are excluded. Historical reconstruction requires appropriate third-party access and may require additional dependencies and path configuration. The historical protocol was recorded internally and was not publicly preregistered.",
-      "tags": [
-        "Computational reproducibility",
-        "Financial mathematics",
-        "Python",
-        "Exact arithmetic",
-        "Optimization certificates",
-        "Linear programming",
-        "Performance attribution",
-        "Adaptive disclosure",
-        "Numerical verification",
-        "Research software"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Computational Replication Materials for Fixed and Adaptive Disclosure and One-Field Attribution Certificates",
-      "url": "https://zenodo.org/records/25400237"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "bc42b02b7823a2ac6dc2d4ab",
-      "context_id": "cf8cad5c0be80a99cb07c1c1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "b743383d032588beb412a6138626af9acd607f4a28dd8aa6cd5f45b200fd2f45",
-      "source_published": "2022-02-28",
-      "source_updated": "",
-      "summary": "We present some clinical cases of autogenous tooth graft – a modern method in which the extracted teeth are processed into a demineralised dentin matrix (DDM) and are then immediately transplanted into the post-extraction sockets or bone defects. We included patients with jaw lesions due to chronic inflammatory conditions, cystic formations, or peri-implantitis. After removing the pathological processes and tissues, we performed curettage with an Er-YAG laser and treated the bone structures in the borderline area. Then auto-tooth bone (ATB) graft material was applied. The clinical results showed favourable wound healing and good bone integration of implants. Radiological studies showed stimulation and acceleration of bone regeneration with alveolar crest resorption of graft material of no more than 10%. Histological examination found new bone formation which was induced by the osteo-inductive material. On the basis of the clinical outcomes and the favourable healing process with a very good bone integration of the DDM, we can recommend this method as an option for bone defect reconstruction. The satisfactory quantity (up to 3 grams per molar) and quality of the demineralised dentin matrix determine a relatively low cost of bone grafting.",
-      "tags": [
-        "auto-tooth bone graft system",
-        "guided tissue regeneration with autogenous bone graft",
-        "demineralised dentin matrix"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Auto-tooth bone graft material for reconstruction of bone defects in the oral region: case reports",
-      "url": "https://zenodo.org/records/25410447"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "e9228e46a3bb72347fc7db1a",
-      "context_id": "bfebe5a4efbc661d1b508b43",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "4643eea72965124d752a182a0d76b50d6fbf5378a84d072bc24893ff1888485a",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Can an algorithm recover the exact future state of a recurrent computational system after&nbsp; \\(T\\) updates when its evolving internal state determines both the next transformation and when that transformation occurs? LHE-&Omega; III - Iri&eacute; ∿ Haenūl introduces a specialized algorithmic architecture for exact fast-forwarding of state-dependent, aperiodic computational systems, combining compressed temporal grammars, finite-state transduction, graph spectral filtering, algebraic invariants and infinite-horizon synchronization certificates. For fixed controller parameters, the temporal component reduces sequential computational complexity from \\[ \\boxed{O(T)\\longrightarrow O(\\log T)} \\] in arithmetic operations, with integer precision growing logarithmically with the requested horizon. The architecture demonstrates substantial potential for advancing the state of the art in exact long-horizon simulation, compressed computation, symbolic dynamics and recurrent computational architectures. 1. Demonstrated computational superiority Experiments involving 65,536 vertices, 4,096 computational layers and one billion state-dependent updates produced the following results. Performance metric Periodic grid Irregular graph Optimized sequential replay 4,594.466 ms 4,585.854 ms LHE-&Omega; III single-thread 2.823 ms 3.787 ms Measured speedup 1,627&times; 1,211&times; Eight-worker execution 0.887 ms 1.113 ms Exact output agreement 100% 100% These comparisons use an optimized sequential baseline that already incorporates algebraic state reduction, precomputed transitions and efficient output reconstruction. Both algorithms begin with prepared graph data. The results demonstrate a substantial advantage even after eliminating most conventional computational redundancy. 2. Exact computation beyond conventional simulation horizons The architecture successfully computed complete final-state arrays after an event count exceeding \\[ \\boxed{10^{1000}} \\] with median end-to-end execution times of 1.019 seconds and 0.903 seconds , including graph loading, numerical proposals, certified threshold compilation, arbitrary-precision temporal computation and output reconstruction. Independent verification reproduced all 131,072 final output words and checked 8,388,608 graph threshold intervals. Both benchmark trajectories were mathematically established to be aperiodic, excluding eventual cycle repetition as an explanation for the acceleration. 3. Exponential computational equivalence A central mathematical contribution establishes the exact cardinality of the initial-state equivalence class preserving an entire sensor history: \\[ |\\mathcal E|=2^{64n-k(1+\\operatorname{rank}_2J)}. \\] For the two experimental systems, this yields \\[ 2^{4,188,370} \\quad\\text{and}\\quad 2^{4,188,994} \\] distinct initial arrays sharing their respective feedback histories. This enables extensive reuse of compiled computational trajectories across different qualified inputs, with measured execution times of 16.34 and 20.31 microseconds per array after preparation and qualification. 4. Infinite-horizon computational prediction The architecture additionally establishes exact synchronization certificates and classifies control levels according to their behavior over infinite time. Control classification Grid Irregular Infinitely recurring 971 884 Transient exclusively 17 0 Permanently unreachable 3,108 3,212 These results enable mathematically justified identification of permanently unreachable computational branches without exhaustive temporal simulation. 5. Where LHE-&Omega; III has the strongest SOTA potential Exact algorithmic fast-forwarding of structured nonlinear feedback systems. Compressed temporal computation across extremely large computational horizons. Aperiodic dynamical system prediction without eventual periodicity assumptions. Infinite-time reachability analysis and symbolic verification. Computational equivalence classification across exponential input spaces. ",
-      "tags": [],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "LHE-Ω III - Exact Fast-Forwarding of Aperiodic Graph Feedback via Compressed Transducers, with 1,211×-1,627× Speedups over Projected Replay at One Billion Updates",
-      "url": "https://zenodo.org/records/25419617"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "640276bc61616c24d43725cd",
-      "context_id": "b8055cd4e8a6769549dec144",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "80dd1e29b9a30a62e858cda9a5857cc73a2b1e9c3f18040494532e4790322968",
-      "source_published": "2021-08-31",
-      "source_updated": "",
-      "summary": "Introduction: Surgical treatment of urethral strictures is a constantly evolving process. There are various treatment options like internal urethrotomy (IUT) and open surgery. A variety of techniques for urethral reconstruction are available (grafts, flaps, and excision-reanastomosis). Functional results of urethral reconstructive surgery are very satisfying and with low rate of complications. Aim: We assessed the early open surgical reconstruction in comparison with the continuation with the endourological treatment &ndash; IUTs. Materials and methods: The study included 129 patients with urethral strictures referred to our center. At that time point, they had received two unsuccessful IUTs and were divided into two groups &ndash; consecutive IUT and surgical repair, which included excision and reanastomosis or augmented urethroplasty. These patients were evaluated at 12 months using urethrography and uroflowmetry. Sexual function was evaluated using the international index of erectile function questionnaire 5-IIEF. Chi-squared test for statistical analysis was used. Results: Successful outcomes (urethrography presented equal caliber and Qmax was &gt;15 ml/sec 12 months after the procedure) were achieved in 59 (88%) of the patients using reconstructive surgery versus 26 (41.9%) of the patients with consecutive IUT (p&lt;0.001). Mild sexual dysfunction was reported by 12 (17.9%) patients from the group with open surgery and 7 (11.3%) from the group with continuous IUT (p=0.289). Conclusions: Early open surgery seems a reasonable solution to the problem of urethral strictures as there are only a few complications from this surgery and the functional results are satisfactory. The success rate using open surgery was found to be significantly greater than that in the consecutive IUT group, whereas no differences in the complication rates regarding sexual function were observed.",
-      "tags": [
-        "IUT",
-        "long-term results",
-        "urethral stricture",
-        "urethroplasty"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Surgical treatment of urethral stricture disease – the earlier, the better",
-      "url": "https://zenodo.org/records/25410634"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b7909ae7fffeda67a5847a24",
-      "context_id": "ab34d97bc049c293a5f5e149",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "97ab91e39a4029320fbbb892e81cde08aa7a748d711492210a5b15d0c02b8f97",
-      "source_published": "2026-12-17",
-      "source_updated": "",
-      "summary": "Type specimens and their associated localities connect zoological nomenclature with the historical geography of collecting, scientific institutions, and natural-history collections. We reconstructed the history of mammalian nomenclature based on name-bearing material originating from present-day Ecuador by integrating original descriptions, subsequent taxonomic literature, museum records, historical geographic evidence, and institutional information. The dataset comprises 302 species-group nomenclatural acts spanning 1812–2026. Nomenclatural activity was strongly concentrated between 1890 and 1929, when 66.2% of all acts were established. Of the complete historical record, 43.7% of names are currently treated as synonyms, underscoring the information lost when historical analyses are restricted to currently valid taxa. Only 53 acts (17.5%) retained coordinates directly recoverable from original evidence, whereas documentary reconstruction enabled defensible modern spatial representations for 284 acts (94.0%), including contextual geographic anchors. Name-bearing material remains predominantly documented in repositories outside Ecuador, particularly in the United Kingdom and United States, but repository geography changed markedly during the twenty-first century: 36 of the 46 nomenclatural acts established between 2000 and 2026 (78.3%) were associated with Ecuadorian repositories. Institutional authorship followed a parallel but distinct trajectory. Whereas all 169 acts established during 1812–1919 were authored exclusively by researchers institutionally based outside Ecuador, mixed Ecuador-based and international authorship first appeared in 1996 and accounted for 18 of 21 acts (85.7%) during 2020–2026. Together, these patterns reveal an asynchronous transformation: the historical maximum of nomenclatural production preceded by decades the contemporary growth of national representation in type repositories and Ecuador-based participation in international taxonomic networks. By distinguishing the geographic origin of types, their documented present repositories, and the institutional location of nomenclatural authorship, our framework provides a reproducible basis for documenting changes in the production and stewardship of taxonomic knowledge.",
-      "tags": [
-        "Ecuador",
-        "mammalogy",
-        "natural-history collections",
-        "nomenclature",
-        "type localities",
-        "type specimens"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Two centuries of mammalian taxonomy in Ecuador: type localities, collections, and the changing geography of taxonomic research",
-      "url": "https://zenodo.org/records/25410305"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "63aabc2842ddff5ebdf97c24",
-      "context_id": "aa5d89a637cd8365b3919003",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "f10ff1eb07a21b25f32fa3b233ce3571b69fb9d6b4a3c3eabc6667a8712c21cd",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
-      "tags": [
-        "DNA replication initiation",
-        "origin firing",
-        "threshold model",
-        "indentifiability",
-        "Saccharomyces cerevisiae",
-        "Escherichia coli,",
-        "power mean",
-        "combination rules",
-        "origin efficiency metric",
-        "profile likelihood",
-        "computational reproducibility",
-        "replication timing",
-        "cross validation"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Architectura Composita: analysis code and derived data",
-      "url": "https://zenodo.org/records/25402878"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "cddc499ce1315810eca7974f",
-      "context_id": "9ea745b2a5fd11691350fab5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "a8b3caefef19d6185397fe7467f9c136e98ad23506e882d906cc8ff9bb5dd76b",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "MATI v1.0 This is the first official release of MATI (Multimodal Abduction-to-Transfer through Induction) , accompanying our KDD 2027 paper: Decoupling Search-Space Bias in Multimodal Abduction-to-Transfer MATI is a benchmark for evaluating structured, multi-stage reasoning in vision-language models across three interconnected stages: Hypothesis Abduction (HA), Rule Induction (RI), and Transfer Reasoning (TR). What's Included MATI-Full : 8,824 episodes across 11 fine-grained domains. MATI-1K : A stratified subset of 1,000 episodes for computationally efficient evaluation. Dataset Construction : Research code for benchmark construction and data processing. Evaluation Toolkit : Prompt preparation, prediction parsing, and evaluation metrics, including normalized F1 (nF1). Experimental Results : Zero-shot model predictions, experimental results, and analysis supporting the paper. Documentation : Dataset specifications, image reconstruction instructions, and evaluation guidelines. Dataset Access MATI-1K and the associated metadata are included in the repository. To access MATI-Full, download MATI-Full-v1.0.tar.gz from the release assets and extract it in the repository root. Source images are not redistributed due to the licensing terms of the original datasets. Please refer to the Image Reconstruction Guide for instructions. Resources Paper Dataset Card Evaluation Guide Changelog License Code: MIT License MATI annotations: CC BY-NC 4.0 Source images remain subject to their original licenses. Citation If you find MATI useful in your research, please consider citing our KDD 2027 paper.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "MATI: Multimodal Abduction-to-Transfer through Induction",
-      "url": "https://zenodo.org/records/25400376"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "371a11e508c16ec8341fe901",
-      "context_id": "47f599090864a7759efc2df1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "90e76cc3787eabcb8402080f380871c4a39de42e26f08dae95279cafaf500e7f",
-      "source_published": "2026-12-18",
-      "source_updated": "",
-      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 9; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
-      "tags": [
-        "DNA replication initiation",
-        "origin firing",
-        "threshold model",
-        "indentifiability",
-        "Saccharomyces cerevisiae",
-        "Escherichia coli,",
-        "power mean",
-        "combination rules",
-        "origin efficiency metric",
-        "profile likelihood",
-        "computational reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Architectura Composita: analysis code and derived data",
-      "url": "https://zenodo.org/records/25401776"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "37414ff1cc66ccedbe5a06ac",
-      "context_id": "1684f41bb0481e95f393258a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "reconstruction"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
-      "source": "zenodo",
-      "source_context_sha256": "048aaf9f47d8bea6fdfa94812ee2f3c050718d57a2099393965f7dc5383dfbcb",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "The foundations of the formal and empirical sciences are conventionally treated as independent: mathematics rests on its axioms, physics on a system of units and calibration, chemistry on the classification of elements, and the life sciences on taxonomic and molecular nomenclature. Each discipline regards its own foundation as primitive, and whether these foundations share a common origin has remained outside the remit of any single field.&nbsp;Here we show that they do. Starting from the principle of identity alone, we construct a single dependency chain that extends from formal reasoning to empirical inference. Within mathematics, the chain unifies the competing foundational frameworks, set theory, type theory, homotopy type theory and category theory, together with classical, intuitionistic and quantum logic, as readings of one structure, and it recovers the incompleteness phenomena as a consequence rather than a premise. The entire formal development, from logic through the foundational systems to arithmetic, is machine-checked in Lean 4, Cubical Agda and Rocq without invoking any axiom. Building on this development, heavy work is in progress in the Lean kernel on the Millennium Prize Problems, including P versus NP, Navier&ndash;Stokes existence and smoothness, Yang&ndash;Mills existence and mass gap, the Hodge conjecture and the Birch and Swinnerton-Dyer conjecture, and on the complete Langlands program as a unifying framework for mathematics. We expect to complete these proofs soon. As the proofs are long, each verified part is made publicly available with its source code as the work proceeds, so that every step can be checked independently by the Lean kernel. We then test the chain against primary data rather than published results, reprocessing records from gravitational-wave interferometry, collider calorimetry, cosmic microwave background radiometry, spectroscopy, nucleic-acid sequencing, optical microscopy and clinical imaging, among others. Across these datasets, the reported entity, whether a particle, an element, a gene, a cell type or a diagnosis, is determined by the measurement and classification procedure and is not invariant under its admissible alternatives. In chemistry, this leads to a fundamental reconstruction of the periodic classification of the elements, rebuilt directly from raw spectra.&nbsp;These findings indicate that the foundational commitments of distinct disciplines are instances of one underlying form, and they open the prospect of a unified account of knowledge across the sciences. Notice: This paper is currently undergoing extensive revisions. Due to its considerable length and the large volume of material, revising takes a significant amount of time. The paper is therefore still being continuously revised and updated. Thank you for your understanding. Because of its length and file size, this PDF may show incorrect page numbers, jump while scrolling, or load slowly in browser-based viewers such as Chrome, even at reduced zoom. For the best experience, open it in Adobe Acrobat Reader. An HTML version is available at the link below. It scrolls and navigates more smoothly than browser PDF viewers and reads comfortably at standard zoom. HTML Version: https://yoonsulee.org Living document. This is not a finished paper but an ongoing process, updated continually. The web edition is served at https://yoonsulee.org and is the most current version; each Zenodo release is a dated snapshot. &nbsp; Open collaboration.&nbsp; This work is a single dependency chain built from the bottom, and it is too large for me to complete alone. The open Millennium Prize problems and general Langlands reciprocity in the chain are published as Lean statements at https://github.com/Edward388/totality-open. Anyone may submit a Lean proof; proofs that compile are merged into the work, with full credit to the contributor. Proofs may use Lean's three standard axioms (propext, Classical.choice, Quot.sound), as Mathlib doe",
-      "tags": [
-        "quantum gravity",
-        "observer problem",
-        "measurement problem"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "The Totality Theorem: Resolution of the Closed Universe Paradox through Observer-Universe Equivalence",
-      "url": "https://zenodo.org/records/25404821"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "670a4ce5e95853cc7e6ee3fb",
-      "context_id": "8ec27268de2b3c62376fceb0",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::REVERSE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "0417448a4d0248bc58541e45c6a0a4d95a2727f3b4b48e2127b66a68053ce60c",
-      "source_published": "2026-12-17T17:57:48Z",
-      "source_updated": "2026-12-17T17:57:48Z",
-      "summary": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team's policies by backpropagation through time (BPTT) through the model's autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates' exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.",
-      "tags": [
-        "cs.RO",
-        "cs.LG",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
-      "url": "https://arxiv.org/abs/2612.29267v1"
-    },
     {
       "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "c2f665b946c58dbc33618076",
@@ -892,6 +305,46 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "64c3056e75311ec0c6f0dec4",
+      "context_id": "c2dd85058c49f0e90da63247",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "2a24418719f7bf9f086bf5a782efa7fa28da46fa8643ae03183c27997242433e",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "This record holds the code, the summary result tables and the figures of the article named above (submitted to Advanced Engineering Informatics). The method gives lower bounds on the remaining useful life (RUL) that hold at every inspection of a unit, calibrated on right-censored fleet data with censoring weights per configuration group, and a replacement rule calibrated on its own decision score. An EN 13306-based maintenance knowledge base decides which removals end the lifetime of interest (failure, condition-based replacement) and which censor it (preventive and administrative removals).",
+      "tags": [
+        "remaining useful life",
+        "conformal prediction",
+        "right censoring",
+        "predictive maintenance",
+        "maintenance knowledge base",
+        "C-MAPSS",
+        "SCANIA Component X"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Code and results for: Knowledge-guided conformal lower bounds on remaining useful life for fleet maintenance under right censoring",
+      "url": "https://zenodo.org/records/25426733"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "dc06df5984312fb3f3361720",
       "context_id": "751a7d5918a30b2a69883390",
       "delivery_preview_only": true,
@@ -1039,42 +492,6 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "Reproducibility package for: Chromatin containment and stress-associated downregulation of APOBEC2 in aging, failing, and unloaded human striated muscle",
       "url": "https://zenodo.org/records/25400650"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "cc5593000405ef738da46350",
-      "context_id": "626a20a09c1041a6739984de",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "c6b7766672a28d727a65ed0910b2b54af56721be337e6a9cd85d1d446dcb11d1",
-      "source_published": "2026-12-19",
-      "source_updated": "",
-      "summary": "Analysis code, analysis-ready inputs and result tables for a two-sample summary-data Mendelian randomization study of cirrhosis and cardiovascular disease. The study asks whether genetic liability to cirrhosis is associated with coronary artery disease, heart failure, atrial fibrillation, ischemic stroke and arterial stiffness index, and how the answer depends on the variants&rsquo; effects on LDL cholesterol. The exposures are a nine-cohort European cirrhosis meta-analysis (15,225 cases, 1,564,786 controls; GCST90319877) and the FinnGen release 11 fibrosis and cirrhosis endpoint (2,338 cases, 440,301 controls); the five cardiovascular outcomes and four metabolic mediators come from published European-ancestry genome-wide association studies. No individual-level data are included. The deposit contains: (i) 41 Python and R scripts &mdash; four libraries (mrlib.py, mrpipe.py, ldref.py, susie.py), the driver run_all.py, and the analysis and figure scripts s01&ndash;s64; (ii) 102 analysis-ready input files derived from the public summary statistics: genome-wide scan extracts, instrument sets, per-SNP lookups, colocalization windows, locus extracts, and LD scores rebuilt from the 1000 Genomes EUR panel; (iii) 74 result tables, one CSV per analysis or model, covering the per-estimator panel, leave-one-out, MR-Egger, MR-PRESSO, MR-RAPS, MRlap, the contamination mixture, multivariable and mediation models, LDL-cholesterol stratification, colocalization, SuSiE fine-mapping, the alcohol-adjusted models, the composition resampling experiment and the variant-level regression on LDL-cholesterol association; (iv) the figure panels and the scripts that draw and assemble the eight main-text figures; and (v) a manifest giving the provenance of each dataset, the software environment, file sizes and SHA-256 checksums. Version 1.6.3 streamlines the deposit: manuscript typesetting code, superseded table folders, download helpers and generated 1200-dpi TIFFs were removed, leaving only the files needed to reproduce the reported numbers and figures (243 files, 153 MB). No analysis script, input or result was changed. Reuse. Code is released under the MIT licence; inputs, result tables and figure panels under CC BY 4.0. Every input is publicly available from the NHGRI-EBI GWAS Catalog or FinnGen; accessions are given in manifest/dataset_manifest.csv. Analyses used Python 3.13 and R 4.6.1 (mr.raps 0.4.1, MRlap 0.0.3.3, GenomicSEM 0.0.5).",
-      "tags": [
-        "Genetic liability",
-        "Causal inference",
-        "Summary statistics"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Cirrhosis and cardiovascular risk: Mendelian randomization estimates depend on the variants' effects on LDL cholesterol",
-      "url": "https://zenodo.org/records/25402714"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1327,6 +744,51 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "Architectura Composita: analysis code and derived data",
       "url": "https://zenodo.org/records/25402878"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "78206485fcd7442a131207ac",
+      "context_id": "bc0de9dc8a832f67019c8122",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7917,
+      "source": "zenodo",
+      "source_context_sha256": "c1462c6d0731ec3174f4f93d3eece7575e1f6f25c120e1fb4e20a3d39ab507d4",
+      "source_published": "2026-12-13",
+      "source_updated": "",
+      "summary": "This replication package accompanies the book chapter &ldquo;From Observation to Commitment: An Intervention-Scaled Assurance Framework for AI-Assisted Software Engineering&rdquo;. The framework distinguishes five classes of intervention authority: Observe, Advise, Draft, Transform, and Commit. It links what an AI system may do to the properties a software artifact must satisfy and the evidence needed to accept, reject, or escalate a proposed change. The repository provides the experimental materials for an I2 pilot evaluating acceptance gates for LLM-generated acceptance tests. Three language models generated 198 tests for 22 requirements selected from PROMISE++. The evaluation compares four gates: a pass-only baseline, a minimal gate, a fault-detection comparator, and a framework-guided gate. The package includes the experimental protocol, generation configuration, simulated implementations, generated tests, recorded outcomes, supplementary analyses, and scripts for reproducing Table 7 of the chapter. The evaluation concerns one simulated test-generation setting. It does not establish the effectiveness of the complete framework across all intervention classes. The 22 requirement texts are unchanged excerpts from PROMISE++ v1.0.0 (Elleuch Ben Ayed, Letsholo, Alrammal and Ghorbel, 2026; https://doi.org/10.5281/zenodo.23986718), licensed under CC BY 4.0. The package adds simulation fields; see PROVENANCE.md.",
+      "tags": [
+        "AI-assisted software engineering",
+        "Software assurance",
+        "Intervention authority",
+        "Acceptance gates",
+        "Requirements engineering",
+        "Large language models",
+        "Automated test generation",
+        "Software verification",
+        "Fault detection",
+        "Empirical software engineering",
+        "Reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Intervention-Scaled Assurance for AI-Assisted Software Engineering: Framework Specification and Pilot Replication Package",
+      "url": "https://zenodo.org/records/25158119"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1611,6 +1073,39 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "d59d9b62941efae1e8a34fa5",
+      "context_id": "07702ed52a854639605fec10",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "e1bd324e871e22ee6e3b2991f4518364944ebb0db29f0a80e10cba1e144a9847",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "Generative artificial intelligence has rapidly entered graphic design workflows, where posters, packaging, signs, advertisements, and social-media visuals can now be produced from brief textual prompts. This development makes it necessary to reconsider typography not merely as a decorative surface feature but as a system that carries linguistic meaning, organizes information, and directs visual attention. Although text-to-image models can generate convincing lighting, texture, objects, and spatial atmosphere, visible text often remains malformed, misspelled, or spatially unstable. Existing computer-vision research primarily addresses the problem through recognition accuracy, glyph conditioning, layout planning, multilingual data sets, and model architecture. Graphic design research, however, also requires an account of how these errors interrupt readability, naming, orientation, brand identity, and hierarchy. The present study therefore approaches generated text as a typographic and communicative object rather than only as a technical benchmark. The theoretical framework distinguishes visual resemblance from typographic correctness. A sequence may look like writing while failing to form valid letters or words; similarly, a correctly spelled word may remain weak because of spacing, alignment, scale, or hierarchy. Classical typography literature emphasizes that letterform anatomy, word integrity, spacing, and page organization jointly support readability and meaning. Research on visual text generation likewise shows that generic diffusion systems require additional glyph, position, OCR, font, or style controls to produce coherent text. TextDiffuser plans keyword layouts before image synthesis, GlyphDraw conditions generation with glyph and position information, AnyText introduces multilingual text generation and editing with OCR-based stroke embeddings, and FonTS extends the problem toward word-level typographic attributes and style consistency. These developments support the article&rsquo;s premise that visual plausibility and typographic reliability are related but distinct capabilities. The study aims to identify typographic error patterns in selected AI-generated visuals and to evaluate them in relation to readability, meaning transfer, visual hierarchy, and design integrity. Three questions guide the research: What recurring typographic error patterns occur in the selected visuals? What kinds of problems do letterform, word integrity, pseudo-text, spacing, and alignment irregularities indicate in terms of readability and meaning? How can such errors be interpreted in relation to the communicative function of posters, signs, and packaging? The study does not rank generative systems or experimentally test model architectures. The six cases were produced under different dates, prompts, and technical conditions; they are therefore treated as a qualitative document set that reveals observable error types rather than as a controlled model benchmark. A qualitative design combining document analysis and directed content analysis was employed. The material consists of six cases collected from news reports, a published academic paper, an online article and social-media posts: a bus destination sign, a strawberry shop sign, two savings-bank advertising posters considered as one visual set, a chocolate package, twelve Stable Diffusion road-sign variations, and a sign-correction example with a before-and-after comparison. Thirteen candidate visuals were initially considered. Cases were selected purposively according to their reported AI origin or AI-assisted editing, accessible source information, distinct communicative function and observable typographic irregularity. The final set contains 19 component images and 30 focal text areas reported in Table 2. A Typographic Visual Analysis Form was developed around six dimensions: letterform structure, word integrity, pseudo-text, spacing and alignment, visual hierarchy, and communicative im",
+      "tags": [],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Üretken Yapay Zekâyla Metinden Görsele Üretimde Tipografik Hata Örüntüleri",
+      "url": "https://zenodo.org/records/25058412"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "9d830fde2fc301593cf2ab5c",
       "context_id": "acbd6cc358eb6b1920752afa",
       "delivery_preview_only": true,
@@ -1721,6 +1216,51 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "The $39.75\\text{ MeV}$ Boundary Scale: Mass Injection and Couplings in the 3D-6D Higgs Membrane",
       "url": "https://zenodo.org/records/25400565"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "69b4b57536f1a29e61ff9ff2",
+      "context_id": "62a7306923aaffb8f0ef356c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "17e29e4b8d287f3a3e582dbeea5b271fab7831af7a89fbc1cc4ffbfdec8e9943",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "1 . Executive Summary (25 Points in English) The completed combined atlas spans 150 comparative phenomena organized across 100 Medical Physics plates ( MP-001 &ndash; MP-100 ) and 50 high-impact Biophysics plates ( BP-SEL-01 &ndash; BP-SEL-50 ). All dual-panel plates and batch synthesis posters adhere to a unified 3:4 vertical aspect ratio designed for high-legibility academic and archival presentation. Including 22 batch summary infographics , the complete combined architecture totals 172 visual plates . Work is partitioned into Batches of 7 (with a final 3-plate closing batch, BP-SEL-48 &ndash; BP-SEL-50 ) to preserve structural pacing and cross-batch comparability. Every plate pairs empirical or clinical framing on the left with a conceptual Lojjy Theory analog on the right. The comparative Lojjy formalism rests on four recurring variables: phase excitation shift ( ), link tension timescale ( ), dissipative energy release ( ), and balance reference ( ). Throughout the atlas, Lojjy Theory is strictly positioned as a conceptual and comparative framework rather than a replacement for experimental physics, dosimetry, or clinical medicine. Early medical physics batches establish imaging noise, contrast limits, reconstruction artifacts, and cross-modality calibration boundaries. Mid-series medical physics batches transition into spatial optical heterogeneity, ultra-high dose-rate FLASH radiobiology, oxygen depletion, and microdosimetry. Radiotherapy segments highlight motion-beam interplay, iso-dose biological divergence, distal proton RBE escalation, and planned-versus-delivered discrepancies. Radiobiological plates examine non-targeted effects, bystander signaling, abscopal coupling, genomic instability, and low-dose response noise. Dosimetry plates document small-field disequilibrium, detector saturation, ion recombination, energy dependence, and interface discontinuities. Thermal, mechanical, and electrical medical physics plates capture nonlinear bioheat transfer, perfusion feedback, strain stiffening, viscoelasticity, and field crowding. Computational medical physics plates address ill-posed inversion, correlated noise shaping, biomarker bias, cross-scanner shift, and AI-noise interactions. Closing medical physics plates ( MP-099 &ndash; MP-100 ) synthesize tumor modeling uncertainty and multiphysics energy-matter-radiation coupling. The biophysics series opens with membrane mechanics ( BP-SEL-01 &ndash; BP-SEL-05 ): buckling instabilities, raft separation, fluid transitions, leaflet asymmetry, and transient pores. Protein biophysics plates ( BP-SEL-06 &ndash; BP-SEL-10 ) contrast folding funnels, kinetic misfolding traps, disordered ensembles, co-translational folding, and amyloid fibrils. Nucleic-acid and chromatin plates ( BP-SEL-11 &ndash; BP-SEL-15 ) map DNA supercoiling, breathing bubbles, nucleosome compaction, topological loops, and nuclear condensates. Molecular motor and cytoskeletal plates ( BP-SEL-16 &ndash; BP-SEL-19 ) examine stochastic stepping, chemomechanical slippage, ensemble tug-of-war, and network remodeling. Cellular biomechanics and bioelectricity ( BP-SEL-20 &ndash; BP-SEL-26 ) cover catch-bond adhesion, migration, mechanotransduction, stochastic resonance, cellular limit cycles, and chimera synchronization. Developmental and hemorheological plates ( BP-SEL-27 &ndash; BP-SEL-33 ) trace symmetry breaking, morphogenetic folding, segmentation clocks, blood rheology, microvascular dispersion, and near-criticality. Active-matter and organismal plates ( BP-SEL-34 &ndash; BP-SEL-40 ) synthesize near-critical adaptation, network avalanches, morphological computation, collective swirls, and environmental coupling. Multiscale integrative plates ( BP-SEL-41 &ndash; BP-SEL-47 ) address compound-stress yield envelopes, active jamming, sensory gain control, hysteretic memory, and long-term predictability limits. Final frontier plates ( BP-SEL-48 &ndash; BP-SEL-50 ) extend the atlas to evolutionary rate variability",
+      "tags": [
+        "Spatially Heterogeneous Optical Response, FLASH Radiotherapy Effect, Differential FLASH Tissue Respo",
+        "Physical Dose-Biological Response Mismatch, Radiation-induced Non-targeted Effects, Radiation-induce",
+        "Intercellular Radiation Signal Propagation, Small-field Dosimetry Uncertainty, High-dose-rate Detect",
+        "Planned-Delivered Dose Discrepancy, Tissue Thermal Heterogeneity, Nonlinear Biological Heat Transfer",
+        "Electrical-Microstructural Tissue Coupling, Medical Image Reconstruction Instability, Noise Propagat",
+        "Multiphysics Coupling of Energy Matter Radiation and Biological Systems, Membrane Instability, Lipid",
+        "Amyloid Aggregation, DNA Supercoiling, Transient Base-Pair Opening, Chromatin Compaction, Topologica",
+        "Cell Adhesion Mechanics, Cell Migration Mechanics, Mechanotransduction, Noise-Driven Biochemical Sig",
+        "Non-Newtonian Blood Rheology, Microvascular Dispersion, Pulsatile Flow Instabilities, Near-Critical ",
+        "Biomechanics-Environment Interaction, Tissue Biomechanical Stability Under Compound Stress, Active P",
+        "Uncharted Frontiers of Biophysics and Complex Living Phenomena, Lojjy Theory, Phase Excitation Shift"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "THE LOJJY THEORY Comparative Atlas of Unresolved Living Systems 100 Medical Physics and 50 Biophysics Phenomena Framed Against Lojjy Theory",
+      "url": "https://zenodo.org/records/25426702"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1913,6 +1453,445 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "Computational Replication Materials for Fixed and Adaptive Disclosure and One-Field Attribution Certificates",
       "url": "https://zenodo.org/records/25400237"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "0c2b502015b8cab812cee858",
+      "context_id": "07044615bfe4be72598f061b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "ca9a85260b3d20a8f80d4058639c031fbdc45d399bc45b6461eb248a60a54258",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Data, Stata code, log file, codebook and dated analysis plan for a study of generalised trust and public finance. The package holds a world panel of 365 country-waves in 113 countries (World Values Survey and European Values Study trust; IMF general government expenditure and revenue; IMF tax revenue and grants; IFPRI sector expenditure) and a European panel of 880 country-years in 30 countries (European Social Survey trust; Eurostat social protection benefits split into structural and cyclical parts). The do-file reproduces every estimate, test and data figure from the two data files; the log is from the author's own run. The analysis plan file reproduces the plan written before estimation, its amendments, all departures from it, and the list of exploratory analyses.",
+      "tags": [
+        "generalised trust",
+        "government expenditure",
+        "social protection",
+        "state capacity",
+        "developing countries",
+        "panel data",
+        "replication",
+        "government revenue"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Replication data and code: trust, government expenditure, revenue and social protection in 113 countries, 1981-2023",
+      "url": "https://zenodo.org/records/25420086"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "06f4e46d0ede5ca677bb7a22",
+      "context_id": "efb2caea915dbfd23f2321fa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "9b3fdef0cb345bdea312699f3d471bd4333b12be2d67086d446f4e8ca5531fa4",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This archive supports independent verification of the building classification benchmark. It includes the fixed 7,604-tile manifest (6,084 training, 760 validation and 760 test), split and geographic group assignments, analysis and training code, environment requirements, and saved predictions, metrics and histories for 31 runs. It also includes segmentation and geographic sensitivity summaries, figure provenance, and scripts that recalculate the reported classification statistics from saved outputs. The archive excludes third-party imagery, imagery-bearing example panels, rasterized masks and trained weights. The corresponding author can provide seed-0 classifier weights on request.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "GeoAI for Cities: Building Class Identification via Neural Network-Based Analysis of Overhead Imagery — Reproducibility data and code",
+      "url": "https://zenodo.org/records/25399905"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "8a711d5e83a3009a219995e7",
+      "context_id": "ef836327cc6c3260c0a4697f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "70a7163e11befa9cffad8df9396eed7473dd7bc5ebd9391336d45f039b699d8f",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "A round of the Lean Kernel Arena : a snapshot of the benchmark results for proof checkers of the Lean theorem prover, comprising the rendered result site, the raw results as results.json, and the test suite the round was run against. Results are only comparable within a round, since the checkers, the tests and the Lean version they are measured against all change between rounds.",
+      "tags": [
+        "Lean",
+        "theorem prover",
+        "proof checking",
+        "kernel",
+        "benchmark"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Lean Kernel Arena, Round 2026-12",
+      "url": "https://zenodo.org/records/25419625"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f880cc5e2741547fbcc24308",
+      "context_id": "d1a0932cc1ea4516d726efe1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "589fe3f9d828f8494d5b99b6d756a2d7cfa7cd6400acfb037828e8856bff48fc",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This record contains the official artifacts accompanying the paper DroidVaryBench and DroidFuse: Benchmarking and Improving Android Third-Party Library Detection under Fine-Grained Code Transformations . The artifacts include: DroidVary and DroidFuse source code. The DroidVaryBench dataset. Runnable examples for benchmark construction and TPL detection. Documentation for artifact access and execution. Please refer to README.md for detailed instructions.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "DroidVaryBench and DroidFuse",
+      "url": "https://zenodo.org/records/25377636"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "9494bf1d1471646444d898f8",
+      "context_id": "b3bd589de321ef72b3f995d6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "b5b2a57a9f332c0c8ae39da9b286b69dc27a1a54260d4c4b828fa1e037ecd213",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Accurate hourly weather forecasting is critical for tropical coastal cities, which face challenges such as flooding, heat stress, and infrastructure disruption. This study evaluates four machine learning models – Random Forest (RF), XGBoost, Artificial Neural Network (ANN), and Long Short-Term Memory (LSTM) and their ensemble for predicting rainfall and temperature using historical data from Lagos, Nigeria (2010–2023). A chronological train-test split (80/20) prevents data leakage. For rainfall, the ensemble achieves MAE = 0.150 mm/h, RMSE = 0.428 mm/h, and R² = 0.542, marginally outperforming individual models. For temperature, the ensemble yields MAE = 0.124 °C, RMSE = 0.193 °C, and R² = 0.952, with LSTM alone attaining the best accuracy (R² = 0.955). Temperature is highly predictable due to strong autocorrelation, while rainfall remains challenging because of zero-inflation and convective nature. Our results provide a benchmark for machine-learning-based weather prediction in tropical coastal environments and highlight the need for two-stage rainfall models.",
+      "tags": [
+        "Machine Learning",
+        "Ensemble Learning",
+        "Rainfall Prediction",
+        "Temperature Forecasting",
+        "LSTM",
+        "Tropical Coastal City",
+        "Lagos"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Predicting Hourly Rainfall and Temperature in a Tropical Coastal City: An Ensemble Learning Approach",
+      "url": "https://zenodo.org/records/25390940"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "cddc499ce1315810eca7974f",
+      "context_id": "b0431c1c8fc01890fdc64f99",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "760db4bb440d0fcdf9bfc0ae56c5fa85c97236b546cb6ae981d547c727ac17ac",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "MATI v1.0 This is the first official release of MATI (Multimodal Abduction-to-Transfer through Induction) , accompanying our KDD 2027 paper: Decoupling Search-Space Bias in Multimodal Abduction-to-Transfer MATI is a benchmark for evaluating structured, multi-stage reasoning in vision-language models across three interconnected stages: Hypothesis Abduction (HA), Rule Induction (RI), and Transfer Reasoning (TR). What's Included MATI-Full : 8,824 episodes across 11 fine-grained domains. MATI-1K : A stratified subset of 1,000 episodes for computationally efficient evaluation. Dataset Construction : Research code for benchmark construction and data processing. Evaluation Toolkit : Prompt preparation, prediction parsing, and evaluation metrics, including normalized F1 (nF1). Experimental Results : Zero-shot model predictions, experimental results, and analysis supporting the paper. Documentation : Dataset specifications, image reconstruction instructions, and evaluation guidelines. Dataset Access MATI-1K and the associated metadata are included in the repository. To access MATI-Full, download MATI-Full-v1.0.tar.gz from the release assets and extract it in the repository root. Source images are not redistributed due to the licensing terms of the original datasets. Please refer to the Image Reconstruction Guide for instructions. Resources Paper Dataset Card Evaluation Guide Changelog License Code: MIT License MATI annotations: CC BY-NC 4.0 Source images remain subject to their original licenses. Citation If you find MATI useful in your research, please consider citing our KDD 2027 paper.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "MATI: Multimodal Abduction-to-Transfer through Induction",
+      "url": "https://zenodo.org/records/25400376"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "7775635f043aff056800579b",
+      "context_id": "af9890f9d442841d999b791d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "86f00105d1fccd32b3ca602112b7244849acfc8cd0112381c6cc037eb5d98f85",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "A single zero-dependency Python suite audits all nine qubits, all twelve tunable couplers, and all twenty-four directed mid-circuit measurement edges of QuTech's Tuna-9 processor directly from cloud cQASM 3.0 &mdash;catching intermittent q[0] readout latches, chip-wide 1Q orientation parity ( s_X s_Y s_Z = &minus;1 vs. QX emulator), sub-microsecond coupler memory on CZ(1,4) , and real-time non-stationary drift via an exact common-filtration hybrid martingale ( E_hybrid ) paired with full-bandwidth DFT scanning. Version 2.0.3 provides the fully sanitized, self-runnable diagnostic and compiler-guardrail release ( github.com/kadlecr/tuna9-xray ) validated across Waves 1&ndash;8 (&gt;1,400 live hardware jobs, &gt;18.8M shots on Tuna-9 ): tuna9_xray_suite.py (34 quick / 71 full jobs, 4/4 exact 9-qubit statevector self-tests): Covers SPAM &amp; checkerboard crosstalk ( M0 ), 3-axis orientation parity &amp; within-shot reset ( M1 ), bipartite T1 &amp; Ramsey detuning ( M2 &ndash; M3 ), 12-edge 10&times;CZ plasmon/leakage stress ( M4 ), Mirror RB with pairwise covariances, Two-Mirror Bell-Walsh, 1Q amplitude ladder, unpooled Bell lower bounds &amp; 4&times;CZ complex conditional-phase demodulation ( M5 ), coupler reload &amp; DD contrast ( M6 ), all 24 directed MCM edges ( M7 ), and duration-matched Shadow Sentinel, Mermin-3 &amp; drift canaries ( M8 ). tuna9_realtime_xray.py v2.0.1-M9 : Real-time single-shot raw_data monitor combining the exact finite-exchangeability E_hybrid martingale (Ville bounds) with a full-bandwidth DFT periodogram sentinel. tuna9_protected_compiler.py v2.0.0 : OpenSquirrel compiler guardrails implementing Zero- Rz physics isolation, 600 ns measurement ringdown, (2,4)||(5,7) parallel-CZ serialization, CZ(4,6) wait(2) seam guard, I_XX echo, and single- X Clifford frame generation. Software license: MIT. Associated characterization preprints: Concept DOIs 10.5281/zenodo.25326224 (Preprint #4, v2.0.0 ), 10.5281/zenodo.25218197 , 10.5281/zenodo.25218331 , 10.5281/zenodo.25218366 . AI-assisted research tooling developed, verified, and supervised by Robert Kadlec (Masaryk University).",
+      "tags": [
+        "quantum hardware diagnostics",
+        "QuTech Tuna-9",
+        "cQASM 3.0",
+        "OpenSquirrel",
+        "superconducting qubits",
+        "benchmarking",
+        "Quantum Inspire"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "TUNA9-XRAY v2.0.3: Self-Runnable Unified Gate-Level & Time-Resolved Diagnostic Suite for QuTech Tuna-9",
+      "url": "https://zenodo.org/records/25419903"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "94ddcdcaffe6cd10c41250a4",
+      "context_id": "7699582de54d8a2fc09452cf",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "1b31fef84b5745dd43ae16795767588691d44440e85dbaaa6d8235c2c709801d",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Language barriers remain a significant challenge to effective communication and navigation in multilingual urban environments, particularly for low-resource African languages such as Yoruba. Existing speech translation systems often exhibit poor performance on Yoruba due to limited linguistic resources, tonal complexity, and inadequate support for domain-specific and location-aware expressions. This study presents the design, implementation, and evaluation of a real-time bidirectional English–Yoruba Speech-to-Speech (S2S) translation system tailored for directional communication within Akure, Ondo State, Nigeria. The proposed system adopts a cascaded neural architecture comprising Automatic Speech Recognition (ASR), Neural Machine Translation (NMT), and Text-to-Speech (TTS) synthesis, integrated into a Flask-based web application for real-time interaction. To address the scarcity of localized language resources, a custom corpus containing 100 English– Yoruba directional phrase pairs across six semantic categories was developed and used for system evaluation. Translation performance was assessed using BLEU, Translation Edit Rate (TER), Token Accuracy, and human evaluation by native Yoruba speakers. Experimental results demonstrate that Large Language Model (LLM)- based translation significantly improves semantic fidelity and conversational fluency, with the moonshotai/kimi- k2-instruct-0905 model achieving the highest mean BLEU score of 24.28% and the lowest average TER of 50.65%. Human evaluation further confirmed high levels of tonal accuracy, intelligibility, and contextual appropriateness of the synthesized Yoruba speech. The study demonstrates the feasibility of integrating modern LLMs with speech technologies to support real-time communication for low-resource languages and contributes a localized benchmark dataset and an end-to-end translation framework that can facilitate language inclusion, improve navigation, and enhance accessibility in multilingual African communities.",
+      "tags": [
+        "Bidirectional translation, Yoruba, Speech-to-Speech, YarnGPT, Low-resource NLP, TER"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Development of a Bidirectional English-to-Yoruba Route Language Translation System",
+      "url": "https://zenodo.org/records/25390913"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "2c3b232b71b69d5f37553f09",
+      "context_id": "62bb5fa00ccff324bf1f2ea6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "138d657cf755d3bc64f10c909dad2296d84f12c0b5a476a6aa2fdd1d5fb1a3d1",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This record contains the data, code and analysis scripts supporting the article \"Off-site fitted charges extend QM/MM electrostatic embedding to atomic multipoles at point-charge cost\" (E. Black, S. Bonfrate, T. Fay, M. Huix-Rotllant). Off-site fitted charges (OFC) represent the atomic multipoles of a quantum-mechanical region as point charges placed on Lebedev-type sites around each atom. This gives multipolar QM/MM electrostatic embedding at the cost of a point-charge model.&nbsp;Contents, organised by section of the article: 2_method : Lebedev point sets and quadrature levels. 4.1_accuracy : electrostatic potential and response benchmark on 73 molecules (including the Kramer set), conformers, ion scans and molecular electrostatic potential maps. 4.2_cost : timings for Ace-(Ala)n-NMe peptides in water. 4.3_boundary : link-atom treatment of the alanine dipeptide. 4.3_dynamics : QM/MM molecular dynamics (energy conservation, chloride in water, pyrazine). common : geometries and reference data. code : the implementation of the method (interfaced with OpenMM and PySCF) and shared plotting utilities. Each folder contains the raw inputs and outputs, the analysis scripts, and the scripts that produce the tables and figures of the article and its Supplementary Information. README.md explains how to rerun everything, and environment.txt lists the software versions.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Data and code for \"Off-site fitted charges extend QM/MM electrostatic embedding to atomic multipoles at point-charge cost\"",
+      "url": "https://zenodo.org/records/25399839"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "6ecbdeb3aeb3e9930cb35fa2",
+      "context_id": "4cc4f8ca67fc7a3f8d58985c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "consensus"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "de7ffc39c7886379bf72d050e0266baab02af3146273c743fc0aaa501c1e83da",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Audio and video recordings of 365 sound-producing actions, one made every day through 2022 by Alexander Refsum Jensenius, with independent labels from three raters describing each sound by its shape on Pierre Schaeffer's typology: impulsive, sustained, or iterative. The collection accompanies the book Sound Actions: Conceptualizing Musical Instruments (MIT Press, 2022) and contains examples of couplings between sound-producing objects and (inter)actions. Creators: Alexander Refsum Jensenius (ORCID 0000-0001-6171-8743), recordings; Jinyue Guo (ORCID 0009-0003-7438-1483), annotation and analysis Publisher: fourMs Lab, University of Oslo Data collected: 1 January to 31 December 2022, in everyday indoor and outdoor settings Licence: CC BY 4.0 How the recordings were made One recording a day, with mobile equipment: a Røde VideoMic Me-C microphone on a Samsung Galaxy S21 Ultra phone, usually on a tripod. The phone recorded H.264 video at 3840×2160 and 60 frames per second, with stereo AAC audio at 48 kHz. Each take was trimmed at the beginning and end with FFmpeg by stream copy, and a few had hum removed from the audio. The files in MP4/ are scaled down to 1920×1080 and re-encoded as H.264 with x264 at CRF 23, to keep the record small, but keep the phone's frame timing: 357 run at 60 frames per second, 7 at an average of 59 or 61, since the phone's frame rate varies a little, and 030 at 25: its camera take is damaged, so that file is the one from version 1. The full-resolution takes are not deposited. This is version 2.1 of the record. It adds a Freesound link and the series to overview.csv and sections 2 and 8 on single-file downloads and on reuse; the data files are those of version 2. Version 1 holds the same files, except that its videos were resampled to 25 frames per second. The recordings are close-miked and isolated, so they capture the sound action, not the room it happened in. Each file is one action but often several operations: locking a basement storage room is closing the door, closing the hatch, inserting the lock and closing it, with keys in the hand throughout. Treating one file as a single atomic event is often wrong. Some actions were recorded as deliberate series, consecutive steps of one activity, such as boiling an egg (253 to 257). The series column of overview.csv names the 8 series, which hold 20 actions. Contents WAV/ : 365 audio files, mono, 48 kHz, 16-bit PCM. MP4/ : 365 video files with audio. JPG/ : 365 still frames, one from each recording. Labels/ : 5 files of human annotations (section 3). overview.csv : one row per action, with title, duration, labels, the three filenames, a video link, a Freesound link and the series it belongs to, if any. statistics.json : the summary figures in section 4, machine-readable. label-corrections.csv and correct-labels.py : the rule that derives the consensus columns from the rater columns, and every cell it changed (section 5). blogpost-2022-01-01.txt and blogpost-2022-12-31.txt : the project's statement of intent and its account of the finished year. SHA256SUMS.txt and self_check.py : checksums of every data file, and a script that checks a download against them. Files are named SoundAction NNN - Title , with NNN running 001 to 365 and matching across the three media folders. overview.csv is the index. In all, 1106 files and about 2288 MB, not counting this README and the metadata files. The files come as four archives, so a reader can take only what they need: sound-actions-audio.zip ( WAV/ ; 326 MB), sound-actions-video.zip ( MP4/ ; 1.9 GB), sound-actions-stills.zip ( JPG/ ; 84 MB) and sound-actions-labels.zip ( Labels/ , label-corrections.csv , correct-labels.py ; under 1 MB). The README, overview.csv , statistics.json , the two blog posts, SHA256SUMS.txt , self_check.py , CITATION.cff and LICENSE.txt are loose. Unpacking the archives into the folder that holds the loose files gives the tree described here; self_check.py checks whichever parts are present. Zenodo ",
+      "tags": [
+        "sound action",
+        "reduced listening",
+        "Schaeffer",
+        "sound object",
+        "everyday sound",
+        "audio",
+        "video",
+        "annotated dataset",
+        "embodied music cognition",
+        "musical instruments",
+        "music technology",
+        "sound and music computing",
+        "fourMs"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "365 Sound Actions",
+      "url": "https://zenodo.org/records/25398502"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "fbbbd581f8fbd4254d7ebba5",
+      "context_id": "2c8a7f705f10e18d60b930ed",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "e39dcd3c867d732d3211ab91b285a5de4394e90454c7116abfeaae9b78a8d99a",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Abstract This note describes how the script fp_c0_refs.sh turns a folder of openly published French court decisions (DILA, Licence Ouverte 2.0) into purely descriptive observations. It finds people named with the titles M. or Mme, the legal references cited (CC, Cass., CE, CEDH, CJUE) and the political parties named. It links people who are listed side by side, groups them into communities by label, and computes for each person a duty position and an equilibrium position, using a Friedkin&ndash;Johnsen model. Each person is then labelled as staying, drifting or captured by C0. The script uses no randomness, so results are repeatable. Because the resources for a random benchmark were not available, the analysis is neither explanatory nor predictive. Every figure shown carries a source on a gouv.fr address.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Applied Open Data: A French Deontological Drift",
+      "url": "https://zenodo.org/records/25400729"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f6e108d1b6c78f42887bf862",
+      "context_id": "297e85e14128d33e7ccf2219",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "02734ad7a8a705ee46c3143080b1fcd944bcf72b3078240206549c70ec86c238",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "DeepEarth is an open-source finite-element code for subduction-zone and mantle-convection models, built on PETSc through petsc4py. It solves the incompressible Stokes equations with temperature- and strain-rate-dependent viscosity, coupled to the energy equation, with Taylor-Hood elements on triangles (P2-P1) or quadrilaterals (Q2-Q1), fully implicitly with Newton's method. Every solver, preconditioner and nonlinear method can be chosen at run time; the defaults use geometric multigrid with a Schur-complement field split, MPI-distributed DMPlex meshes, and run on GPUs through PETSc's CUDA, HIP or Kokkos backends. The release includes the benchmark inputs, scripts and results (Blankenbach et al. 1989, van Keken et al. 2008, Wilson and van Keken 2023, Tosi et al. 2015, SolCx/SolKz, manufactured solutions) and the comparison harness for ASPECT and CitcomCU. Manual: https://vbhavsar16.github.io/DeepEarth/",
+      "tags": [
+        "geodynamics",
+        "subduction",
+        "mantle convection",
+        "finite elements",
+        "PETSc",
+        "multigrid",
+        "GPU"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "DeepEarth: PETSc-based modelling of subduction zones and mantle convection",
+      "url": "https://zenodo.org/records/25403093"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
