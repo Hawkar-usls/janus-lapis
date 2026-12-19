@@ -1,0 +1,1840 @@
+{
+  "batch_id": "bf4952402122722118c3",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "66d3c8232bc99ef0e4995898",
+      "context_id": "2767c4981559637336364b21",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.9583,
+      "source": "zenodo",
+      "source_context_sha256": "a018323371c726ee351940e97fbb9b041e30896c0b0d659b2a811f009857c93e",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "This replication package contains the Python source code, cluster topology specifications, trace calibration audit logs, summary benchmark tables, and publication figures for: Mitrevski, P., Ristevski, B., &amp; Savoska, S. &ldquo;Resource-Aware Scheduling and Performance Evaluation of Multi-Omics Network Pipelines on Heterogeneous HPC Clusters&rdquo; Archive Contents preprocess_workload.py: Normalizes Slurm accounting logs (MIT Supercloud / KIT ForHLR II) across strictly non-overlapping 14-day windows, calibrates per-partition background load to target occupancy, logs clamping/rescaling statistics, and injects parameterized 3-stage multi-omics DAGs simulator.py: Discrete-event Slurm cluster simulator supporting multi-dimensional TRES (CPU, RAM, GPU), dependency chains, single-allocation bundle baselines, stage-decomposed policies, and background-only verification run_sensitivity.py: Automates disjoint two-week replications across 10%, 25%, and 40% foreground workload shares, runs background-only occupancy verification and milder hardware-mismatch penalty sensitivity checks, and generates sensitivity table analyze_results.py: Computes paired replication summaries with 95% Student-t confidence intervals, exact two-sided paired Wilcoxon signed-rank tests, matched-pairs rank-biserial correlation, results table, ablation summary, and penalty sensitivity plot_architecture.py: Generates the architecture pipeline - the unified multi-omics DAG, embedded HFPN kernel, and heterogeneous Slurm partition architecture. sweep_workspace/sim_inputs/: Cluster topology specification and per-replication trace calibration audit logs paper_figures/: Publication-grade figures, aggregated replication CSVs, and LaTeX summary tables Reproduction Instructions ```bash pip install pandas numpy pyarrow scipy matplotlib Jinja2 python3 run_sensitivity.py --format mit --input ./slurm-log.csv --workdir ./sweep_workspace --figdir ./paper_figures --rho-bg 0.50 python3 analyze_results.py --workdir ./sweep_workspace --figdir ./paper_figures python3 plot_architecture.py --outdir ./paper_figures ```",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Replication Package for: 'Resource-Aware Scheduling and Performance Evaluation of Multi-Omics Network Pipelines on Heterogeneous HPC Clusters'",
+      "url": "https://zenodo.org/records/25260368"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "9dbd09884ef1acc7ca6ec2ed",
+      "context_id": "e85b6a17fde7a353259f8807",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.625,
+      "source": "arxiv",
+      "source_context_sha256": "c43830e8a1ddedcc2b39f0be051a881c1fbb3bd72a0c391ead7fbe9884cb67a2",
+      "source_published": "2026-12-15T08:16:54Z",
+      "source_updated": "2026-12-15T08:16:54Z",
+      "summary": "Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically incorporate CPG knowledge in two forms: external or parametric. External approaches commonly rely on retrieval-augmented generation (RAG), which injects large amounts of retrieved CPGs into the model context, following a \"Guideline as Context\" paradigm. Parametric approaches encode guideline knowledge into model parameters, yet still fail to transform guidelines into explicit, traceable, and easily updatable decision control logic. To address these limitations, we propose CPGAgent, a guideline-grounded framework that introduces a \"Guidelines as Control Logic\" paradigm for multimodal sequential clinical decision-making. Our main idea is to encode CPGs as latent guideline memory slots and dynamically activate relevant slots according to evolving patient states, enabling guideline-guided trajectory planning. For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. We further develop a guideline-grounded evaluation framework with trajectory-planning rubrics, assessing guideline-consistent planning across the entire clinical trajectory. Experiments show that CPGAgent achieves the best overall trajectory performance across three cancer types, performing comparably to the strongest baseline on LUAD and outperforming the strongest baselines by 4.1 and 3.6 points on UCEC and NPC, respectively. Anonymized code is provided in the reproducibility statement.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+      "url": "https://arxiv.org/abs/2612.23986v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "05a198d0bbea8e101e100398",
+      "context_id": "e7899e06a25520f52700c7d1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "zenodo",
+      "source_context_sha256": "4a7ed388d67b90516c0b53cffed19e7cae8558f5b9f72946d57d37542abef7c3",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Neuraxis evaluates whether a software controller can combine fast admissible-action selection with selective delegation to slower planners. Twelve methods are compared across twenty software-operation families, six variants, and ten seeds, for 14,400 core episodes. Seven methods solve every core episode. The proposed resource-versioned outcome-aware controller M12 solves 1,160 episodes versus 1,200 for the guarded baseline, with substantially higher decision latency. Four component ablations match full M12 task success, and both fitted allocation gates select never-defer. A separate 288-episode structural-transfer lane records 24/24 successes for M04 and 21/24 for M12. A distinct 1,536-episode semantic-transfer lane records 38/128 for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired episodes and wins two against M09. The event-response analysis of 4,320 frozen episodes is exploratory and does not change the core result. The evidence supports neither an M12 advantage nor a measurable task-success contribution from its named components on these evaluated suites. The operational workbench uses a deterministic prerequisite policy and does not route tasks through M12. The work contributes an auditable software-action testbed and a falsifiable evaluation of fast and slow allocation, with negative findings about benchmark saturation and cancellation handling. It also documents every implemented method, data contract, evidence lane, and validation boundary for reproduction and extension. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
+      "tags": [
+        "software control",
+        "action brokerage",
+        "metacontrol",
+        "deliberation allocation",
+        "reproducible evaluation",
+        "typed action contracts",
+        "effect broker",
+        "resource revisions",
+        "outcome-aware metacontroller",
+        "guarded finite-state controller",
+        "benchmark saturation"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Fast Software Control and Bounded Deliberation: Methods, Evidence, and Limits",
+      "url": "https://zenodo.org/records/25292225"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "84d415b2b73315a57f6096ad",
+      "context_id": "d51443874a905746e494d4aa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.3333,
+      "source": "arxiv",
+      "source_context_sha256": "61f7c8c1630d9cee8bb914998f91553b1f7af5d9a349b7fe78533f04745205ae",
+      "source_published": "2026-12-16T15:31:44Z",
+      "source_updated": "2026-12-16T15:31:44Z",
+      "summary": "Multivariate time-series forecasting remains fragile under phase shifts, recurring regimes, and non-stationary dynamics. Existing approaches commonly encode local history into a single latent state or retrieve one matching pattern, limiting their ability to represent several plausible temporal phases. We propose PhaseOT, a forecasting framework that formulates global temporal reasoning as structural phase-hypothesis alignment. PhaseOT constructs multiple candidate trajectories from a learnable global phase memory and compares them with the current history using a joint cost over value, slope, curvature, and cyclic offset. A differentiable entropic Sinkhorn solver computes a globally normalized transport plan between local temporal states and candidate phases. Barycentric projection produces an aligned phase representation, while the expected transport cost and entropy provide a confidence signal that controls its fusion with local history. A low-rank channel mixer supports scalable multivariate interaction without constructing a dense channel-dependency matrix. Compared with nine baselines on eight benchmarks, PhaseOT consistently ranks consistently among the two strongest methods in average MSE and MAE across all eight datasets, while maintaining controlled memory growth on high-dimensional data. Structural-cost ablations identify value matching as the dominant cue, with smaller gains from the derivative terms, while phase-resolution ablations validate globally coupled transport and the learned phase prior.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.26795v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "458ecdc43272bd5ffdb2120b",
+      "context_id": "f77db4fbb8d8d213ef1cae7b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.1667,
+      "source": "zenodo",
+      "source_context_sha256": "7d30ac4cd79704f3f2d7800e8d7049c5e1c32826a5b4beaf3dd979ee04e93081",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Version 2: 268-item benchmark (133 positives, 135 negatives); the 178-item freeze used for RQ4 and the Vul-RAG baseline is in data/freeze178/.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Replication package for \"The Non-Locality of Configuration-Dependent Vulnerabilities: Why Static Analysis and LLMs Cannot Attribute the Non-Local Deciding Configuration\"",
+      "url": "https://zenodo.org/records/25294720"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "b0c1335ec5868fb67e64e0df",
+      "context_id": "5916b1db13e5a47edd2c62b4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "zenodo",
+      "source_context_sha256": "3d045f9a24f4861123fdd25d6ca350932c9b34dc02819743a57200b1591eb03c",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "# Replication package **Paper:** The revenue side of automatic stabilization: tax revenue, government spending and output volatility in T&uuml;rkiye This package contains the data and R code that reproduce every table, figure and number reported in the paper, including the additional checks cited in the text and footnotes. ## Contents ``` README.md &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; this file run_all.R &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; master script: runs Steps 1-7 in order data/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; raw series from EVDS (20 CSV files) and series_list.csv code/ &nbsp; 01_monthly_data.R &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;monthly fiscal ratios and controls &nbsp; 02_monthly_volatility.R &nbsp; &nbsp;monthly volatility measures (rolling SD, AR(1)-GARCH(1,1)) &nbsp; 03_monthly_estimates.R &nbsp; &nbsp; monthly linear models and threshold tests &nbsp; 04_quarterly_data.R &nbsp; &nbsp; &nbsp; &nbsp;quarterly fiscal ratios, controls and volatility measures &nbsp; 05_quarterly_estimates.R &nbsp; quarterly linear models, components, checks, threshold tests &nbsp; 06_paper_tables.R &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Tables 2-5 and the quadratic-term footnote &nbsp; 07_figures_and_checks.R &nbsp; &nbsp;Figures 1-2 and the additional checks output/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; results written by the scripts ``` ## Requirements R (version 4.x; the results were produced with R 4.6.1) and the packages `zoo`, `sandwich`, `lmtest`, `fGarch`, `ggplot2`, `cowplot` and `tidyr`: ```r install.packages(c(\"zoo\", \"sandwich\", \"lmtest\", \"fGarch\", \"ggplot2\", \"cowplot\", \"tidyr\")) ``` ## How to run Set the working directory to this folder and run the master script: ```r setwd(\"path/to/replication_package\") source(\"run_all.R\") ``` All scripts use paths relative to this folder. The full run takes about two minutes; most of the time is spent on the bootstrap of the threshold tests (999 replications). Random seeds are fixed, so the bootstrap p-values are reproduced exactly. The steps can also be run one at a time in numerical order, since each step reads the files written by the previous ones. ## Data All series were retrieved from the Electronic Data Delivery System (EVDS) of the Central Bank of the Republic of T&uuml;rkiye in November 2026. Each file has two columns, `date` (`YYYY-M` for monthly, `YYYY-Qq` for quarterly series) and `value`. `data/series_list.csv` gives the EVDS code, definition, frequency, unit and coverage of every series. The national accounts are compiled by the Turkish Statistical Institute and the central government budget by the Ministry of Treasury and Finance; both are distributed through EVDS. Later vintages of these series may differ slightly because of revisions. ## Variables constructed by the code Quarterly (`output/quarterly_data.csv`, Step 4): | Variable | Definition | | :-- | :-- | | `gdp_growth` | 100 &times; log change of real GDP | | `vol4`, `vol8` | rolling 4- and 8-quarter standard deviation of `gdp_growth` (`vol4` is the baseline dependent variable) | | `absdev` | absolute residual of an AR(1) model for `gdp_growth` (non-overlapping measure) | | `vip4` | rolling 4-quarter SD of quarterly industrial production growth | | `exp_total`, `exp_noninterest`, `exp_interest`, `exp_personnel`, `exp_goods`, `exp_transfers`, `exp_capital` | central government expenditure and its components, four-quarter sums as percent of four-quarter nominal GDP | | `tax` | tax revenue, same construction | | `exp_total_q`, `tax_q` | quarterly ratios adjusted with quarter dummies (non-overlapping alternative) | | `gov_cons`, `hh_cons`, `investment`, `openness` | government consumption, household consumption, gross fixed capital formation, and exports plus imports, as percent of GDP (four-quarter sums) | | `inflation`, `reer_change` | annual log change of the quarterly average CPI and real effective exchange rate, percent | Mon",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "The revenue side of automatic stabilization: tax revenue, government spending and output volatility in Türkiye",
+      "url": "https://zenodo.org/records/25343056"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "1aae4197fb0c6776fd08ce2d",
+      "context_id": "69a2b21232cf661194296d76",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "241b38bf08aa111fcfeae3c3cb472ed95ec21475881639fd72d84338c9aaaaef",
+      "source_published": "2026-12-16T18:59:31Z",
+      "source_updated": "2026-12-16T18:59:31Z",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.27226v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "ddaddfff31b883105e8e62a5",
+      "context_id": "99de407b3ddc795c55b205dd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.7917,
+      "source": "zenodo",
+      "source_context_sha256": "9598a65b3dc223ae800102d2b5d8226d256a0bcba03bc06cb6d5f6eedf5a5c0a",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "ContextGuard recovers failed sensor channels from their synchronized peers before an unchanged probabilistic forecaster is called. It estimates regularized cross-channel structure on an early training segment, calibrates a bounded per-channel weight on a later segment, and activates recovery only when the calibrated improvement over the pooled-mean fallback exceeds a fixed threshold. Observed coordinates and clean contexts are returned unchanged, and the method is fitted in closed form from historical data without gradient-based training. This record contains seven files. contextguard-v5.0.0.zip: snapshot of https://github.com/XingjianZhang-dev/contextguard at tag v5.0.0. It holds the method as a Python package; the evaluators, job scripts and pinned environments of all experiments; the analysis scripts that regenerate every table and figure of the article from the run records; the derived per-run metrics, statistical summaries, LaTeX tables and figures; and unit, reference-equivalence and record-consistency tests. contextguard_records_v3.0.0.zip: run records (manifest and window-level result arrays) of 1,760 runs of the original study and 3,184 runs of the first revision: ridge-regression and Ledoit-Wolf reconstruction with and without the calibration gate, a cross-fitted gate, six held-out GIFT-Eval configurations, a third frozen forecaster (TiRex), and native missing-value input. This file is unchanged since version 3.0.0. contextguard_records_v4.0.0_new_sources.zip, contextguard_records_v4.0.0_calibration_baseline.zip and contextguard_records_v4.0.0_helix.zip: run records of 1,761 runs of the second revision. They cover four sensor networks from outside GIFT-Eval (UCI Appliances Energy; Beijing Multi-Site Air Quality with PM2.5, PM10 and NO2) with three forecasters; every ContextGuard cell of the study with the gate calibrated against the deployed fallback; HELIX trained with a ten-times larger budget and three seeds on the primary configurations, and HELIX on held-out configurations and the new networks, with all training logs; and the reference cells of the evaluator checks. These files are unchanged since version 4.0.0. contextguard_records_v5.0.0_gate_variants_primary.zip and contextguard_records_v5.0.0_gate_variants_new_sources.zip: run records of 1,300 runs of the third revision. They separate the two components of the calibration gate, the continuous weight and the threshold, in a 2 x 2 design (ungated, weight only, threshold only, complete gate, with the topology reference) on the 160 primary cells and on 80 cells of the four sensor networks, with Chronos-2 and TimesFM 2.5, and include 100 runs that check the reuse of forecasts in the evaluator. Every run records its dataset fingerprint and model hash, and every record file carries SHA-256 checksums of its contents. In the repository, \"make records\" downloads the six record files, verifies them and unpacks them into one folder. Benchmark data (GIFT-Eval; UCI Machine Learning Repository) and model weights (Chronos-2, TimesFM 2.5, TiRex) are not redistributed; they are referenced by pinned revisions and hashes.",
+      "tags": [
+        "time-series foundation models",
+        "sensor dropout",
+        "missing data",
+        "probabilistic forecasting",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "ContextGuard: Reliability-gated repair for frozen time-series foundation models under sensor dropout",
+      "url": "https://zenodo.org/records/25400777"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "371a11e508c16ec8341fe901",
+      "context_id": "b87ac483c3672fc7c75b17fe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4583,
+      "source": "zenodo",
+      "source_context_sha256": "a21d1fdf570e597e9411a13b16ea33332d79bab7f974d759e31881447672e1f7",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 9; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25401776"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "63aabc2842ddff5ebdf97c24",
+      "context_id": "7e510d6e11462108ee704e4e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4583,
+      "source": "zenodo",
+      "source_context_sha256": "d6de493097a45006fd852e6cfed1d698f33151f74f2001a0a7833f6cb7d6e04d",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Analysis code and derived data supporting Architectura Composita: Thresholds Built from Thresholds &mdash; from Base-Pair Opening to the Replication Initiation Decision (Rahman). The manuscript treats replication initiation as a decision whose input terms are themselves the outputs of lower thresholds, composed across insulated levels, with a power-mean exponent at each level reporting how that level's steps are arranged. This deposit holds the computational material behind that account. It contains two kinds of material, and the distinction is stated explicitly rather than left to the reader. The reanalysis of Yoshida et al. (2014) reported in Section 6.2 is reproducible end to end from architectura_composita_yoshida.py , which retrieves the tracks from GEO, masks positions lacking coverage, extracts per-origin activity, and computes the disattenuated rank correlations and the exponent profile. The simulations of Sections 2, 4 and 5 are present as an independent reconstruction: the original scripts were not retained, and exponent_benchmark_reconstruction.py rebuilds the combination-exponent benchmark from the methods described in the manuscript, with constants chosen afresh. Under that independent parameterization every tested mechanism returns an exponent on the expected side of zero, while the magnitudes depend on the operating point &mdash; the result described in Section 4.2 as operating-point confounding. A second analysis, added in this version, tests the Section 6.2 account by prediction rather than inspection. Competing accounts of what raising the limiting initiation factors does &mdash; a shared drive with fixed origin-specific terms, against competition for a recycling pool &mdash; are fitted to four fifths of the origins and scored on the held-out fifth, against a measurement noise floor estimated from replicate agreement. Neither predicts individual origins, because both assume each origin keeps a fixed term of its own; corrected for noise, about a third of the origin ordering changes when the factors are raised. Also included are the surviving original data-retrieval and extraction scripts, unedited; the derived tables underlying Figures 7 to 10; and a manifest with a SHA-256 for every file. Primary data are public: GEO GSE40696 and GSE57617, SRA SRP040498, and the ARS annotations of the Saccharomyces Genome Database R64.",
+      "tags": [
+        "DNA replication initiation",
+        "origin firing",
+        "threshold model",
+        "indentifiability",
+        "Saccharomyces cerevisiae",
+        "Escherichia coli,",
+        "power mean",
+        "combination rules",
+        "origin efficiency metric",
+        "profile likelihood",
+        "computational reproducibility",
+        "replication timing",
+        "cross validation"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Architectura Composita: analysis code and derived data",
+      "url": "https://zenodo.org/records/25402878"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "5bf4e3b9d5081fea0fcfccfc",
+      "context_id": "3f66fef74b08856373ae3fb1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "reproducibility"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.3333,
+      "source": "zenodo",
+      "source_context_sha256": "c1f90a6b747b0110c7fb76ee6b0bb85b6c1449f4245dd855f98444ffe7bbd897",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "This archive accompanies the article \"SWAP-KG: Gated Knowledge-Graph Features for Ingredient Substitution and What They Learn Beyond Memorization\" by Kapil Krishnan and Mukesh Kumar Rohil, BITS Pilani. SWAP-KG is a context-aware ingredient-substitution ranker for the Recipe1MSubs benchmark. It adds knowledge-graph features through zero-initialized gates. In a pre-specified test, it raised mean reciprocal rank on unseen pairs from 0.0382 to 0.0468 (22.5%). A simpler baseline with one embedding per canonical name group did better on unseen pairs. On this benchmark, the knowledge that generalizes is name identity, so better entity resolution is the first investment for food knowledge graphs. The archive contains: all pre-specified plans with their OpenTimestamps proofs; the evaluation registry (58 entries, 7,384 model scorings); every per-record test output with SHA-256 manifests; nine NumPy-only verifiers that recompute every reported test table; minimal training code for the tuned baseline and SWAP-KG; the supplementary document and its data files. The record holds six loose files (README, citation, licences, supplement PDF, checksums) and ten zip files grouped by content. To restore the full archive, extract all zips into one folder as described in README.md; CHECKSUMS.sha256 lists the SHA-256 of every file. Recipe1M and Recipe1MSubs are not redistributed; obtain them from their original sources. Code is released under the MIT License; results, derived data and documentation under CC BY-NC 4.0. Corresponding author: Mukesh Kumar Rohil ( rohil@pilani.bits-pilani.ac.in ).",
+      "tags": [
+        "knowledge graphs",
+        "ingredient substitution",
+        "food computing",
+        "recipe representation learning",
+        "entity resolution",
+        "FoodOn",
+        "Recipe1MSubs",
+        "pre-specified analysis",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "SWAP-KG: Gated Knowledge-Graph Features for Ingredient Substitution and What They Learn Beyond Memorization (code, results and verification archive)",
+      "url": "https://zenodo.org/records/25345558"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "453a1801d64f32578bbc83ac",
+      "context_id": "4c444e2a163937d3bcbc04aa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2917,
+      "source": "zenodo",
+      "source_context_sha256": "86888987e99d0fcb830249c85d8716a96d18c80dcb0600031bb52f0f8d846c8d",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "This dataset contains the geospatial inputs, derived indicators and model outputs used in a methodological diagnosis of two sources of bias in residential-scale land surface temperature (LST) modelling: (i) selection bias induced by the built-up masking of global canopy-height products, and (ii) same-source target leakage introduced by neighbourhood LST predictors. The dataset is deposited independently of any journal and can be cited and reused regardless of where the associated manuscript is published. Study area and analysis units: 2,046 residential polygons in the Qingdao main urban area, China (centroids 120.25-120.55 deg E, 36.00-36.25 deg N), plus 3,617 OpenStreetMap landuse=residential polygons in Chengdu used for a minimal cross-city mechanism replication. Temporal coverage: LST from Landsat 9 Collection 2 Level-2 for Qingdao (2025-06-17 and 2026-08-07) and Chengdu (2025-08-03 and 2026-07-21); ETH Global Canopy Height 2020; Meta CHM v2 Qingdao tiles with source imagery from 2017-2019; local LiDAR tree-height validation from 2024. Six local layers (4 m RGB, residential AOI, building footprints, blue-green space vectors, Anjuke attributes, DEM) were produced by the research team in 2025-2026 and are contemporaneous with the LST scenes; multi-year offsets apply only to the third-party canopy-height products listed above. Contents: 233 archived files plus two checksum manifests, approximately 2.10 GB (1.95 GiB). Local inputs comprise residential AOI polygons, a losslessly cropped 4 m visible-band RGB raster covering the study bbox and georeferencing sidecars, building footprints including a height-attributed version, green space / water / woodland / shrub polygons, and Anjuke community attributes in SHP and CSV form. Derived data comprise 50 files organised in nine English-themed subdirectories: Landsat 9 LST products and metadata; the ETH 2020 canopy-height raster; 4 m tree-crown mask, crown class and height-stratification rasters with residential 3D greenness indicators; structured local tree-structure priors and height-error benchmarks; residential indicator matrices (2,046 units x 25 columns), an extended CHMv2 matrix, a data-consistency ledger and metadata; dual-track model results, SHAP values, Monte Carlo error propagation and spatial-autocorrelation diagnostics; local calibration, bias diagnosis and incremental explanatory power of the second canopy-height product; the Chengdu replication package; and numeric source data and provenance for the figures. Methods summary: LST was derived from ST_B10 with K = DN * 0.00341802 + 149.0 and degC = K - 273.15; cloud masking used six QA_PIXEL bits (fill, dilated cloud, cirrus, cloud, cloud shadow, clear). No gap filling or numerical interpolation was applied; nearest-neighbour resampling was used for geometric alignment only, and zonal statistics used pixel-centre containment. Two model tracks, with and without the neighbourhood LST predictor, were compared under identical histogram-gradient-boosting settings and 2x2 / 4x4 spatial block cross-validation. SHAP, bootstrap interval estimation and a second independent canopy-height product were used for attribution and sensitivity analysis. Full definitions, equations, parameter values and limitations are reported in the associated manuscript. The original city-wide 4 m image covered 72,345 x 73,159 pixels, but only 3.08% lies inside the study bbox (120.25-120.55 deg E, 36.00-36.25 deg N; 13,981 x 11,651 pixels). The archived raster is cropped to that bbox on the same pixel grid as the tree-crown products, using an integer window and a new affine transform: no resampling, no interpolation and no change to any pixel value (verified pixel-by-pixel against the original image). It is stored as a tiled GeoTIFF with lossless DEFLATE compression and Predictor 2; the .tfw and .txt sidecars carry the updated extent and the .prj is unchanged. Documentation and verification: README.md gives the scope, methods, sources and citation; EN_FIL",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Residential Greenness, Canopy Height and Land Surface Temperature Data for Qingdao, China",
+      "url": "https://zenodo.org/records/25310966"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "b78869a96737296fba7aabb6",
+      "context_id": "207597f13fc41297188556ce",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.2917,
+      "source": "zenodo",
+      "source_context_sha256": "a7bb3aa5b151c08a193df318773ed481512b71209dc3822bc34eb3c8c77c1906",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This record contains the data and code for the empirical analysis in the article \"A predict-then-select framework for flood mitigation program configurations using estimated household-choice probabilities\", submitted to Reliability Engineering &amp; System Safety. The analysis uses a discrete choice experiment in which 1,366 U.S. homeowners who own property near a shoreline completed 6,234 choice tasks offering a buyout, a home-elevation contract, or neither. A three-alternative CatBoost model, estimated with respondent-grouped cross-fitting and respondent-disjoint post hoc calibration, gives household probabilities of buyout, elevation, and non-participation. These probabilities are used to evaluate 30 experimentally supported program configurations. Following the definitions of the source experiment, the expected buyout payout (percentage points of the pre-damage value of the property sold) and the expected elevation subsidy (percentage points of the home's value) are constrained separately, and the premium increase attached to elevation is reported as a household cost. The notebook computes the exact selection frontier along a balanced resource envelope, equity and subgroup results, a comparison with a split-only variant and a binary benchmark, conditional respondent resampling, and a configuration-level calibration check of the action probabilities. The notebook replication_notebook.ipynb reproduces every table and figure in the article. All random operations use seed 42 and CatBoost runs on a single thread, so repeated runs with the package versions in requirements.txt give identical results. A full run takes 2 to 5 minutes on a standard CPU or in Google Colab. See README.md for the file list, attribute definitions, and the correspondence between notebook outputs and the article. The survey data derive from the study of Frimpong, Howard and Kruse (2022) and are archived on DesignSafe-CI (https://doi.org/10.17603/ds2-ebpq-6s93).",
+      "tags": [
+        "flood buyouts",
+        "home elevation",
+        "discrete choice experiment",
+        "calibrated choice probabilities",
+        "program configuration selection",
+        "resource constraints",
+        "equity",
+        "CatBoost",
+        "cross-fitting"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Replication materials for: A predict-then-select framework for flood mitigation program configurations using estimated household-choice probabilities",
+      "url": "https://zenodo.org/records/25401938"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "692bdde937f5334b52e9fab2",
+      "context_id": "e07643a05298f9c3a7a66392",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.1667,
+      "source": "arxiv",
+      "source_context_sha256": "03763ceea534b64b56d0016c66c0aca634ff87598458f4e80ecf7d50867bb808",
+      "source_published": "2026-12-15T05:23:52Z",
+      "source_updated": "2026-12-15T05:23:52Z",
+      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\\times$ denoiser speedup and 6.19-6.48$\\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.23758v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "361210cb98db6f2f0e9b52b3",
+      "context_id": "e28c91e119509fcfa56ace93",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "arxiv",
+      "source_context_sha256": "eed2680500d3918d7475c2c5a3cbe16fd58e29c4858ece9022d8f7d92bbb9ed8",
+      "source_published": "2026-12-16T18:51:33Z",
+      "source_updated": "2026-12-16T18:51:33Z",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "https://arxiv.org/abs/2612.27189v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "101e4b2c6a32726ea2ebcb0c",
+      "context_id": "4c88aece82706f618cf1369b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "zenodo",
+      "source_context_sha256": "de423ac3f04dd1fcdde5df92786462842ac80b824529313b635c6bf83cad814b",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Complete manuscript PDF, machine-readable tables, verification scripts, and SHA-256 checksums accompanying the follow-up submission to the Open European Journal on Variable Stars (OEJV; sequel to OEJV No. 284): \"Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions\". &nbsp; &nbsp; &nbsp; Starting from 3,232 bright, high-K1 Gaia DR4 SB1 orbits (inclination IS NULL on the SB1 row, absent from gaiadr4.vari_eclipsing_binary), we apply exact Keplerian conjunction locking, dual detrended/SAP_FLUX confirmation, BOCPD SAP_BKG glare vetoing, a 5,000-trial shuffled-orbit decoy calibration (0/5,000 post-veto false positives; 95% upper bound &lt;= 1.9 expected chance matches across 3,232 screened stars), an exhaustive December 2026 prior-art wall, and 11x11-pixel TESScut FFI difference-image localization to deliver verified multi-sector ephemerides for 123 detached eclipsing binaries (101 with &gt;= 3 eclipse timings and 22 explicitly flagged conditional two-eclipse systems; 116 newly vetted + 7 retained literature comparison benchmarks led by the SB2 control TIC 446092483). Period-closure dispersion follows orbital period (P &lt; 10 d: chi^2/N = 2.08 vs. P &gt;= 10 d: 0.83, permutation p = 0.0028, replicating across Waves 1-2 and Waves 3-5), whereas holding period class fixed removes any independent acceleration excess (p = 0.47). &nbsp; &nbsp; &nbsp; Included files: &nbsp; - oejv_sequel_pure_sb1_ebs.pdf: 23-page compiled OEJV manuscript (PDF). &nbsp; - OEJV_SEQUEL_2026_Kadlec_PureSB1_EBs_PACKAGE.zip: Full archival bundle (LaTeX source, oejv.sty, vector figures, CSV/Parquet tables, pre-publication VSX template, reproduction scripts, and independent audit trails). &nbsp; - OEJV_SEQUEL_PURE_SB1_CATALOG.csv: 123-star machine-readable eclipsing binary catalog. &nbsp; - OEJV_SEQUEL_ECLIPSE_MIDPOINTS.csv: Full individual TESS eclipse midpoint ledger (1,472 timings). &nbsp; - OEJV_SEQUEL_DOORMAN_RETENTION.csv: Complete 3,233-row Doorman screening &amp; retention audit ledger. &nbsp; - SHA256SUMS.txt: 77-file SHA-256 cryptographic verification ledger. &nbsp; &nbsp; &nbsp; Disclosure: The vast majority of the data retrieval, analysis, verification scripts, and manuscript drafting was carried out by large language models (Claude, Codex, Gemini/Antigravity, and ChatGPT) under the author's direction. The author nevertheless accepts full responsibility for the submission and provides all underlying data tables and checksums for independent verification.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Multi-Sector TESS Eclipse Measurements and Ephemerides for 123 Gaia DR4 Sources with SB1 Solutions (OEJV Sequel Manuscript, Data Tables, and Reproduction Archive)",
+      "url": "https://zenodo.org/records/25320279"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "052fb779b17ace340e1a0a98",
+      "context_id": "3f88c26ccc47687d003f8a03",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "zenodo",
+      "source_context_sha256": "b3daa9e3d65cb1711fb3adfccca72c9c76612280c08816165d8544d84c812115",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "This dataset supports a comparison of three speed planners on rough roads. The planners use nonlinear model predictive control (NMPC), soft actor-critic (SAC) and twin delayed deep deterministic policy gradient (TD3). The simulations compare travel time, vertical seat vibration and the smoothness of longitudinal acceleration commands. Each route has three versions that share the same bump locations and shapes but differ in the roughness of the surrounding pavement. Download all five files from GitHub release v1.0 . The main archive, Rough_Road_Speed_Planners.zip , has SHA-256 digest e1f2d8f3d31a3ba5025a98bf36c15f0eb918cb65f072bd6a9ad7ba954f942995 . Start with README.txt. Rough_Road_Speed_Planners.zip contains 288 road profiles and their layout records, 20 trained policies, evaluation code and 2,400 reference results. The code replays SAC and TD3 policies on the stored roads and runs NMPC on one example route. A complete NMPC parameter sweep requires the original benchmark project. The stored elevations allow exact reuse of the road inputs. One set of road backgrounds uses pavement patches generated by a Wasserstein generative adversarial network (WGAN). Incomplete records linking patches to generator checkpoints and training procedures prevent exact regeneration of that patch pool. To reproduce Appendix Table B.4, keep recompute_travel_time.py and Travel_Time_Sensitivity.zip in the same directory and run python recompute_travel_time.py. The script reads the paired measurements directly from the ZIP file and compares two travel time calibration procedures across five training seeds. Numerical_Checks.zip contains four CSV files and a Python script. Extract the archive and run python check_totals.py from the extracted directory. The script uses recorded results to calculate the sensitivity counts in Table S2, compare road backgrounds at 50 km/h, calculate the command rates in Table 12 and compare vibration at matched mean travel times.",
+      "tags": [
+        "Vehicle dynamics",
+        "Ride comfort",
+        "Speed planning",
+        "Rough roads",
+        "Model predictive control",
+        "Reinforcement learning"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Data and code for A Simulation Workflow for Rough-Road Construction and Closed-Loop Evaluation of Speed Planners",
+      "url": "https://zenodo.org/records/25361923"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "8924c55489b518e5421f9e64",
+      "context_id": "a633fe7d21d9678995d21767",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "zenodo",
+      "source_context_sha256": "415defe6f748136347957f5182ee6b3b70279094541ed8a2242ff6425af4fbdc",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "This record archives the analysis code, prompt materials, model outputs, and de-identified aggregate data underlying the manuscript &ldquo;Semantic Cues, Rather Than Scores, Drive LLM-Simulated ADHD-like Participants: A Human-Benchmark, Cue-Contribution, and Individual-Prediction Study&rdquo; (Zhang, Meng, Tian, Li, &amp; Long, 2026). The study combines a human benchmark sample (questionnaire N = 2,016; task sub-sample N = 157) with five large language model families (DeepSeek, Qwen, MiniMax, Claude, and GPT-4o) to test whether LLM-simulated participants reproduce human behaviour or instead re-enact training-data stereotypes. ADHD-related traits serve as a stress-test domain, and problematic digital use serves as a secondary generalization domain. Four analysis components are included: profile simulation, prompt ablation across five cue conditions, cue-contribution (factorial) analysis, and individual-level prediction against statistical baselines. The archive contains: Prompt templates and the structured JSON output schema used for all model calls; Raw and parsed LLM outputs for every reported run, with run identifiers, model versions, and access dates; Analysis scripts for the human benchmark, cue-contribution, individual-prediction, and secondary-domain analyses, together with figure-generation scripts; De-identified aggregate tables and a variable codebook; Environment specification (requirements.txt), README, open-practices statement, and citation metadata. Data availability. &nbsp;Raw individual-level human data are not publicly released because they contain sensitive mental-health-related and behavioural measures. De-identified aggregate data, all prompts, all code, and all model outputs are provided here. Qualified researchers may request access to the individual-level data from the corresponding author (Yangjing Long,&nbsp;yangjing@ccnu.edu.cn) under an appropriate data-use agreement. Scope and status. &nbsp;The reported study was not preregistered. This record documents the analyses exactly as reported in the manuscript and contains no additional, unreported results. Licensing. &nbsp;Code is released under the MIT License; the licence note states that it applies to the code in the repository and that raw individual-level human data are not publicly released. Provenance. &nbsp;This deposit is a static snapshot of the public GitHub repository&nbsp; https://github.com/melt502/adhd-it-addiction-experiment at commit 1640e06f37684788478cb54fe046d5358a4a4886 (19 June 2026), corresponding to version 1.0.0 declared in the repository CITATION.cff.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Semantic Cues, Rather Than Scores: Code and Aggregated Data (commit 1640e06)",
+      "url": "https://zenodo.org/records/25293969"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "c400a8069d5caaf6b8557bd6",
+      "context_id": "4aff194df9184b1c8715590a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "arxiv",
+      "source_context_sha256": "237e74cf7ad66e60ca9f0da82385a5eb86400121490edf5327b47e7e0019f684",
+      "source_published": "2026-12-15T20:56:12Z",
+      "source_updated": "2026-12-15T20:56:12Z",
+      "summary": "SAFE (Surgical Action-Faithfulness Evaluation) benchmarks command response in surgical video world models and consequence accuracy where exact outcomes are known. Across five datasets, it combines same-frame command edits, tool/tissue tracks, and clinical judgments. Open models retain $50-98\\%$ of logged motion under stop commands. We propose SurgVerse, a method combining chunk-relative commands, replay pairs, and real failures. It improves stopping on all five datasets while leaving residual motion. Matched ablations show that failure data improves grasp/release responses, while replay pairs improve stopping, reach, and return. Thirty-nine blinded clinicians rate command following $1.57$ points higher than the fine-tuned baseline (1--5 scale). On appearance-transferred LapGym, replay pairs lower false success from $15.0\\%$ to $1.7\\%$ on five always-failing policies across two training seeds. In SurRoL, they improve tool tracking but predict success in $18/24$ fast grasps that all fail in execution. We believe SAVE and SurgVerse will help researchers build and evaluate surgical world models that follow commands faithfully and predict their consequences reliably.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Improving Counterfactual Action Faithfulness for Surgical World Models",
+      "url": "https://arxiv.org/abs/2612.25474v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e90366ea5acef52dcddedb54",
+      "context_id": "dc40d0d7ea759d9fe0b6092e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "arxiv",
+      "source_context_sha256": "07d6bfec59042506c5c8d7d51ca67e14b8c2b0fa146b3e846a1620e0327c5491",
+      "source_published": "2026-12-17T03:11:04Z",
+      "source_updated": "2026-12-17T03:11:04Z",
+      "summary": "Modern radiation-damage and plasma-surface engineering demands multiscale simulation frameworks that bridge femtosecond atomic collision cascades (1e-15 s) to continuum microstructure, dislocation-network, surface-topography, amorphization, and inert-gas bubble evolution (1e2 s) without losing mass conservation or architectural maintainability. Rather than cataloging isolated empirical fixes, this tutorial review pairs a systematic synthesis of established domain models with five original, language-agnostic closed-loop architectural paradigms implemented in a unified reference framework---orthogonal geometry--bonding--transport decoupling, zero-double-counting responsibility contracts, dense-voxel-free analytical Laguerre geometry and spectral PDE reduction, bidirectional Eulerian--Lagrangian conservation closure, and physics-anchored intrinsic scaling with closed-loop verification---and validates every paradigm against controlled ablation studies, automated MD databases, and experimental benchmarks across metals and covalent semiconductors.",
+      "tags": [
+        "cond-mat.mtrl-sci",
+        "physics.comp-ph"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Multiscale Binary Collision Approximation Simulators for Radiation Damage and Surface Evolution: Transferable Coupling Paradigms, Dense-Voxel-Free Microstructures, Spectral Topography, and Conservation-Driven Verification",
+      "url": "https://arxiv.org/abs/2612.27811v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "06479d31d2d337a09143d8c0",
+      "context_id": "911bc72b0c3edda76a1e0a0f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "arxiv",
+      "source_context_sha256": "26b27e76a73828c1e740bceedd3a32647639147b2dd63e8513d1583bc9812053",
+      "source_published": "2026-12-17T02:11:29Z",
+      "source_updated": "2026-12-17T02:11:29Z",
+      "summary": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as asked. We introduce EgoDIA, a diagnostic abstention benchmark over 211 long egocentric recordings totaling 503 hours from Ego4D and EgoLife. EgoDIA provides 2,340 human-verified queries comprising 1,638 unattested queries across three defect families and seven categories alongside 702 paired attested queries, scoring fine-grained defect diagnosis separately from binary refusal. We evaluate 14 video-agent and abstention methods on three shared multimodal large language model backbones, alongside 19 standalone models. The best method reaches only 34.4% diagnosis recall averaged over the three backbones. Providing annotated evidence windows to memory agents yields minimal diagnostic gains, pointing to post-retrieval query verification as a major bottleneck. Finally, test-time thinking mainly suppresses false refusals, while fine-tuning on EgoDIA raises diagnosis recall to 69.5% on seen defect types. Controlled ablations suggest reliance on question priors under mismatched evidence and poor transfer to a held-out defect family.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "url": "https://arxiv.org/abs/2612.27759v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "0b3be5150816dfe475016900",
+      "context_id": "1b6e168d57e9ef029a2d5188",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "zenodo",
+      "source_context_sha256": "a20c021e710caf76f3b34761f31d95f237294ab51d5210f8213acb5fed019134",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "Software agents must choose admissible actions quickly while deciding whether uncertainty, novelty, or anticipated consequences justify slower computation. We specify a resource-versioned, outcome-aware metacontroller (M12) that combines recurrent action preference, bounded model-based lookahead, outcome-sensitive delegation, explicit surprise detection, asynchronous planner proposals, and validation against current resource revisions. We give its decision contract, state transitions, allocation objective, and falsifiable evaluation protocol, then report the existing matched benchmark evidence. On 1,200 core episodes, M12 solved 1,160 while a guarded finite-state controller solved 1,200; median decision latencies were 18.13 ms and 0.0219 ms, respectively. Four component ablations matched M12 task success, and the fitted deferral gate selected never-defer. On 24 structural-transfer episodes, XGBoost solved 24 and M12 solved 21. A separate 1,536-episode semantic-transfer lane records 38/128 successes for M09, 18/128 for M12, and 2/128 for M04; M12 loses 22 paired cases and wins two against M09. Thus this implementation has not shown a task-success or efficiency advantage. The paper contributes a concrete method specification and a negative result that identifies where the allocation hypothesis remains untested. Source code: CAOS_Neuraxis . Data, schemas, figures, and reproduction commands are available in the versioned repository.",
+      "tags": [
+        "software control",
+        "metacontrol",
+        "resource revisions",
+        "deliberation allocation",
+        "reinforcement learning",
+        "outcome-aware metacontroller",
+        "bounded model-based lookahead",
+        "surprise detection",
+        "asynchronous planner proposals",
+        "guarded finite-state controller",
+        "XGBoost"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Resource-Versioned Outcome-Aware Metacontrol for Software Action Systems",
+      "url": "https://zenodo.org/records/25292027"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "59fb65fc670fcbab6b1a8ba5",
+      "context_id": "bfff47de74e07279082c6761",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.8333,
+      "source": "zenodo",
+      "source_context_sha256": "1b63ef2977c96f87abf5fb83209e6b366de8f9fd6a0b93232ff330e437d52598",
+      "source_published": "2026-12-10",
+      "source_updated": "",
+      "summary": "This replication package accompanies the study entitled &ldquo;IntervalCommit: Destination-Certified Sorting and Crash-Recoverable Maintenance of Compact Ordered Data.&rdquo; IntervalCommit separates the discovery of record destinations from their physical commitment. The study examines adaptive stable sorting, incremental sorting with known updates, and crash-recoverable maintenance of compact ordered data. It establishes theoretical guarantees for comparison complexity, minimum record assignments, auxiliary storage, and logical dirty-page determination. The package contains the source implementations, competing algorithms, experimental configurations, benchmark observations, mathematical verification procedures, numerical analysis scripts, and figure-generation materials. The experimental materials cover general stable sorting across Intel, Arm, and AMD architectures, known-update sorting, resource-equivalent sparse-indirect sorting, stable radix-index sorting, and durable ordered-data maintenance. The durable evaluation includes collections of up to ten million records, matched comparisons with indexed linear merging and batch splicing, and recovery experiments under specified process-termination and restoration-fault conditions. Application experiments use historical Wikimedia revisions, OpenStreetMap changes, and financial order-book observations from LOBSTER. Reproduction instructions, software requirements, data-source information, verification scripts, and SHA-256 checksums are provided. External datasets subject to separate distribution conditions can be obtained from their respective providers using the supplied instructions.",
+      "tags": [
+        "IntervalCommit; Adaptive sorting; Stable sorting; Incremental sorting; Destination-certified sorting"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "IntervalCommit: Destination-Certified Sorting and Crash-Recoverable Maintenance of Compact Ordered Data - Replication Package",
+      "url": "https://zenodo.org/records/25064964"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e888f8e68b3a31fbadb1b2d8",
+      "context_id": "c12cadf7851b4806a283445e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "9d4ba68374c252ca8badb97911688c3f2f942b33b8ddd3d9dd34f5e65ff45539",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Revised files (2026). The study findings are unchanged. The interactive map shows the mean Leave share across constituencies in each region, giving each seat equal weight. The public files omit constituency referendum figures. For local replication, obtain the vote data separately and see REFERENDUM.md. The study used reported results and estimates by Chris Hanretty (2017) via Evan Odell&rsquo;s parlitools. CC BY 4.0 covers original contributions only. The station layers retain their separate terms in LICENCES.md. Code is MIT. The \"places that don't matter\" thesis holds that long-run economic and infrastructural decline fed the vote to leave the European Union in 2016. The railway closures of 1955 to 1975, which removed 3,206 of the 5,616 stations that were open in 1955 in the constituencies studied, are an unusually concrete and datable loss of infrastructure. I place every closed and surviving station in Great Britain into 2010 Westminster constituencies and relate the share of each seat's 1955 stations that closed by 1975 to its estimated Leave vote, following an analysis plan written before any outcome model was run. Without controls the association is positive: 0.64 percentage points of Leave per 10 points of closure share (95% CI 0.28 to 0.99). With region fixed effects, a flexible control for population density, distance to a city, the density of the 1955 network and the 2011 census composition of each seat, it is -0.06 (95% CI -0.19 to 0.06; N = 618), and an equivalence test rules out effects as large as one point per standard deviation. Placebos with closures before 1950 and with closures later reversed are also null, as are 13 robustness checks with one negative exception, a matched comparison, a town-level design comparing 643 towns that lost every station with 981 that kept one, and the UKIP 2015, Brexit Party 2019 and Reform UK 2024 votes. The raw gradient is accounted for by where the cuts fell, in rural, older and whiter places and regions; there is no evidence of a distinct trace of the closures beyond that. The design is observational and cross-sectional and cannot exclude effects that worked through the composition of places. Interactive version: https://maps.tristanhotham.com/beeching-leave/ . Data and code: https://github.com/Tristan-Hotham/beeching-leave . Blog post: https://blog.tristanhotham.com/2026/10/31/beeching-leave/ . Sources: Wikipedia lists of closed railway stations (CC BY-SA 4.0), Wikidata (CC0), OpenStreetMap (ODbL) via the study Did Beeching Kill Your Town? (doi:10.5281/zenodo.23727114); uk-railway-stations (ODbL); Hanretty (2017) Leave estimates and 2011 census via parlitools; British Election Study 2019 results; ONS/OS boundaries (OGL). See LICENCES.md for the separate station layers. Original text and figures are CC BY 4.0. Code is MIT. Reuse clarification, 16 December 2026. The author&rsquo;s CC BY licence excludes the station inputs. Wikipedia-derived station history is CC BY-SA 4.0. OpenStreetMap-derived coordinates and the National Rail list are ODbL 1.0. &copy; OpenStreetMap contributors. The archive and repository supply separate source layers and join_stations.py for local reconstruction. Check each source before redistributing a combined database. See https://github.com/Tristan-Hotham/beeching-leave/blob/main/LICENCES.md Release update, 16 December 2026. The archive now supplies source layers and a local reconstruction script in place of the combined station table. The paper and findings are unchanged. Read LICENCES.md for the terms of each component.",
+      "tags": [
+        "Brexit",
+        "left-behind places",
+        "Beeching",
+        "railway closures",
+        "infrastructure",
+        "electoral geography",
+        "populism",
+        "Great Britain"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Did Beeching's Cuts Make Places Vote Leave? Railway Closures of 1955 to 1975 and the Geography of the 2016 Referendum",
+      "url": "https://zenodo.org/records/25341909"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e31cebdf8e6b016a22d1b183",
+      "context_id": "bfbd9eb6442e4757846c0e2a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "f8c1e7768517ef85fffab0e77b1bd8ed86936aa342df112329892d152be95725",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Data and code for Mikołaj Czajkowski, Nick Hanley, Jacob LaRiviere (2016), Controlling for the Effects of Information in a Public Goods Discrete Choice Model , Environmental and Resource Economics 63(3), 523–544. Two postal choice experiment surveys of households in Scotland on the management of Hen Harriers on grouse moors, which differed only in the information given to respondents (575 respondents, six choices each). The package contains the authors' estimation data, the survey answers of both studies, the two questionnaires, the authors' file with the estimated parameter vectors of the models in Table 3, and a Python script that re-estimates the MNL, RPL and G-MNL models of Table 3 (with the same scrambled Halton draws as MATLAB) and recomputes Tables 2 and 4. The README describes the files, the variables and the results of the check. The mail-out numbers linking the answers to the address lists were removed from the data, and the contact details of the survey administrator from the questionnaires. The authors' estimation script was not found; the G-MNL functions of that period are published with a related package (see related identifiers).",
+      "tags": [
+        "information effects",
+        "scale heterogeneity",
+        "G-MNL",
+        "combining datasets",
+        "Hen Harrier",
+        "Golden Eagle",
+        "grouse moors",
+        "discrete choice experiment",
+        "Scotland"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Replication package for: Controlling for the Effects of Information in a Public Goods Discrete Choice Model",
+      "url": "https://zenodo.org/records/25334265"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "9126f53f366f27395a81adf2",
+      "context_id": "af63bd1f05ab661b15c5721d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "f4e0610c491be588e2ebf35a9a35d476d90d3b0e72447ca9f89d180141bbd471",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Data accompanying the manuscript Simulated climates reveal overstated precision in five climate-impact studies (A. Ashuraliyev). The main archive is split into ten parts because of upload limits. Reassemble it with cat climate-placebo-inference-data.zip.part-* &gt; climate-placebo-inference-data.zip , check it against climate-placebo-inference-data.zip.sha256 and unzip it in the code repository; it creates the data/ folder (see README_REASSEMBLE.txt). It contains: derived/ : placebo climates built for the study. These are El Niño (E/C) indices, global-mean and country temperatures from CMIP6 pre-industrial control runs; historical (1870–1950) and historical + SSP2-4.5 (1957–2019) series; quantile-mapped synthetic tropical-cyclone exposures from STORM with a parametric wind model; a HadISST-based E/C reconstruction for 1871–2019; and resampling draws for the Young &amp; Hsiang design. raw/ : redistributable third-party inputs. These are the Bilal &amp; Känzig and Burke, Hsiang &amp; Miguel replication files (CC0), Krichene et al. and Young &amp; Hsiang inputs (CC BY 4.0), processed STORM (CC0), IBTrACS (public domain), GHS-POP R2023A (CC BY 4.0) and Natural Earth (public domain). precomputed_results/ : analysis outputs (JSON) used in the paper. cmip6_sources.csv : experiment, model, member and data-store path for every CMIP6 simulation used. Three small packages, to be unzipped inside data/ , add later analyses: precomputed_results_plan17.zip : damage-projection consequences, climate-matched nulls and window-set results. precomputed_results_plan18.zip : ensemble weighting of the projection. data_plan19_historical.zip : the out-of-sample (1900–1959) results and the Maddison Project Database 2023 (Bolt &amp; van Zanden, doi:10.34894/INZBF2, CC BY 4.0). Inputs that may not be redistributed (Callahan &amp; Mankin replication data, HadISST, Berkeley Earth) are downloaded by pipeline/00_fetch_inputs.py in the code repository. Third-party files keep their original licences (LICENSES.md). A complete rerun of the pipeline from these files and the original sources reproduced every result file and figure identically.",
+      "tags": [
+        "climate econometrics",
+        "placebo inference",
+        "randomization inference",
+        "CMIP6",
+        "El Niño",
+        "tropical cyclones",
+        "climate damages",
+        "persistence"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Data for: Simulated climates reveal overstated precision in five climate-impact studies",
+      "url": "https://zenodo.org/records/25290330"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "f559dfdc86511979cd8568cd",
+      "context_id": "839a9e1935d61b5ab808fcd1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "9cd9d030d5a626550a569d778731906db1b4edbfce783c6bb9ce76d3e8962e9f",
+      "source_published": "2021-02-28",
+      "source_updated": "",
+      "summary": "Aim: Prevention and treatment of upper respiratory tract infections are given the highest priority because of the tremendous health and economic impact of these diseases. Development of novel effective and safe options for treatment can contribute considerably to decrease the burden of disease. Materials and methods: We designed a multicenter, randomized, double-blind, placebo-controlled study in ambulatory-treated adult patients with a clinical diagnosis of acute upper respiratory tract viral infection. The patients (18-60 years old) were randomized into two groups and followed-up for 5 days. Group 1 received the standard symptomatic therapy + Aviron Rapid&reg;, and Group 2 received the standard symptomatic therapy + placebo. The primary endpoint of the study was defined as the duration of disease measured by the percentages of disease-free patients for every 12-hour period of the study. Results: Treating clinically relevant patients with the natural product Aviron Rapid&reg; for 5 days decreases the duration of disease, the intake of antipyretics and the severity of symptoms. Significant difference between the tested groups for most of studied parameters was found as soon as 12 or 24 hours after initiation of administration in favour of active arm and was the most prominent on days 3 and 4. Significant decrease in the total score of symptoms severity was achieved on day 4 and extended to the end of study. There were no dif-ferences in the adverse events between the groups and the tested product demonstrated excellent safety profile. Conclusions: This study is a clinical confirmation of well documented antiviral activity of the product targeting multiple points in viral replication and covering broad spectrum viral pathogens.",
+      "tags": [
+        "antiviral",
+        "Aviron Rapid®",
+        "treatment",
+        "upper respiratory tract infection"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Efficacy and safety of Aviron Rapid® in 18-60-year-old patients with clinical diagnosis of acute respiratory viral infection: a multicenter, randomized, double-blind, placebo-controlled clinical trial",
+      "url": "https://zenodo.org/records/25374375"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "d986431cf5ed3835291692cc",
+      "context_id": "780c48af59c776be811d411c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "0961f252ccb10cce236a4c7e15c5e3752dc2ebf9ce3e443fbcecfe2c2d76fb5a",
+      "source_published": "2026-12-15T20:01:25Z",
+      "source_updated": "2026-12-15T20:01:25Z",
+      "summary": "Recent work proposes that the directions found by the Jacobian lens, called J-space, form a global workspace in language models: a shared representation that many downstream computations read. Because J-space is defined by its effect on future token logits, it may instead be a vocabulary-specific readout of a deeper shared representation. We test this with a held-out consumer: a shared representation should causally control a reader whose output space played no part in defining it. In LateBind, a transformer stores an entity before it is told whether it must name it or act on it through a separate, non-vocabulary head whose mapping is re-randomized every episode, and an attention mask makes the stored state the only path to either output. In models trained with both outputs, patching the fitted J component changes 0/1,024 counterfactual actions while patching its complement matches a full-state patch. A compact subspace fitted from natural variation in the stored state, with no output gradients, redirects both outputs, so a consumer-independent code does exist; it is specific to its concept set. Two preregistered replications on 53 further checkpoints of OLMo-3-7B and OLMo-3.1-32B cross vocabulary and non-vocabulary outputs with direct and table-lookup reads: for all four consumers the J component is equivalent to an equal-rank random subspace within 5 points. In ordinary prose on frozen Qwen2.5-72B, J is readable but inert at the token where the item is stored and sufficient only at the token where the name is produced. The tested J-space therefore redirects behavior only near its own output and, at the memory position, transfers no more than an equal-rank random subspace. All main tests are single-step retrievals; a preregistered four-step extension agrees, but only one of eight models passed its gate, so longer reasoning chains are outside our claims.",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
+      "url": "https://arxiv.org/abs/2612.25419v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "4ff292049698a5944f8f2909",
+      "context_id": "702a6c85c65ebc1ac2adf446",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "0672c5e053dd9b5f8f243a9610e2380091c033fcb2ea26824d3dd0f4bd1a01a5",
+      "source_published": "2026-12-17T15:21:56Z",
+      "source_updated": "2026-12-17T15:21:56Z",
+      "summary": "How much freedom do we have to change expert routing without significantly changing the model's output, and can we use that freedom to improve load balancing? We study this question for mixture-of-experts (MoE) models, where each token is sent to a few experts and the slowest GPU sets each layer's latency. Replication or alternate routing can reduce overload only if outputs stay close to nominal. For factorized route sets with arbitrary expert replicas, we give an exact feasibility test and polynomial-time schedule. For coupled routes, we separate tractable cases from NP-complete and hard-to-approximate ones and give deterministic rounding with a worst-case guarantee. Under static fixed placement with uniformly sized GPU-resident expert weights, we also prove a memory floor: when experts are stored in full and tokens keep their assigned experts, any worst-case guarantee on peak GPU load forces an average per-GPU number of expert copies that depends on the model, not on the number of GPUs. On frozen OLMoE-1B-7B, 7.42 million offline evaluations show that per-layer filters fail when four layers change together. In the same-metric comparison in the specified router-score arm, the naive independent single-layer TV filter violates the four-layer TV tolerance on 17.71% of replayed chains, while jointly TV-verified schedules show 0.00% violations in same-cohort in-sample replay. A single-target probability filter violates the full-vocabulary TV tolerance on 80.21%. Enforcing the tolerance jointly leaves roughly 6.5 to 7.1 of the 8 active experts mandatory in boxes constructed from the tested 32-candidate pools on this model, the empirical Certificate-Core Dilemma. An idealized simulator shows little load-balancing relief; at loose tolerance a random-swap control matches the filter, so causality is unresolved. This theory and measurement preprint makes no production-speedup or deployment claim.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits",
+      "url": "https://arxiv.org/abs/2612.28906v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "2c70420a10c333f39fa9f1fe",
+      "context_id": "51899175b122a257e3de5ec5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "34e3b88a7b358238905a555c63dd498d73d98ba80e5b4c392b7ff4805153010b",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Revised files (2026). The study findings are unchanged. The interactive map shows the mean Leave share across constituencies in each region, giving each seat equal weight. The public files omit constituency referendum figures. For local replication, obtain the vote data separately and see REFERENDUM.md. The study used reported results and estimates by Chris Hanretty (2017) via Evan Odell&rsquo;s parlitools. CC BY 4.0 covers original contributions only. The Long Parliament material remains CC BY-SA 4.0. Code is MIT. Maps that set the 2016 Leave vote beside very old divisions of England are widely shared, and a large literature asks whether historical shocks leave lasting political traces. I test two such divisions against Hanretty's estimated Leave share in 2010 Westminster constituencies, following an analysis plan written before any outcome model was run. The first is the Danelaw, drawn from the boundary clause of the treaty of Alfred and Guthrum and the conventional line along Watling Street to Chester. Seats on the Danelaw side voted Leave by 6.9 points more on average, but with region fixed effects and controls for density and 2011 census composition the difference is -0.16 points (95% CI -1.81 to 1.49; N = 533). A boundary design along the line gives estimates that change sign with the bandwidth and a jump at a placebo line, while Scandinavian place-name endings do jump at the line. The second is Civil War allegiance, coded from the Long Parliament: 201 of the 507 seats returned in 1640 had members who later sided with the King. A county's royalist share has a small negative conditional association with Leave, -0.30 points per 10 points of royalist share (95% CI -0.56 to -0.05; N = 558), but the wild cluster bootstrap p-value is 0.07 and the estimate is not robust to several planned checks. Neither old line adds much to what the present composition of places already explains. The design is cross-sectional and correlational. Interactive version: https://maps.tristanhotham.com/civil-war-leave/ . Data and code: https://github.com/Tristan-Hotham/civil-war-leave . Blog post: https://blog.tristanhotham.com/2026/10/31/civil-war-leave/ . The research used the original Beeching constituency file (doi 10.5281/zenodo.24091898). The revised Beeching files are at https://doi.org/10.5281/zenodo.25341909. Source credits include ONS and NRS for the 2011 census and ONS and Ordnance Survey for boundaries (OGL), Wikipedia contributors for the 1640 Long Parliament list (CC BY-SA 4.0), Wikidata (CC0) and Fencing the Commons for historic counties (doi 10.5281/zenodo.23873003). &nbsp;",
+      "tags": [
+        "Brexit",
+        "Danelaw",
+        "English Civil War",
+        "Long Parliament",
+        "historical persistence",
+        "electoral geography",
+        "boundary design",
+        "England and Wales"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Roundhead or Cavalier, Leave or Remain? The Danelaw, Civil War Allegiance and the 2016 Referendum in England and Wales",
+      "url": "https://zenodo.org/records/25341914"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "85c04925f0b50f57b24d4097",
+      "context_id": "1b3b8b53eb1febfec8a4cba6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "zenodo",
+      "source_context_sha256": "644d2d569c632e00f363ff1166237ec367c0e6db43763da9662098814198b0bc",
+      "source_published": "2026-12-16",
+      "source_updated": "",
+      "summary": "This archive contains the code, preregistration, deviation log and derived analysis files that reproduce every number, table and figure of the article \"Warming and regulated disinfection by-products in US public water systems: within-location temperature sensitivity of TTHM and HAA5 from eight years of compliance monitoring\". The analysis links total trihalomethane (TTHM) and haloacetic acid (HAA5) compliance samples from the US EPA Six-Year Review 4 dataset (2012&ndash;2019) to daily county air temperature and estimates within-location temperature sensitivity with sampling-point and year fixed effects, separating a day-of-year climatology from a 14-day anomaly. The confirmatory analysis followed a plan fixed after a five-state pilot. Further analyses cover replication on 2006&ndash;2011 samples, same-sample water temperature (DBP ICR, Georgia, New York City, California), negative-control outcomes, comparison with SDWIS violations, and locational running annual average (LRAA) exceedances under warming. Contents: Python code (run_all.py and scripts 01&ndash;35), shared functions (su1/), preregistration with SHA-256 hash and deviation log, results tables, figures, and derived analysis files (Parquet/CSV). Daily county exposure files and the original EPA files are not included; the scripts recreate them from the public sources listed in README.md. All input data are public: EPA SYR4, SYR3 and DBP ICR, SDWIS/ECHO, NOAA nClimGrid-Daily and Climate at a Glance, PRISM, ERA5-Land, USGS NWIS, NEX-GDDP-CMIP6, Georgia Drinking Water Watch, NYC Open Data and California Open Data.",
+      "tags": [
+        "disinfection by-products",
+        "trihalomethanes",
+        "haloacetic acids",
+        "climate change",
+        "drinking water",
+        "compliance monitoring",
+        "fixed effects",
+        "water temperature"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Code and derived data for: Warming and regulated disinfection by-products in US public water systems (TTHM and HAA5, EPA SYR4 2012–2019)",
+      "url": "https://zenodo.org/records/25294149"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "3f7c8088023007bed1d64794",
+      "context_id": "d60fa9a0c824d2ba48fd26da",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "032b80c985704e2103bae42c2b85ade8870861a0e54d19ddac0c2c117812bebb",
+      "source_published": "2026-12-14T04:28:41Z",
+      "source_updated": "2026-12-14T04:28:41Z",
+      "summary": "Score-based causal discovery from observational data seeks a directed acyclic graph (DAG) minimizing a regularized goodness-of-fit score over a super-exponential search space. Existing single-agent reinforcement learning (RL) methods face sharp trade-offs: one-shot graph decoders (RL-BIC) suffer from $O(d^2)$ credit assignment and wasted cyclic evaluations; ordering-based policies (CORL) incur $O(d^3)$ autoregressive decoding over complete super-DAGs; and stateless continuous policy gradients (ALIAS) sacrifice data conditioning, node-level credit assignment, and matched-budget efficiency. We introduce MARL-CD, a cooperative multi-agent RL framework casting DAG discovery as a variable-level Markov game on the strict DAG manifold $\\mathbb{D}_d$. Assigning one parameter-shared agent per variable with complete 1-step operators (Add, Delete, Reverse, No-Op), MARL-CD guarantees 100% acyclicity at every step via Two-Phase Conflict-Resolved DAG Coordination, replaces soft matrix-exponential penalties with exact reachability masking, and enables node-level credit assignment via exact/counterfactual BIC decomposition and potential-inspired shaping. A permutation-equivariant, shared-graph CTDE architecture combining observational priors, a Transformer encoder, and BidirectionalDynamicGCN is trained with MAPPO, Boltzmann elite warm-starts, topological macro-relocation (OrdElite), and GMM-rectified distillation. Across nine linear ($d=12,30$), nonlinear (QR/GPR), and Sachs benchmarks over 50 seeds against 13 baselines from six paradigms, MARL-CD cuts SHD by 4x-14x over RL-BIC (3.6x-9.2x in full-budget audits at ~20x fewer evals), matches or outperforms CORL-2 on 8/9 benchmarks (up to 7.2x fewer evals), beats 2026 foundation models on 8/9 benchmarks ($p<10^{-7}$) with 100% valid DAGs, and outperforms ALIAS on 6/6 10-12 node and Sachs tasks under matched budgets.",
+      "tags": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery",
+      "url": "https://arxiv.org/abs/2612.21466v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "78b9894be13a8c5e50e95171",
+      "context_id": "d08a070d11fdd52d16b0c730",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "84cb7d700dfc9d7f39011e44a627c09c9e2478da514a0aaf71646387683dc579",
+      "source_published": "2026-12-16T02:42:55Z",
+      "source_updated": "2026-12-16T02:42:55Z",
+      "summary": "Evaluating every new LLM on every benchmark is costly. Sparse evaluation instead estimates a model's full score from a few answers, learning from public leaderboard records of past models. These estimates lean towards past models and underestimate strong new models in particular. We trace this bias to retrieving the scores of similar past models, and show theoretically and empirically that retrieving their corrections, or discordance, reduces it. We propose DiscoRD (Discordance Retrieval for Deployment), a framework that reads these records as an evaluation memory and learns how far to trust the discordance of similar past models. Across the Open LLM Leaderboard, WILD, DataDecide and AlpacaEval benchmark collections, DiscoRD is more accurate than the baselines in nearly all settings and ranks strong models more reliably. Trusting discordance also improves some other published methods. We also find that combining methods that choose their own questions costs several times the reported budget, while DiscoRD is more accurate at equal cost. These results show that public leaderboards can serve as an evaluation memory, where discordance helps sparse evaluation recognise models that move beyond the past. Code is available at https://github.com/LiZaiyuan0619/DiscoRD.",
+      "tags": [
+        "cs.IR",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
+      "url": "https://arxiv.org/abs/2612.25779v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "ddd28f80b18a429694202b4e",
+      "context_id": "99751a41fe71563ad5fc4d3e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "e289c0119c7e62a02efce641c13d07a510e0e98dfa3d3c7f53c67a4fa0cf1c04",
+      "source_published": "2026-12-16T03:16:33Z",
+      "source_updated": "2026-12-16T03:16:33Z",
+      "summary": "The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
+      "tags": [
+        "cs.DB"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
+      "url": "https://arxiv.org/abs/2612.25811v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "5d6e0c5544437a1ed731842d",
+      "context_id": "525f38396a6190b98d1956e6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "24a1702657d6bcea66aec4273b69c98ce913de3330e397930255c4312e2d3cb3",
+      "source_published": "2026-12-16T03:46:35Z",
+      "source_updated": "2026-12-16T03:46:35Z",
+      "summary": "A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and specified nine agent architectures, of which seven are scored: six LLM agents and one non-LLM simulator used as a reference. The LLM agents range from plain prompting and chain-of-thought to retrieval-augmented generation (RAG) and executable Python. A hybrid agent that combines retrieval, staged derivation, and code execution scores 0.676 on our composite metric, against 0.157 for the vanilla baseline. Its lead over the Python-only agent is only 0.018, though, and a tool-usage term in the rubric accounts for all of it: without that term the two agents are tied at 0.685 and 0.682. All results come from single runs. The data support the value of a stronger base model, retrieval, executable arithmetic, and a visible derivation. They do not show that stacking retrieval on code execution helps. The weakest categories for the best agents are safety-critical edge cases, grip-force constraints, and elastic deformation; multi-step problems are among the easiest.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "url": "https://arxiv.org/abs/2612.25837v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "f1c23be38a89e8402d96c88a",
+      "context_id": "501306cf9d899b62598475fc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "b9d19cbb7ee21de4a9e2373990736426eed482eed1a6b85014fb0f4ab14c913b",
+      "source_published": "2026-12-16T00:13:04Z",
+      "source_updated": "2026-12-16T00:13:04Z",
+      "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose \\textbf{NavRSI}, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce \\textbf{NavSkill}, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
+      "tags": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25663v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "1fadbd23051703a2b4f86021",
+      "context_id": "43cb7b9368f039c5b3f22ddc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "3ccb768485bcb6c401b14bf985a3e2682f35782331f8175b5173a61e3606542c",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "The rapid evolution of cyber threats has significantly challenged traditional cybersecurity mechanisms, particularly in addressing zero-day attacks that exploit previously unknown vulnerabilities before security patches or signatures become available. Conventional defence systems, which primarily depend on signature-based detection and centralised decision-making, often fail to identify and mitigate these novel threats in a timely manner. This study proposes, develops, and evaluates the Swarm Intelligence Autonomous Cyber Defence System (SI-ACDS), a bio-inspired framework employing a decentralised network of five specialised software agent types — Scout, Analyst, Responder, Coordinator, and Learning Agents — that collectively monitor network traffic, system calls, user behaviour, and application processes to detect and respond to zero-day attacks in real time. The framework integrates three swarm intelligence algorithms; Ant Colony Optimisation (ACO), Particle Swarm Optimisation (PSO), and Artificial Bee Colony (ABC) with machine learning classifiers, specifically an XGBoost+ACO hybrid, an LSTM sequence model, and an Isolation Forest anomaly detector, in a four-class classification pipeline distinguishing Normal, Known Attack, Zero-Day, and Adversarial Evasion traffic. Experiments are conducted on the NSL-KDD, CIC-IDS-2018, and UNSW-NB15 benchmark datasets supplemented by a purpose-built zero-day simulation corpus of 60,000 samples. SI-ACDS achieves a zero-day detection rate of 97.7%, overall accuracy of 96.3%, macro-F1 of 0.958, AUC-ROC of 0.989, and a mean response time of 84 milliseconds across 5,000-node simulated networks, substantially outperforming all evaluated baseline systems. SHAP analysis identifies ACO pheromone concentration, packet inter-arrival variance, and syscall entropy as the most discriminative zero-day indicators. The system's sub-linear scaling property confirms its suitability for large-scale deployment in cloud, IoT, critical infrastructure, and enterprise network environments.",
+      "tags": [
+        "Swarm Intelligence",
+        "Autonomous Cyber Defence",
+        "Zero-Day Attacks",
+        "Ant Colony Optimisation",
+        "Anomaly Detection",
+        "Bio-Inspired Computing",
+        "Adaptive Security. 1.0"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Swarm Intelligence for Autonomous Cyber Defence Against Zero-Day Attacks",
+      "url": "https://zenodo.org/records/25390967"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "6571cfeed49b719c2a3550d5",
+      "context_id": "351380d2d61e9ee03c1319fb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "63859aa78a655540092edc47692cdac5c1a7a51f499af33d58938e439da24930",
+      "source_published": "2026-12-17T02:58:15Z",
+      "source_updated": "2026-12-17T02:58:15Z",
+      "summary": "Low-count dynamic single-photon emission computed tomography (SPECT) denoising is usually optimized for image similarity, although its downstream purpose is often quantitative physiology. We introduce DynaSPECT-Bench, a reproducible benchmark containing 200 synthetic identities, paired rest (REST) and pharmacologic-stress (STRESS) sessions, 22 dynamic frames, and four count ratios. Anatomy and kinetics are sampled independently, and all count levels pass through a fixed projection-reconstruction chain. Seven published restoration architectures are retrained from scratch on the synthetic training split and evaluated on 20 synthetic test identities and previously reported aggregate results from eight independent real identities. The best models reduced pooled image normalized mean-square error (NMSE) by more than 50% in both domains, yet the unprocessed low-count baseline (B0) outperformed every network on the real image-derived myocardial time-activity curve (TAC), Cmyo, and uptake parameter K1. This exposes a quantitative blind spot: pixelwise denoising can disrupt regional noise cancellation and oversmooth early dynamics. Model ordering was identical for Cmyo (Spearman 1.000, Kendall 1.000, 21/21 concordant pairs) and strongly consistent for k2 (Spearman 0.821, Kendall 0.619, 17/21 concordant pairs), whereas K1 transfer was weak (Spearman -0.143, Kendall -0.048, 10/21 concordant model pairs). The discrepancy was mainly associated with the early blood-pool input function, Cp. Error analyses implicated patient-specific attenuation and scatter, residual correction errors, and nonlinear maximum-likelihood expectation-maximization (MLEM) reconstruction as major contributors to a more complex and variable real-data noise distribution. DynaSPECT-Bench supports comparative claims about myocardial Cmyo and k2 behavior and identifies when K1-based conclusions require real validation.",
+      "tags": [
+        "eess.IV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Beyond Visual Denoising:A Physiology-Grounded Benchmark for Low-Count Dynamic SPECT",
+      "url": "https://arxiv.org/abs/2612.27796v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "7c7f0f92208cbb197a3b6d3f",
+      "context_id": "23756c1b2c844a5ad569e7ed",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "0c05fa5dd63189a5cdaedeea068844bfb079f82e36b63b07d3695a9ead3f4686",
+      "source_published": "2026-12-15T19:41:50Z",
+      "source_updated": "2026-12-15T19:41:50Z",
+      "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Query Representation and Reformulation Agent to generate diverse representations of legal information needs, a Graph-Based Experiential Memory built from historical legal consultations to capture practical patterns of legal article usage, and a Dual Graph-Based Re-ranking mechanism combining semantic relevance with structural evidence. The framework was evaluated on a Persian legal benchmark containing statutory resources, annotated real-world legal consultations, and legal reasoning tasks. CLAREX consistently outperforms representative semantic, reasoning-based, graph-based, and case-based retrieval approaches, achieving 66.6% Recall@5 and 48.6% MAP@5, improving upon the strongest baseline by 12.8 and 10.0 percentage points, respectively. Furthermore, CLAREX improves bar examination accuracy from 33.0% without retrieval and 36.8% with conventional retrieval-augmented generation to 40.0%. These results demonstrate that integrating multi-agent query transformation with graph-based experiential knowledge provides an effective approach for improving legal retrieval and reasoning in low-resource legal domains.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "url": "https://arxiv.org/abs/2612.25402v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "5ff9bd91015a71874ed27864",
+      "context_id": "19bcea359ad033f079e584f9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "509029dd32c8af5896a49cabead030cae189054734cfe68a06f51b008db29eb0",
+      "source_published": "2026-12-17",
+      "source_updated": "",
+      "summary": "Fixed-size SIMD and GPU warp sorting and merging networks form the base case of modern vectorized sorting libraries, including Google Highway vqsort and Intel x86-simd-sort. Classical minimum-comparator networks ignore vector register geometry and shuffle costs, whereas hand-crafted vector libraries often incur half-utilized intra-vector comparisons and register spills. We present a hardware-aware synthesis and verification framework combining a 1-to-1 bijective SIMD/SIMT intermediate representation, zero-shuffle Odd-Even register-layout reductions, exact 0-1 inversion-matrix search with an auxiliary policy-value heuristic, and 12-thread destroy-and-repair coupled with a CaDiCaL SAT verifier in a counterexample-guided abstraction refinement (CEGAR) loop scaling to 2^64 binary inputs. All discovered networks are formally verified over their hardware IR by exhaustive 0-1 enumeration (N &lt;= 16 and merges) or exact Tseitin CNF UNSAT proofs (N in {32, 64}). On Apple M2 Max ARM64 NEON silicon, disassembly auditing confirms zero hidden vector moves and zero stack spills across all shipped kernels. On sort16, zero-seed search yields a 55-op zero-constant network and a 53-op TBL2-fused kernel (1.94x faster batch than compiled upstream google/highway). On sort32 and sort64, zero-shuffle Double Odd-Even and SAT-CEGAR networks reduce true scalar comparators below upstream Highway (from 220 to 196-204 on sort32; from 592 to 536-540 on sort64). They also eliminate both Highway stack spills on sort64, reaching 356 real NEON ops (1.65x faster batch than Highway and 1.12x faster than a competent hand-tuned 128-bit NEON baseline). In a unified 15-trial round-robin benchmark across four distributions on Apple M2 Max, drop-in VQSort integration improves in-place sorting across N=8..10,000 and 100k-1M random arrays. Meanwhile, our discovered merge networks (merge16, merge32) power an out-of-place vectorized MergeSort that sorts 1M random int32 elements in 7.420 ms -- fastest among all tested comparison sorts (std::sort, ips4o, and VQSort), alongside a 3.369 ms integer-only LSD Radix Sort baseline. Real cloud silicon benchmarks confirm multi-architecture generality. On Intel Xeon Sapphire Rapids AVX-512, our 9-stage sort16 beats upstream intel/x86-simd-sort in 4-stream throughput (-10.0%) and batched throughput (-3.3% GCC, -2.8% Clang) while trading 7%-8% isolated serial latency. On NVIDIA A100 and H200 GPUs, our divergence-free register-only 9-step sort16 and 14-step sort32 kernels beat classic Bitonic warp sort in both latency (-6.7% to -10.3%) and throughput (+8.9% to +41.1%). Supplemental Verification Archive: Unzip supplemental_materials.zip and run `shasum -a 256 -c SHA256SUMS.txt` followed by `python3 verify_networks.py` (requires `python-sat`, &lt;1s; add `--silicon` on ARM64 hosts). Manuscript and figures are licensed under CC BY 4.0; standalone verification scripts and C++/CUDA headers in supplemental_materials.zip are additionally dual-available under Apache-2.0.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Hardware-Aware SIMD and GPU Warp Sorting Networks via Exact 0-1 Inversion-Matrix Search, Zero-Shuffle Odd-Even Reduction, and SAT-Verified CEGAR",
+      "url": "https://zenodo.org/records/25363930"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "406fbdc3016eb48ea5ee28da",
+      "context_id": "120caf4a2c8eb14d1b19c0d5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "b0d0fffcad709b5b5a7b2cc6104c698ae1bbbd686849b0fdf0fe4670985851d9",
+      "source_published": "2026-12-15T16:22:24Z",
+      "source_updated": "2026-12-15T16:22:24Z",
+      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present \\projectname{} 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, \\projectname{} turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "url": "https://arxiv.org/abs/2612.24800v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "2996e9633abab561367bb1f2",
+      "context_id": "fdb9e04f8b7d4313c0fae06b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "82dc66369d7e79f7cff4e041bbbcd8d243ca4626e16eb7084edf7b78138184b3",
+      "source_published": "2026-12-16T18:49:20Z",
+      "source_updated": "2026-12-16T18:49:20Z",
+      "summary": "Evidence on how well robot foundation models generalize, or why they fail, is often inconclusive. Real-world evaluations rarely vary camera viewpoints, object layouts, or task structure independently, and the training data of most large robot models is not available for auditing. Simulation benchmarks are reproducible, but they rarely provide large-scale training data or control over how that data is generated. This paper presents ToyBlocks, a simulation framework for contact-rich and non-prehensile manipulation of semantically annotated blocks, in which one symbolic task specification drives data generation, policy training, and evaluation. ToyBlocks generates verified long-horizon demonstrations without teleoperation by sequencing motion-planned and reinforcement-learned skills with a task and skill planner across hundreds of parallel environments, trains hierarchical and end-to-end policies on the resulting data, and evaluates them with predicate-based measures of success and partial progress. Because the same specification is available at evaluation time, ToyBlocks can withhold parts of the task space by construction and replace either level of a hierarchical policy with an oracle. We use ToyBlocks for five studies. They show that fine-tuned vision-language-action models generalize poorly to withheld workspace regions and stack heights, and that simple changes to the training data recover much of the lost success; that the failures of a hierarchical VLA can be attributed to its planner or to its controller; that a frontier model acting through ToyBlocks skills plans reliably but makes perceptual errors; that video world models predict block interactions better than latent ones; and that policies trained only on ToyBlocks data transfer to a physical robot zero-shot. We release all code, data, models, and training recipes.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.27334v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "9f826c832b0a53322d0d27d0",
+      "context_id": "ef5b7bf95ab7588a4fc9bf3b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "231ec9c407061576b164770a2b1c271275e8771e935d38b31f4240708083223e",
+      "source_published": "2026-12-17T18:44:06Z",
+      "source_updated": "2026-12-17T18:44:06Z",
+      "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "url": "https://arxiv.org/abs/2612.29367v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "4c48d170d603c06912a48c24",
+      "context_id": "ee4689e0b9a54c11613c2c78",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "dd346364357b84b53f2790645e9c6b96c4bec9367ffe6db68e774bbb9eccfa23",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali Titolo inglese per indicizzazione arXiv: Cohomological Obstructions and Path Homology on Deductive Sheaves: A Neuro-Symbolic Framework for Topologically Guided Formal Conjecture Synthesis Classificazione MSC 2020: 55N30 (Coomologia dei fasci), 18G90 (Path homology e complessi orientati), 68T15 (Dimostrazione automatica di teoremi), 03B35 (Meccanizzazione delle dimostrazioni) Parole chiave: B-iperdigrafi deduttivi, Path Homology, Fasci cellulari, Laplaciano di fascio, Autoformalizzazione, Lean 4, Geometria euclidea. Abstract L'applicazione dell'analisi topologica dei dati (TDA) allo spazio della conoscenza scientifica si &egrave; finora basata prevalentemente su complessi simpliciali non orientati costruiti tramite la co-occorrenza lessicale nei testi. Sebbene efficaci in ambito scientometrico, tali modelli risultano strutturalmente inadeguati per i sistemi deduttivi formali: la simmetrizzazione delle inferenze distrugge la causalit&agrave; logica e genera falsi cicli omologici ( $\\beta_1 \\neq 0$ ) in corrispondenza di ordinarie convergenze dimostrative ( diamanti deduttivi ). Parallelamente, i recenti modelli di Knowledge Sheaves per grafi di conoscenza operano su relazioni binarie continue senza vincoli di verificabilit&agrave; formale del tipo. In questo lavoro introduciamo i Fasci Deduttivi su B-Iperdigrafi , un'architettura neuro-simbolica che accoppia la path homology orientata con la teoria spettrale dei fasci cellulari e la verifica formale in Lean 4. Dimostriamo algebricamente che la path homology annulla i diamanti deduttivi elementari preservando invece le ostruzioni associate a biforcazioni teoriche asimmetriche o prive di lemmi-ponte. Sul bordo di tali ostruzioni, formuliamo l'inferenza della segnatura del lemma mancante come un problema di estensione armonica di Dirichlet rispetto al Laplaciano di fascio $\\Delta_{\\mathcal{F}}^0$ , il cui output vincola un generatore neuro-simbolico sottoposto a controllo di non-banalit&agrave; ed equivalenza logica. Infine, definiamo un protocollo sperimentale riproducibile di riscoperta per ablazione sulle 48 proposizioni del Libro I degli Elementi di Euclide formalizzate nel benchmark LeanEuclid . 1. Introduzione e Problema di Identificabilit&agrave; L'idea che l'innovazione matematica corrisponda alla chiusura di \"cavit&agrave;\" nello spazio concettuale ha ricevuto una prima formulazione quantitativa con lo studio dei complessi simpliciali di co-occorrenza su articoli scientifici. In tale approccio, i concetti formano i vertici di un grafo e la loro presenza congiunta in un documento genera un simplesso; le classi non banali nei gruppi di omologia simpliciale segnalano regioni concettuali scarsamente integrate. Tuttavia, quando si passa dall'analisi bibliometrica alla scoperta matematica automatizzata &mdash; ambito che ha visto progressi rilevanti con motori neuro-simbolici come AlphaGeometry per la geometria olimpica e benchmark di autoformalizzazione in Lean 4 come LeanEuclid &mdash; emerge un problema fondamentale di identificabilit&agrave; : distinguere una lacuna della rappresentazione da una lacuna epistemica o deduttiva . L'impiego ingenuo di complessi simpliciali standard su un corpus matematico soffre di tre limiti strutturali: Violazione della chiusura ereditaria (downward closure): Un passo dimostrativo che deduce la proposizione $C$ dall'uso congiunto delle premesse $A$ e $B$ costituisce una relazione multi-premessa orientata $\\{A, B\\} \\to C$ . Trattarla come un 2-simplesso $\\{A, B, C\\}$ imporrebbe l'esistenza simmetrica delle facce $\\{A, B\\}$ , $\\{A, C\\}$ e $\\{B, C\\}$ , confondendo l'indipendenza degli assiomi con la loro derivabilit&agrave; reciproca. Proliferazione di falsi cicli (diamanti deduttivi): In qualsiasi teoria assiomatica non banale, due catene deduttive distinte possono diramarsi da un lemma comune $u$ (ad esempio la c",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Ostruzioni Coomologiche e Path Homology su Fasci Deduttivi: Un Framework Neuro-Simbolico per la Sintesi Guidata di Congetture Formali",
+      "url": "https://zenodo.org/records/25401607"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "dca1d5acb791e751ea998757",
+      "context_id": "e5711716d29d09439c1485b1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "3ab5720f4f64eb44def478cdc742ddecc9bdadbd20d060e550df1b8eca1fc383",
+      "source_published": "2026-12-16T14:40:17Z",
+      "source_updated": "2026-12-16T14:40:17Z",
+      "summary": "Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. We build a two-stage JEPA world model whose predictor receives text events with externally provided onset timestamps on a causal timeline, affecting predictions only from each event's onset onward. At matched parameters, data, and training budget, we compare this actuation interface against one-shot cross-attention and concatenation fusion on our synthetic causal benchmark (SynthCW) and RealCW, a new semi-synthetic benchmark injecting language interventions with exact ground-truth effects into real series. Our main finding is a composition law: the advantage is small for a single event, but grows with the number of composed interventions $K$. Theory and a timing knockout (closing 36-42% of the gap) trace this to onset timing: onset-blind summaries incur error growing linearly in $K$. Adding numeric onsets to one-shot fusion suffices for ranking additive effects on RealCW, whereas our causal interface retains the lead on dynamical effects (SynthCW) and timed ranking. Across a 4x capacity increase, tested fusion controls gain no average CRPS from text while actuation preserves its gain, and supports goal-conditioned intervention selection over discrete schedules as well as energy demand-response ranking.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+      "url": "https://arxiv.org/abs/2612.26681v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "b55a43382598d7e4efb07646",
+      "context_id": "d29152ad951ddb11e4bfe729",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "bf325c1f8612dceab541a4f7f8491f6a0913632ccae9eb399bebd8aa23b24f6d",
+      "source_published": "2026-12-18",
+      "source_updated": "",
+      "summary": "🌟 Summary YOLO-OCR is faster and easier to use for images and dense documents, with new recognition runtime options and better support for per-image settings. 📊 Key Changes Simpler inputs: Reuse one OCR instance to read image paths, PIL images, or NumPy arrays. Turn off box drawing when you only need extracted text. More control per image: Override detector settings such as image size and detection limit without reloading the models. Results also include detector timing information. New runtime choices: OpenVINO enables faster CPU recognition, while TensorRT remains an option for NVIDIA GPUs. The default pipeline still uses the YOLO26m-Text detector and PP-OCRv6 Medium recognizer. Better handling of dense text: Updates to text grouping, crop processing, and rotated-box suppression help with crowded pages. Higher image sizes and detection limits can also help recover small or numerous words. Broader compatibility: The OCR guide now documents CPU support on Python 3.8+, along with updated PDF scanning instructions. 🎯 Purpose &amp; Impact Faster processing: On the documented benchmark, OpenVINO reduced CPU time from 1,322 ms to 900 ms per image while keeping word F1 nearly unchanged. The PR also reports CPU time improving from 2.48 to 2.18 seconds per image on a separate validation set. More accurate text reading: Word F1 increased from 80.64% to 81.08% on that validation set, and from 79.25% to 79.66% on the test set. Easier document workflows: A reusable OCR pipeline and page-by-page PDF guidance make it simpler to process receipts, forms, and dense tables without writing custom prediction and crop-handling code. No detector replacement: The release improves the OCR workflow and runtimes; it keeps the existing YOLO26m-Text detector rather than introducing a new OCR model. What's Changed Ultralytics 8.4.248 Read text faster from images and dense PDFs with YOLO-OCR by @glenn-jocher in https://github.com/ultralytics/ultralytics/pull/27840 Full Changelog : https://github.com/ultralytics/ultralytics/compare/v8.4.247...v8.4.248",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Ultralytics YOLO",
+      "url": "https://zenodo.org/records/25397116"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "03b585bc2d669deb85765875",
+      "context_id": "af410c3d9eff96051d182183",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "zenodo",
+      "source_context_sha256": "434f37567f37420f80db61e63a7aee75896c28070dea42eccbb00ec83bd36183",
+      "source_published": "2026-12-19",
+      "source_updated": "",
+      "summary": "The FBT spectral-capacity action is the heat trace of one specified geometric Dirac&nbsp;operator at fixed spectral resolution. This paper states its domain and trace hypotheses,&nbsp;exact first and second variations, stationarity tests, coupled relative-torus 4 + 2 expression,&nbsp;and complete finite-computation requirements. The current application uses the embeddingto-operator map already supplied by DCQ6 and FBT10D on the closed coherent product.&nbsp;No second source map is required. The degree-24 regular magnetic realization, its singular-end analysis and the separate torus numerical benchmark are removed from the main development. Their removal leaves&nbsp;the functional and the relative-torus geometry intact. The global line-extension obstruction is retained to explain this separation. The inherited twist, its closed domain and all metric, spin&nbsp;and connection variations are used together. Exact fibre integration preserves the full heat&nbsp;trace; the four-dimensional quadratic action and normal stability certificates are cited from&nbsp;FBT10D with their original scope. General spectral error bounds retain feedback through&nbsp;omitted modes and distinguish affine connection tests from nonlinear geometric families. A&nbsp;final ledger separates established results from resolution selection, balance-layer selection, full&nbsp;nonlinear control and real-time interpretation. This revision introduces no new numerical&nbsp;sign certificate or physical mass prediction.",
+      "tags": [
+        "spectral capacity",
+        "geometric Dirac operator",
+        "inherited variations",
+        "relative torus",
+        "quadratic stability",
+        "spectral error"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "FBT10A: The Spectral–Capacity Action of the Fracture–Berry–Tension Framework",
+      "url": "https://zenodo.org/records/25401944"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "180e2418ef6968b0df46d1f4",
+      "context_id": "a092c8479f540810584b9ff8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::CONTROL",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "21de046de34ad328c0d94846df2113c87616079578a8c3a7e86cdbfa234ab6bb",
+      "source_published": "2026-12-17T18:45:24Z",
+      "source_updated": "2026-12-17T18:45:24Z",
+      "summary": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+      "tags": [
+        "quant-ph",
+        "hep-lat"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "False vacuum decay near a tricritical point on quantum hardware",
+      "url": "https://arxiv.org/abs/2612.29370v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/aura-oracle-tg"
+}
