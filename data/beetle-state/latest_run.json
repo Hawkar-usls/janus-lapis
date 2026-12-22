@@ -1,7 +1,7 @@
 {
-  "finished_at": "2026-12-22T15:13:17.977684Z",
+  "finished_at": "2026-12-22T16:17:22.159858Z",
   "graze": {
-    "finished_at": "2026-12-22T15:13:17.977663Z",
+    "finished_at": "2026-12-22T16:17:22.159837Z",
     "tasks": [
       {
         "kind": "uwa_hdf5_channel",
@@ -13,16 +13,42 @@
     ]
   },
   "mode": "both",
-  "receipt_head": "9c52859827dcf9495cbcd804ad8cf1d553b3c51b2d8b2ceb85aa73749c36726a",
+  "receipt_head": "993cc3f1438d00607e7a7214c07362dcac6c6dbeaeb6e9022ad0c20dac9155a4",
   "scout": {
-    "errors": [],
-    "finished_at": "2026-12-22T15:12:58.302595Z",
-    "metadata_bytes": 1524254,
-    "new_candidates": 32,
-    "requests": 34,
-    "started_at": "2026-12-22T15:10:44.439399Z"
+    "errors": [
+      {
+        "direction": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28%28cat%3Acs.IR+OR+cat%3Acs.AI+OR+cat%3Acs.LG%29+AND+%28all%3A%22retrieval+augmented%22+OR+all%3A%22continual+memory%22+OR+all%3A%22incremental+indexing%22%29%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "formal_proof_verification::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22proof+complexity%22+OR+all%3A%22SAT+solving%22+OR+all%3A%22proof+certificate%22%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "cognition_memory_reverse::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28%28cat%3Acs.AI+OR+cat%3Acs.LG%29+AND+%28all%3A%22memory%22+OR+all%3A%22world+model%22+OR+all%3A%22inverse+model%22%29%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "registry_provenance::CONTROL",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22data+provenance%22+OR+all%3A%22research+reproducibility%22+OR+all%3A%22workflow+provenance%22%29+AND+%28all%3A%22replication%22+OR+all%3A%22benchmark%22+OR+all%3A%22baseline%22+OR+all%3A%22control%22%29&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "memory_cortex_incremental_sources::REVERSE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28%28cat%3Acs.IR+OR+cat%3Acs.AI+OR+cat%3Acs.LG%29+AND+%28all%3A%22retrieval+augmented%22+OR+all%3A%22continual+memory%22+OR+all%3A%22incremental+indexing%22%29%29+AND+%28all%3A%22inverse%22+OR+all%3A%22reverse%22+OR+all%3A%22reconstruction%22+OR+all%3A%22inversion%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      }
+    ],
+    "finished_at": "2026-12-22T16:17:10.560809Z",
+    "metadata_bytes": 703951,
+    "new_candidates": 22,
+    "requests": 35,
+    "started_at": "2026-12-22T16:12:44.329162Z"
   },
-  "started_at": "2026-12-22T15:10:44.439187Z",
+  "started_at": "2026-12-22T16:12:44.329088Z",
   "tool": "JANUS UNIVERSAL BEETLE",
   "version": "1.0.0"
 }

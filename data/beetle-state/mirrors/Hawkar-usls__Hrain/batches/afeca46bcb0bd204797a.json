@@ -1,0 +1,1901 @@
+{
+  "batch_id": "afeca46bcb0bd204797a",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "9ea4b2d11e996e19f4f23398",
+      "context_id": "029debae0d83b8e2ad0dfc7c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reconstruction",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "zenodo",
+      "source_context_sha256": "929b4660b6aab37cf4d902cdd7e3ee2efb875bf2bd4eec70fb131abe9996b72a",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "A versioned, machine-readable interoperability dataset connecting Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI) research outputs represented in the Open Research Knowledge Graph (ORKG) with external vocabulary and registry records. Version 2.0.0 is published as signed nanopublications in the production Knowledge Pixels registry. Its dataset root lists 186 hasPart items: 185 component nanopublications and one resource-parent nanopublication. Five additional publication templates are separately published infrastructure dependencies and are not counted in hasPart. The archival release includes TriG nanopublication sources, publication and preflight manifests, validation and publication evidence, and a public availability/inventory audit. Public production registry root: https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs The public availability and inventory audit dated 2026-12-22 compared the 185 local component identifiers and the resource-parent identifier against the root's dcterms:hasPart list. The sets matched exactly (186 expected and 186 listed items). Each of the 186 entries was then retrieved individually from the production registry: 186/186 successful retrievals and zero failed retrievals. This audit checks inventory, HTTP availability and basic TriG content; it is not a fresh independent cryptographic verification of all 186 retrieved representations. The publication workflow separately performed local signature and Trusty URI checks before publication. Known non-fatal Nanopub CLI notices include creation timestamps older than one hour, missing nanopublication types on some records, and missing assertion/provenance template declarations on six supporting shards. These notices were not signature failures; the registry accepted all 192 planned production records. The CC BY 4.0 license applies to the original and curated contributions in this deposit. Third-party material, where included or referenced, remains subject to its own applicable rights and license terms.",
+      "tags": [
+        "Digital Identity Optimization",
+        "DIO",
+        "Ontology of Digital Identity",
+        "ODI",
+        "digital identity",
+        "identity reconstruction",
+        "knowledge graphs",
+        "ORKG interoperability export",
+        "Open Research Knowledge Graph (ORKG)",
+        "nanopublication dataset",
+        "registry interoperability",
+        "referential continuity",
+        "semantic coherence",
+        "RDF",
+        "semantic web",
+        "linked data",
+        "knowledge representation",
+        "semantic interoperability",
+        "provenance",
+        "stable concept URIs"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "DIO/ODI ORKG Interoperability Export",
+      "url": "https://zenodo.org/records/25531079"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "980bcf516b1e74ccaff0fad8",
+      "context_id": "de97a9d655fae5d3f1bf71d3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "index",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.8333,
+      "source": "arxiv",
+      "source_context_sha256": "ea0a67ce76d0c1cbf1e1dfd2779d7d410b7e006a435cee3fd846ffbd9fba8de4",
+      "source_published": "2026-12-21T17:21:02Z",
+      "source_updated": "2026-12-21T17:21:02Z",
+      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+      "url": "https://arxiv.org/abs/2612.35269v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e593e3a45e97b147e0d4b2f6",
+      "context_id": "3250e0cfab170448ecc511d1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.125,
+      "source": "arxiv",
+      "source_context_sha256": "12814a089dfe7a1dab937864005dc90aca377debd059ede21b99b7df1ef47a5b",
+      "source_published": "2026-12-21T18:50:11Z",
+      "source_updated": "2026-12-21T18:50:11Z",
+      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose reward. With fixed cameras, the student has lower pose error than its teacher and produces an 81-frame two-view video 24x faster, and the reward, although defined on the first frame only, improves pose accuracy over the whole video. On text-to-multi-view generation, SyncStream is more pose-accurate than the reconstruction-based MV-Forcing at two and a half times its steady-state frame rate, also on videos twice its training length. For video re-angling, SyncStream is fully auto-regressive, is not conditioned on future source-view frames, and has the lowest camera error and processing time of the compared implicit methods.",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "url": "https://arxiv.org/abs/2612.35477v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9ea4b2d11e996e19f4f23398",
+      "context_id": "956bdf2a1d8a557a6c815c4b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "7fe18348c4ddc3033abcabfc772be0e7510edbbb22c5a213bd4b036f3897fac9",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "A versioned, machine-readable interoperability dataset connecting Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI) research outputs represented in the Open Research Knowledge Graph (ORKG) with external vocabulary and registry records. Version 2.0.0 is published as signed nanopublications in the production Knowledge Pixels registry. Its dataset root lists 186 hasPart items: 185 component nanopublications and one resource-parent nanopublication. Five additional publication templates are separately published infrastructure dependencies and are not counted in hasPart. The archival release includes TriG nanopublication sources, publication and preflight manifests, validation and publication evidence, and a public availability/inventory audit. Public production registry root: https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs The public availability and inventory audit dated 2026-12-22 compared the 185 local component identifiers and the resource-parent identifier against the root's dcterms:hasPart list. The sets matched exactly (186 expected and 186 listed items). Each of the 186 entries was then retrieved individually from the production registry: 186/186 successful retrievals and zero failed retrievals. This audit checks inventory, HTTP availability and basic TriG content; it is not a fresh independent cryptographic verification of all 186 retrieved representations. The publication workflow separately performed local signature and Trusty URI checks before publication. Known non-fatal Nanopub CLI notices include creation timestamps older than one hour, missing nanopublication types on some records, and missing assertion/provenance template declarations on six supporting shards. These notices were not signature failures; the registry accepted all 192 planned production records. The CC BY 4.0 license applies to the original and curated contributions in this deposit. Third-party material, where included or referenced, remains subject to its own applicable rights and license terms.",
+      "tags": [
+        "Digital Identity Optimization",
+        "DIO",
+        "Ontology of Digital Identity",
+        "ODI",
+        "digital identity",
+        "identity reconstruction",
+        "knowledge graphs",
+        "ORKG interoperability export",
+        "Open Research Knowledge Graph (ORKG)",
+        "nanopublication dataset",
+        "registry interoperability",
+        "referential continuity",
+        "semantic coherence",
+        "RDF",
+        "semantic web",
+        "linked data",
+        "knowledge representation",
+        "semantic interoperability",
+        "provenance",
+        "stable concept URIs"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "DIO/ODI ORKG Interoperability Export",
+      "url": "https://zenodo.org/records/25531079"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "d9e4905342b0f9c8f6d87ad9",
+      "context_id": "e9d5b0e6bb904ead244d2655",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "0e7d87e5dab071fbdd9ac3b5ddcf55e62ffb60cac3d6652e255a6d183d07b899",
+      "source_published": "2026-12-21T09:56:54Z",
+      "source_updated": "2026-12-21T09:56:54Z",
+      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved. For credit assignment, Messi incorporates the resulting feedback into the search and memory conversations, encouraging the reasoning, querying, and memory-writing actions to jointly produce more useful retained states. The framework preserves outcome-level supervision, requires only final-answer annotations, and introduces no additional inference-time scoring module. On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively. The rate of positive-gain memory updates rises by 10.9% relative to MemSearcher.Our code is available at https://github.com/yfsong00/MemCredit",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://arxiv.org/abs/2612.34425v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "32cb9ddee04558b479638958",
+      "context_id": "85e51ae4ab62066c0d9c44f7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "52ab8175833e4e6bb6ae77747d53f05c6348422356ce5af2985c7e8e6c444bc9",
+      "source_published": "2026-12-21T18:59:59Z",
+      "source_updated": "2026-12-21T18:59:59Z",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "8340fae426f94178a1f554bd",
+      "context_id": "215ceede5d782ba0377f78c6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "ebefbb50bfa2968895ae4c518d3fb65a274e7c936b010e75165ca881334caead",
+      "source_published": "2026-12-19T17:26:34Z",
+      "source_updated": "2026-12-19T17:26:34Z",
+      "summary": "A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure whether the system respects access boundaries (Access), retrieves current facts (Currency), finds relevant evidence (Recall), and returns private notes to their owners (Private Memory). We evaluated Achiral's ACT-R-inspired memory system through its public API. Across 370 distinct access questions, the system returned no unauthorized events. It retrieved the current fact among the top three source events on all 70 update questions, compared with 66% for BM25 under identical access rules. BM25 retrieved the owner's private note on all 70 owner questions. Achiral did so on 57 questions in every replicate and on 59 in at least one. In the first registered test of background consolidation, the benchmark score fell by 0.042 when each source event occupied one retrieval slot and rose by 0.025 when each summary occupied one slot. The reversal persisted after controlling for source order. Achiral developed the benchmark, generated the synthetic streams, and built the only memory product tested. The findings may not generalize to other architectures or real team histories. Benchmarks for shared AI memory should measure access and recall separately and define what counts as one retrieval before comparing systems that consolidate records into summaries.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+      "url": "https://arxiv.org/abs/2612.32428v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "e273ebb849893144fbab456a",
+      "context_id": "1ce235654be731c75771a211",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "e4c04af76ace8668a039ecd552eab423834789cedbbea9d5d40932ce31918bbd",
+      "source_published": "2026-12-21T05:08:48Z",
+      "source_updated": "2026-12-21T05:08:48Z",
+      "summary": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes extracted facts, organizes them into semantic slots and fact families, and maintains version chains that indicate whether a newly observed fact confirms an earlier one, remains valid alongside it, or supersedes it. During retrieval, T-MEM grounds each query into structured constraints and adaptively combines structural retrieval with complementary semantic retrieval. It then packages the selected facts with their source events and provides a confidence signal to identify cases where the available evidence is insufficient or inconsistent. Experiments on LoCoMo and LongMemEval-S with two LLM backbones show that T-MEM achieves the strongest overall performance, with maximum relative gains of 6.3% and 18.9% over the strongest baselines, respectively. It also consistently provides more trustworthy retrieval results while maintaining compact contexts and moderate retrieval latency. Ablation studies show that version-aware organization and structural retrieval improve evidence quality.",
+      "tags": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.34037v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "c05e17e49e2b861ee632ab23",
+      "context_id": "01c601fb57f8601d46280972",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "9108846aa121d0f7e8b4fd3d93d7a54b71185903842bef0197d7b14cd880e3b9",
+      "source_published": "2026-12-19T02:27:54Z",
+      "source_updated": "2026-12-19T02:27:54Z",
+      "summary": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowledge that subsequent queries may never use. We present PocketGraph, a lightweight GraphRAG method that requires no upfront graph construction and builds a lean graph on the fly, deciding when to build, use, and adapt it based on the query demand. To do so, a query router inspired by online caching, together with a simple rule that grows the graph around its most central entities, maintains a compact memory of highly reusable knowledge and controls the cumulative cost across graph construction, retrieval, and query answering. On query streams derived from diverse multi-hop question-answering benchmarks and real-world timestamped search logs, PocketGraph maintains competitive answer quality while storing at least 71% fewer relations than established graph construction methods and reduces total tokens for answering, retrieval, and online graph construction combined by up to 23% relative to standard RAG. Its savings grow as queries concentrate on recurring topics and adapt as user interests shift, enabling progressively more token-efficient GraphRAG over time with a small, slowly growing storage overhead.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.31845v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "c2b927770b135017d7957e6f",
+      "context_id": "e720439dc54576ad10f3d7fe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.5417,
+      "source": "arxiv",
+      "source_context_sha256": "5d13af9153be7203e75ef10ad4236c025f554ed2e4fdf742b76ef336da0b51e8",
+      "source_published": "2026-12-19T19:48:50Z",
+      "source_updated": "2026-12-19T19:48:50Z",
+      "summary": "A smaller model checkpoint leaves more GPU memory for request state, allowing larger batches and higher serving throughput. This can make an NVFP4 deployment faster even when its kernels are slower at the same batch size. On H100, for example, native FP8 arithmetic can outperform NVFP4 weights widened to BF16, yet the smaller NVFP4 checkpoint can support enough additional work to reverse the deployment ranking. We explain this reversal through four resource effects. Smaller checkpoints admit more requests, require fewer GPUs, and reduce weight traffic; native FP4 arithmetic additionally raises compute throughput where supported. The memory available after loading weights determines how much request state fits. A simple accounting relation predicts measured admission ratios with 0.25% median error and no fitted performance parameter. NVFP4 provides capacity for up to 28.5x as many requests as FP8; compared with BF16, it enables deployments using up to 4x fewer GPUs and reaching up to 5.1x the throughput per GPU. Lower precision offers smaller checkpoints, lower weight traffic, and, with native support, faster arithmetic. Their performance value depends on the model and workload relative to the hardware: the same model can strain a consumer GPU yet leave ample resources on a datacenter GPU. As those resources become sufficient, smaller checkpoints stop enabling larger batches or fewer GPUs, and reduced traffic and faster arithmetic yield diminishing gains. We call this the anti-scaling boundary. As MoE models grow, routed experts account for most additional parameters, while structures retained at wider precision occupy a declining share. Narrow checkpoints therefore remain relevant at larger model sizes. One packed NVFP4 checkpoint can execute across NVIDIA architectures from Turing through Rubin, using native FP4 arithmetic or software widening.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.DC",
+        "cs.PF"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference",
+      "url": "https://arxiv.org/abs/2612.32537v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "3f5c525625819712528b33ae",
+      "context_id": "cbe4f0f36cb0e549f7b9e232",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.5417,
+      "source": "arxiv",
+      "source_context_sha256": "721eb38e9ae8666bc46f60077223899bdf778a96b1a1534a65f95edb33708924",
+      "source_published": "2026-12-21T16:50:18Z",
+      "source_updated": "2026-12-21T16:50:18Z",
+      "summary": "Agentic reinforcement learning (RL) and multi-turn rollout workloads generate batches of trajectories that share long prefixes, naturally forming prefix trees. While recent tree-attention kernels already achieve FlashAttention-level hardware utilization in both forward and backward passes, training directly on a full prefix tree still exceeds GPU memory because activations scale with the total unique tokens in the tree. To address this memory bottleneck with small, controllable overhead, we introduce TreeChunk, which generalizes chunked backpropagation to prefix trees and pairs it with a memory-aware dynamic programming (DP) planner. TreeChunk schedules variable-length DFS-ordered spans in reverse order, building shared ancestor KV caches once and releasing each branch's activations immediately after its gradients finish. Across real agentic RL rollout trees and four Qwen3 model scales (0.6B to 8B) under a unified GPU memory budget, TreeChunk achieves 7.76x-9.19x training speedup over dense sequence packing, 1.06x-1.24x over SplitTree, and 1.12x-1.35x over AReaL-DTA (Adaptive B), while incurring only 0.7%-1.9% extra prefix-forward time overhead.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "TreeChunk: Memory-Efficient Prefix-Tree Training via Chunked Backpropagation",
+      "url": "https://arxiv.org/abs/2612.35191v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b1714678aea371edeb8cd428",
+      "context_id": "68c671cc98ee1788873cd7e8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.5417,
+      "source": "arxiv",
+      "source_context_sha256": "7488572d75f3a36a7156d962715fd001c904036c08f8b76dba8d0737f4abaf03",
+      "source_published": "2026-12-21T17:25:56Z",
+      "source_updated": "2026-12-21T17:25:56Z",
+      "summary": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3% of the tabletop on the bench. We ask whether a single human teleoperation demonstration can help an agent master the needed skills effectively and efficiently, and go beyond imitating it. We propose Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration (AALS-1T): after the initial attempt with fixed skills fails, a skill-learning agent finds the missing skills, looks for them in one demonstration, micro-practices each skill separately in simulation from states it chooses, and then refines the composed skill, as tools/skills for the agentic manipulation policy, through curriculum learning on the whole task: e.g., first efficacy & efficiency, then safety, then robustness to the initial state. In the tabletop rotation experiment, AALS-1T consistently outperformed the baselines in rotation accuracy, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench at the end of each run. The learned skills also generalize to unpracticed reverse-direction rotation target.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "url": "https://arxiv.org/abs/2612.35284v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "980bcf516b1e74ccaff0fad8",
+      "context_id": "0f8534f6f8a5f8b1f2d04e3c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "index",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.125,
+      "source": "arxiv",
+      "source_context_sha256": "59f783e0d3ae48582a06fc7bc2c88a90b343d76fec30c34143455fffeef4f6b9",
+      "source_published": "2026-12-21T17:21:02Z",
+      "source_updated": "2026-12-21T17:21:02Z",
+      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+      "url": "https://arxiv.org/abs/2612.35269v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "44b201c378e77c59f350c5ac",
+      "context_id": "d2abab97739e881094b29cd5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.125,
+      "source": "arxiv",
+      "source_context_sha256": "f6fc1291ab39dad6e6d0caf57ffa02b711d6bfea92ecacb5aea2b0439da4200d",
+      "source_published": "2026-12-21T03:16:27Z",
+      "source_updated": "2026-12-21T03:16:27Z",
+      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
+      "tags": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33911v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "980bcf516b1e74ccaff0fad8",
+      "context_id": "69994f2f3934c5057cb01e25",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory",
+        "retrieval",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.375,
+      "source": "arxiv",
+      "source_context_sha256": "156aba9a60d9458d008e0341b27d9f7a55320118caf8e8ff7f030cfc636d7ca6",
+      "source_published": "2026-12-21T17:21:02Z",
+      "source_updated": "2026-12-21T17:21:02Z",
+      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+      "url": "https://arxiv.org/abs/2612.35269v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b3e8c6f09966b842c3d9cf5c",
+      "context_id": "f7bac3a3e1f0b79fad2a6b93",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "continual",
+        "failure",
+        "memory",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.3333,
+      "source": "arxiv",
+      "source_context_sha256": "2b47b75cdd35e2ef60a9c8423bd16fcf31af166a6fabbd562b9f4a8f853d2f3a",
+      "source_published": "2026-12-20T09:15:14Z",
+      "source_updated": "2026-12-20T09:15:14Z",
+      "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided harness evolution (RHE), which introduces behavioral rubrics as an implementation-agnostic interface between execution evidence and harness modifications. By decoupling behavioral objectives from concrete harness realizations across prompts, memory, tools, and middleware, a single rubric can guide diverse implementations of the same behavioral requirement. A hierarchical experience memory further preserves the provenance among execution evidence, behavioral rubrics, and historical realizations, enabling continual reuse across evolution iterations. We evaluate RHE on SWE-bench Verified and AppWorld across three backbone models, where it consistently outperforms existing harness-evolution and experience-based self-improvement methods. Cross-environment transfer experiments further show that behavioral rubrics discovered on SWE-bench Verified transfer effectively to AppWorld, demonstrating that behavioral rubrics enable generalizable harness evolution for self-evolving agents beyond trajectory-specific optimization.",
+      "tags": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33053v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "e5d8c4b305486d361c767e4d",
+      "context_id": "cf32697055a95b4722830a50",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "continual",
+        "failure",
+        "limitation",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.3333,
+      "source": "arxiv",
+      "source_context_sha256": "df6bbb62cd44bd686152e7ad58dd165c064a81686ffe286745f74058ea59d03d",
+      "source_published": "2026-12-21T04:33:39Z",
+      "source_updated": "2026-12-21T04:33:39Z",
+      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33998v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "44b201c378e77c59f350c5ac",
+      "context_id": "618b58f3207df034d646e5a9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "arxiv",
+      "source_context_sha256": "ff987f92410b27856f9a3d35d1a93fd6a164e86e31db070d8f3d21ca71130fab",
+      "source_published": "2026-12-21T03:16:27Z",
+      "source_updated": "2026-12-21T03:16:27Z",
+      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
+      "tags": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33911v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "db1c7ad4ec4ec6e2791e75f5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "9ad46e1d25aca261c7768b04f7bb72cdbefd32b40082b5a6445c1f7574fc79d2",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "a096fe85bd58d45b88877c0e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "3fc623697be331d77c31619837b74789a5f8c79635daa4215a72a45f13a08b82",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "5267b141f8fd4cfdeaee0cc9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "a39af69635d24fac7177d88edbbc5984ebade57be690e4762911c3fd9238aec9",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "9ea4b2d11e996e19f4f23398",
+      "context_id": "32aaad0a83395e07dc7d5f1d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "17771e9c8dcd47e2cc884e3d1c2caacf9e3609e091adcf4076cc6e63c5a82cc4",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "A versioned, machine-readable interoperability dataset connecting Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI) research outputs represented in the Open Research Knowledge Graph (ORKG) with external vocabulary and registry records. Version 2.0.0 is published as signed nanopublications in the production Knowledge Pixels registry. Its dataset root lists 186 hasPart items: 185 component nanopublications and one resource-parent nanopublication. Five additional publication templates are separately published infrastructure dependencies and are not counted in hasPart. The archival release includes TriG nanopublication sources, publication and preflight manifests, validation and publication evidence, and a public availability/inventory audit. Public production registry root: https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs The public availability and inventory audit dated 2026-12-22 compared the 185 local component identifiers and the resource-parent identifier against the root's dcterms:hasPart list. The sets matched exactly (186 expected and 186 listed items). Each of the 186 entries was then retrieved individually from the production registry: 186/186 successful retrievals and zero failed retrievals. This audit checks inventory, HTTP availability and basic TriG content; it is not a fresh independent cryptographic verification of all 186 retrieved representations. The publication workflow separately performed local signature and Trusty URI checks before publication. Known non-fatal Nanopub CLI notices include creation timestamps older than one hour, missing nanopublication types on some records, and missing assertion/provenance template declarations on six supporting shards. These notices were not signature failures; the registry accepted all 192 planned production records. The CC BY 4.0 license applies to the original and curated contributions in this deposit. Third-party material, where included or referenced, remains subject to its own applicable rights and license terms.",
+      "tags": [
+        "Digital Identity Optimization",
+        "DIO",
+        "Ontology of Digital Identity",
+        "ODI",
+        "digital identity",
+        "identity reconstruction",
+        "knowledge graphs",
+        "ORKG interoperability export",
+        "Open Research Knowledge Graph (ORKG)",
+        "nanopublication dataset",
+        "registry interoperability",
+        "referential continuity",
+        "semantic coherence",
+        "RDF",
+        "semantic web",
+        "linked data",
+        "knowledge representation",
+        "semantic interoperability",
+        "provenance",
+        "stable concept URIs"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "DIO/ODI ORKG Interoperability Export",
+      "url": "https://zenodo.org/records/25531079"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "f1719d6b55396839046e28d4",
+      "context_id": "3eafb03d9cfdaeaf82d8a075",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "arxiv",
+      "source_context_sha256": "515bde82359ba7d6856dddd81493bbc8557c9864b5a6fd5e4aeaba307b39c4c0",
+      "source_published": "2026-12-19T01:57:36Z",
+      "source_updated": "2026-12-19T01:57:36Z",
+      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
+      "tags": [
+        "cs.AI",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "e273ebb849893144fbab456a",
+      "context_id": "00a68465528f6278ff1e0ab1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0417,
+      "source": "arxiv",
+      "source_context_sha256": "df662c42ae75c6f8f5869c8039b9a2bd137c0f31d0a71461a368552688b838ae",
+      "source_published": "2026-12-21T05:08:48Z",
+      "source_updated": "2026-12-21T05:08:48Z",
+      "summary": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes extracted facts, organizes them into semantic slots and fact families, and maintains version chains that indicate whether a newly observed fact confirms an earlier one, remains valid alongside it, or supersedes it. During retrieval, T-MEM grounds each query into structured constraints and adaptively combines structural retrieval with complementary semantic retrieval. It then packages the selected facts with their source events and provides a confidence signal to identify cases where the available evidence is insufficient or inconsistent. Experiments on LoCoMo and LongMemEval-S with two LLM backbones show that T-MEM achieves the strongest overall performance, with maximum relative gains of 6.3% and 18.9% over the strongest baselines, respectively. It also consistently provides more trustworthy retrieval results while maintaining compact contexts and moderate retrieval latency. Ablation studies show that version-aware organization and structural retrieval improve evidence quality.",
+      "tags": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.34037v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "8340fae426f94178a1f554bd",
+      "context_id": "f57a5f747ecaeba5e4544258",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 17.2917,
+      "source": "arxiv",
+      "source_context_sha256": "8860d133d0fd9ea67d561ef1d190dfd76b318788e5338fc6860a73ea97c26f8e",
+      "source_published": "2026-12-19T17:26:34Z",
+      "source_updated": "2026-12-19T17:26:34Z",
+      "summary": "A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure whether the system respects access boundaries (Access), retrieves current facts (Currency), finds relevant evidence (Recall), and returns private notes to their owners (Private Memory). We evaluated Achiral's ACT-R-inspired memory system through its public API. Across 370 distinct access questions, the system returned no unauthorized events. It retrieved the current fact among the top three source events on all 70 update questions, compared with 66% for BM25 under identical access rules. BM25 retrieved the owner's private note on all 70 owner questions. Achiral did so on 57 questions in every replicate and on 59 in at least one. In the first registered test of background consolidation, the benchmark score fell by 0.042 when each source event occupied one retrieval slot and rose by 0.025 when each summary occupied one slot. The reversal persisted after controlling for source order. Achiral developed the benchmark, generated the synthetic streams, and built the only memory product tested. The findings may not generalize to other architectures or real team histories. Benchmarks for shared AI memory should measure access and recall separately and define what counts as one retrieval before comparing systems that consolidate records into summaries.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+      "url": "https://arxiv.org/abs/2612.32428v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "c05e17e49e2b861ee632ab23",
+      "context_id": "e92618a99ca1cb8c01a8ce93",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 17.2917,
+      "source": "arxiv",
+      "source_context_sha256": "c72a16f25f63a071e38e0689dbef7fcf814c87f93858c9ab64a3926b615db934",
+      "source_published": "2026-12-19T02:27:54Z",
+      "source_updated": "2026-12-19T02:27:54Z",
+      "summary": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowledge that subsequent queries may never use. We present PocketGraph, a lightweight GraphRAG method that requires no upfront graph construction and builds a lean graph on the fly, deciding when to build, use, and adapt it based on the query demand. To do so, a query router inspired by online caching, together with a simple rule that grows the graph around its most central entities, maintains a compact memory of highly reusable knowledge and controls the cumulative cost across graph construction, retrieval, and query answering. On query streams derived from diverse multi-hop question-answering benchmarks and real-world timestamped search logs, PocketGraph maintains competitive answer quality while storing at least 71% fewer relations than established graph construction methods and reduces total tokens for answering, retrieval, and online graph construction combined by up to 23% relative to standard RAG. Its savings grow as queries concentrate on recurring topics and adapt as user interests shift, enabling progressively more token-efficient GraphRAG over time with a small, slowly growing storage overhead.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.31845v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "c61e3a1a8efe578eaacb9b1b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5833,
+      "source": "zenodo",
+      "source_context_sha256": "a4f9788f51fbe9a57afdcdab4afa535b21e3e11888e1c87418fb8e58c9a2964e",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "6f1e613b799a860ff4c798d3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5833,
+      "source": "zenodo",
+      "source_context_sha256": "540f3eec6fb1f587fd7c0f9bc9587840a116b318aae0728291a008fcfdf5f18e",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "4329c010a5dbe53bd7eae18d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5833,
+      "source": "zenodo",
+      "source_context_sha256": "c3296aa54313853c106856199ceef2c9a6f231f58872538fd460501cfe061c9c",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "e273ebb849893144fbab456a",
+      "context_id": "fcd1a8c7f06942eaac6d5685",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.2917,
+      "source": "arxiv",
+      "source_context_sha256": "e451c3bc4af2caeed111ab049bbcb408f6ea271b36dc432277070d781d698b2a",
+      "source_published": "2026-12-21T05:08:48Z",
+      "source_updated": "2026-12-21T05:08:48Z",
+      "summary": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes extracted facts, organizes them into semantic slots and fact families, and maintains version chains that indicate whether a newly observed fact confirms an earlier one, remains valid alongside it, or supersedes it. During retrieval, T-MEM grounds each query into structured constraints and adaptively combines structural retrieval with complementary semantic retrieval. It then packages the selected facts with their source events and provides a confidence signal to identify cases where the available evidence is insufficient or inconsistent. Experiments on LoCoMo and LongMemEval-S with two LLM backbones show that T-MEM achieves the strongest overall performance, with maximum relative gains of 6.3% and 18.9% over the strongest baselines, respectively. It also consistently provides more trustworthy retrieval results while maintaining compact contexts and moderate retrieval latency. Ablation studies show that version-aware organization and structural retrieval improve evidence quality.",
+      "tags": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.34037v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "e5d8c4b305486d361c767e4d",
+      "context_id": "c7f14acd8a77ff573aa60d3d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "continual",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.2917,
+      "source": "arxiv",
+      "source_context_sha256": "6c7ea133462ef89cead0eb91ce2eb9ac9ddb77ffd809ba15f6b616c8754e2ebb",
+      "source_published": "2026-12-21T04:33:39Z",
+      "source_updated": "2026-12-21T04:33:39Z",
+      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33998v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "17c861380df0a19f9a4fadd5",
+      "context_id": "dcd0d1667ce41ac21b30e248",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "51a77022ebfbe186e102117e2ceee8fb1bf61b033b3a606f1c0fd9f4966fdb6c",
+      "source_published": "2026-12-21T18:44:21Z",
+      "source_updated": "2026-12-21T18:44:21Z",
+      "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "url": "https://arxiv.org/abs/2612.35449v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "564a8ce757ca26d9c75bbd01",
+      "context_id": "afae08c4c63a05c1a90251d6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "2ddb4a601664bfd78f570e43036c861ebe71cbd4e1911ecbb6ad282bfe2a89b9",
+      "source_published": "2026-12-21T04:38:38Z",
+      "source_updated": "2026-12-21T04:38:38Z",
+      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
+      "tags": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+      "url": "https://arxiv.org/abs/2612.34002v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "bb1f8878112d6186260b4db9",
+      "context_id": "a54c0eab93cf31c5828cbc17",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "e5d555f99eb1a808999f5c18e66cbabf1f15186f873b0e5cf110998bb456a4d7",
+      "source_published": "2026-12-21T16:57:39Z",
+      "source_updated": "2026-12-21T16:57:39Z",
+      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.35210v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "3117cb7aabc5ead95bbe9b40",
+      "context_id": "1bcdcdb91620864ae83992af",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0417,
+      "source": "arxiv",
+      "source_context_sha256": "43a92dda7ae3fba46deeedc4c02029748fa35f5172618bd1fde510cfb7106889",
+      "source_published": "2026-12-20T23:54:47Z",
+      "source_updated": "2026-12-20T23:54:47Z",
+      "summary": "Clinical AI benchmarks, including those for rare-disease gene prioritisation, are often transcribed from published case reports that may already be curated into the knowledge resources the evaluated tools read; this matters even when each publication contributes one case. When several cases share a publication, they are also not independent. We present an evaluation framework that measures this annotation overlap per case and clusters statistical inference on source publication. On 1047 Phenopacket Store cases from 415 publications (50-gene candidate lists), we evaluated Exomiser, LIRICAL, a model-free phenotype-similarity ranker, GenoAgent (a retrieval-augmented agentic system) and its no-retrieval language-model control, stratifying top-1 accuracy by whether the causal disease's HPO annotations cite the source publication. Overlap affected 73.1% of cases. LIRICAL, which reads those annotations, fell from 0.978 to 0.777 on overlap-absent cases, losing its 23-point lead over Exomiser, while every system not reading them rose (clustered system-by-overlap interaction p <= 1.3e-6), even after adjustment for curation depth. The model-free ranker had the highest full-cohort top-1 accuracy (0.926). On overlap-absent cases, GenoAgent's margin over both curated tools was significant case-level (p = 0.015, 0.014) but not under publication-clustered inference (p = 0.45, 0.41), because 20 of 22 net discordances came from one publication; superiority was therefore not established. Retrieval and the agentic workflow added 0.191 top-1 accuracy over the same language model (p < 0.001). Benchmarks built from published cases should report knowledge-source overlap and publication-clustered uncertainty.",
+      "tags": [
+        "cs.IR",
+        "cs.CL",
+        "q-bio.GN"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system",
+      "url": "https://arxiv.org/abs/2612.33757v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "cb08285c6e50dc6684c9802d",
+      "context_id": "b399702d43ef8e9b335b49bc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "388c346b923c3ce7dee3240d203148f13a3662c5e884fc2d471900c3b8601e65",
+      "source_published": "2026-12-21T13:47:39Z",
+      "source_updated": "2026-12-21T13:47:39Z",
+      "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
+      "tags": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+      "url": "https://arxiv.org/abs/2612.34804v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "d9e4905342b0f9c8f6d87ad9",
+      "context_id": "1e4f207332e3a5026ff369d9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "arxiv",
+      "source_context_sha256": "2137e04afa9467180ca864b3b69da48acd007dd411d75fa29db0ae3b7eb7c8a8",
+      "source_published": "2026-12-21T09:56:54Z",
+      "source_updated": "2026-12-21T09:56:54Z",
+      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved. For credit assignment, Messi incorporates the resulting feedback into the search and memory conversations, encouraging the reasoning, querying, and memory-writing actions to jointly produce more useful retained states. The framework preserves outcome-level supervision, requires only final-answer annotations, and introduces no additional inference-time scoring module. On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively. The rate of positive-gain memory updates rises by 10.9% relative to MemSearcher.Our code is available at https://github.com/yfsong00/MemCredit",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://arxiv.org/abs/2612.34425v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "32cb9ddee04558b479638958",
+      "context_id": "97836a1d8ca2176c567c6f1f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.9583,
+      "source": "arxiv",
+      "source_context_sha256": "eabdba46df63e5b8d19bb1154aca1eeb9e4fd21a23c71c36d82705a6ebe97bc3",
+      "source_published": "2026-12-21T18:59:59Z",
+      "source_updated": "2026-12-21T18:59:59Z",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b1714678aea371edeb8cd428",
+      "context_id": "51bf0cef61c7e76fdc27f065",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 12.875,
+      "source": "arxiv",
+      "source_context_sha256": "93e1226ebca8d6cf7e3110305bdfdaf8dd4ffcc1bfaf46168d6807622d1d10c8",
+      "source_published": "2026-12-21T17:25:56Z",
+      "source_updated": "2026-12-21T17:25:56Z",
+      "summary": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3% of the tabletop on the bench. We ask whether a single human teleoperation demonstration can help an agent master the needed skills effectively and efficiently, and go beyond imitating it. We propose Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration (AALS-1T): after the initial attempt with fixed skills fails, a skill-learning agent finds the missing skills, looks for them in one demonstration, micro-practices each skill separately in simulation from states it chooses, and then refines the composed skill, as tools/skills for the agentic manipulation policy, through curriculum learning on the whole task: e.g., first efficacy & efficiency, then safety, then robustness to the initial state. In the tabletop rotation experiment, AALS-1T consistently outperformed the baselines in rotation accuracy, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench at the end of each run. The learned skills also generalize to unpracticed reverse-direction rotation target.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "url": "https://arxiv.org/abs/2612.35284v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "32cb9ddee04558b479638958",
+      "context_id": "7bd326843cd06f7b31e90c58",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "memory",
+        "retrieval",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.4167,
+      "source": "arxiv",
+      "source_context_sha256": "308b230d62f01d9dfabfb454173cf8c89db78ea3ec93e9845c0c88d5c6b09dcb",
+      "source_published": "2026-12-21T18:59:59Z",
+      "source_updated": "2026-12-21T18:59:59Z",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "c05e17e49e2b861ee632ab23",
+      "context_id": "eaed82209d8575640acbc6c2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.2917,
+      "source": "arxiv",
+      "source_context_sha256": "cf65a0d47dc77bbb504f5839c4f0e0f1a7558307c1bc68fa4d8d4df37eb11bff",
+      "source_published": "2026-12-19T02:27:54Z",
+      "source_updated": "2026-12-19T02:27:54Z",
+      "summary": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowledge that subsequent queries may never use. We present PocketGraph, a lightweight GraphRAG method that requires no upfront graph construction and builds a lean graph on the fly, deciding when to build, use, and adapt it based on the query demand. To do so, a query router inspired by online caching, together with a simple rule that grows the graph around its most central entities, maintains a compact memory of highly reusable knowledge and controls the cumulative cost across graph construction, retrieval, and query answering. On query streams derived from diverse multi-hop question-answering benchmarks and real-world timestamped search logs, PocketGraph maintains competitive answer quality while storing at least 71% fewer relations than established graph construction methods and reduces total tokens for answering, retrieval, and online graph construction combined by up to 23% relative to standard RAG. Its savings grow as queries concentrate on recurring topics and adapt as user interests shift, enabling progressively more token-efficient GraphRAG over time with a small, slowly growing storage overhead.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.31845v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "8340fae426f94178a1f554bd",
+      "context_id": "e6edae8a8b64f1799f08c189",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.2917,
+      "source": "arxiv",
+      "source_context_sha256": "39952bb6d958114b58db1f36c08fa461cf9b234c1199ffc70dd8ffcb6ca8c1e1",
+      "source_published": "2026-12-19T17:26:34Z",
+      "source_updated": "2026-12-19T17:26:34Z",
+      "summary": "A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure whether the system respects access boundaries (Access), retrieves current facts (Currency), finds relevant evidence (Recall), and returns private notes to their owners (Private Memory). We evaluated Achiral's ACT-R-inspired memory system through its public API. Across 370 distinct access questions, the system returned no unauthorized events. It retrieved the current fact among the top three source events on all 70 update questions, compared with 66% for BM25 under identical access rules. BM25 retrieved the owner's private note on all 70 owner questions. Achiral did so on 57 questions in every replicate and on 59 in at least one. In the first registered test of background consolidation, the benchmark score fell by 0.042 when each source event occupied one retrieval slot and rose by 0.025 when each summary occupied one slot. The reversal persisted after controlling for source order. Achiral developed the benchmark, generated the synthetic streams, and built the only memory product tested. The findings may not generalize to other architectures or real team histories. Benchmarks for shared AI memory should measure access and recall separately and define what counts as one retrieval before comparing systems that consolidate records into summaries.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+      "url": "https://arxiv.org/abs/2612.32428v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "0a245796eb4af45ace138316",
+      "context_id": "c713ef7f447da1bc46ed046a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "control",
+        "index",
+        "memory",
+        "provenance"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 11.1667,
+      "source": "zenodo",
+      "source_context_sha256": "c7947049d0a502cb991f83230c15e4faf58cd82102b602cfbe6b2a0ff1a915f1",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code, configurations, registered results and board measurement logs behind the numbers reported in the article Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs: A Fixed-Point Formulation and Port-Set Interference (submitted to the Journal of Systems Architecture) and its supplementary material. The archive holds the parameterised accelerator for high-level synthesis, the Vivado block designs, the PYNQ-Z2 board code (deployment, performance-monitor readout, traffic-generator control), the fixed-point supply-map solver and search, the experiment and analysis scripts, the test suite, every registered run folder, the board measurement logs, the table and figure generators, the Lean 4 proofs and the run registrations. The README explains how to reproduce the tables, figures and registered analyses without the board, and the provenance index maps each run to the article. FPGA bitstreams and build logs are not included, because they embed vendor IP and build-host details; host names, addresses and credentials are replaced by placeholders.",
+      "tags": [
+        "Design-space exploration",
+        "field-programmable gate arrays",
+        "hardware accelerators",
+        "memory contention",
+        "fixed-point iteration",
+        "branch-and-bound",
+        "systems-on-chip"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Research data and code: Endogenous Memory Supply for DNN Accelerators on Shared-Memory FPGA SoCs",
+      "url": "https://zenodo.org/records/25532005"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cace8246528dfd9d70af5c08",
+      "context_id": "ba637d7db7adfbb0b6c242c4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "arxiv",
+      "source_context_sha256": "7615bba245abf2a7440d0ddfbddab481a34ae07f487c06945278469cc6d36cd6",
+      "source_published": "2026-12-21T12:57:26Z",
+      "source_updated": "2026-12-21T12:57:26Z",
+      "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful. Our study covers a broad range of WMs, including generative, like Cosmos Predict and Vista, and representation-predictive models, such as VJEPA-2. In our experiments, where we predict whether a safety critical scenario will occur or not using only pre-event observations on the Nexar dashcam dataset, we show that predictive features contributed by WMs improve safety assessment across all evaluated WM-VLM pairings. This benefit also transfers beyond the training dataset to unseen datasets. Our exploration of the design space to combine VLMs and WMs revealed that a simple latent-token concatenation achieves performance comparable to image-space conditioning and supports natural-language safety explanations. WM features improve F1 by 5.2-24.3 percentage points over matched VLM-only baselines across all nine WM-VLM pairings. Cosmos Predict + Qwen3-2B improves F1 over Qwen3-2B alone by up to 15.1 percentage points across three unseen datasets without target-dataset fine-tuning. These findings highlight the value of combining semantic reasoning and learned prediction for anticipatory driving safety.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+      "url": "https://arxiv.org/abs/2612.34715v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "cc74a361fd19b765c3dfe289",
+      "context_id": "aa2499388fc501b8cc8b027a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "retrieval",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.1667,
+      "source": "arxiv",
+      "source_context_sha256": "566d29f5c5b813ede27e220b39bb68807656c552cc2cd5ebafbf15ce327a3794",
+      "source_published": "2026-12-21T16:25:10Z",
+      "source_updated": "2026-12-21T16:25:10Z",
+      "summary": "When does a smaller error in latent space not indicate a better video forecast? We study V-JEPA 2, frozen and fine-tuned, and train DINO-Foresight on each of three video datasets. On Something-Something v2, a constant shared by all videos and V-JEPA 2 have nearly the same relative error under the training loss (0.77 and 0.76). Using the same distance to rank five continuations from videos with similar prefixes, they retrieve the correct one in 9.9% and 87.1% of cases, respectively. The constant also nearly matches the predictor's error in the V-JEPA 2 anticipation setting on Kinetics-400. There, V-JEPA 2 usually selects the same candidate for near and far requests, although on jointly encoded targets even a constant fitted per horizon identifies the requested one in 81% of cases. On Diving48, lower error tracks higher accuracy in retrieving the requested frame across checkpoints in each of two DINO-Foresight training runs, with both metrics averaged over six forecast steps. However, across objectives, adding temporal-margin and variance penalties raises error while improving within-video retrieval for both models, so lower error does not imply better horizon identification. Finally, we estimate full-clip tokens from two frames and give the same estimates to two frozen classifiers. On Something-Something v2, the lowest-error estimate ranks first for a linear head but last for an attentive probe, whose accuracy falls from 38% to 5%. We recommend comparing forecasts with a constant baseline, testing whether they distinguish horizons within a video, and evaluating them with their intended reader.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Closer is not always better: evaluating latent predictions for video world models",
+      "url": "https://arxiv.org/abs/2612.35131v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "564a8ce757ca26d9c75bbd01",
+      "context_id": "f260e398000e11ac0d374845",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "87b8b7dd1e9195e7f0d2f34a71cb33a408a8e3a55fe904112971ca27ca3090fb",
+      "source_published": "2026-12-21T04:38:38Z",
+      "source_updated": "2026-12-21T04:38:38Z",
+      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
+      "tags": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+      "url": "https://arxiv.org/abs/2612.34002v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "bb1f8878112d6186260b4db9",
+      "context_id": "8c4b9c664f1f77cf4516c42c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "81f351c698b7e02f302c02f7392a8a5d61ea9756c666fb4fbc5c8ccc04817f3c",
+      "source_published": "2026-12-21T16:57:39Z",
+      "source_updated": "2026-12-21T16:57:39Z",
+      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "url": "https://arxiv.org/abs/2612.35210v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "2f165f6c5e3fa846960de15b",
+      "context_id": "522c151b3e730f3854693424",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "control",
+        "incremental"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "arxiv",
+      "source_context_sha256": "79c10f4b2d1634ce60e7260f5d804ba37e88fc56d41d72bdfee8ccc8f498b57d",
+      "source_published": "2026-12-21T18:59:27Z",
+      "source_updated": "2026-12-21T18:59:27Z",
+      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transitions lightweight for decoding acceleration, we propose Cross-Loop Residual (CLR) updates, which extend standard pre-norm residuals across loops via an identity residual stream. We complement CLR with a Stochastic Loop Training strategy that distributes supervision across all loop depths within each batch, encouraging monotonic accuracy gains as depth increases. Together, these techniques enable an Aggressive Speculative Decoding (ASD) scheme in which shallow loops serve as early verifiers to guide subsequent drafting. To further reduce decoding latency, we introduce Shift-Residual Parallel (SRP) decoding, which extends CLR with the token-shifting mechanism of the Parallel Loop Transformer. SRP preserves parallel efficiency while matching the prediction quality of sequential looping. We validate OmegaLoop on a mixture-of-experts (MoE) model with 4.8B total and 0.46B active parameters pretrained on 100B tokens, and justify our design choices through extensive ablation studies.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://arxiv.org/abs/2612.35519v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/Hrain"
+}
