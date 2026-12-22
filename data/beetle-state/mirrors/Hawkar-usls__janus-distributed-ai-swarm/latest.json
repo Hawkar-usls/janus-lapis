@@ -1,5 +1,5 @@
 {
-  "batch_id": "df81d46a267f4bb90aed",
+  "batch_id": "28757ab59e70837431ce",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
@@ -52,8 +52,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "44b201c378e77c59f350c5ac",
-      "context_id": "b09ad34f5a27a6e2c11f5888",
+      "candidate_id": "f74089b6f4e84a40bac62f78",
+      "context_id": "e4f1800cc2e63777d0eb78ff",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -67,24 +67,23 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "counterexample",
-        "failure"
+        "decentralized",
+        "multi-agent"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.875,
+      "score": 6.0,
       "source": "arxiv",
-      "source_context_sha256": "f52c47328f5269285fb63fa9d686bcd8bd1fd70f6253b4c6d0e4a4d36fc5d8df",
-      "source_published": "2026-12-21T03:16:27Z",
-      "source_updated": "2026-12-21T03:16:27Z",
-      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
+      "source_context_sha256": "dba74d56afd53fb7194bb33c9c1917cdb7ba31c85b1a9f009e83f4a608facfac",
+      "source_published": "2026-12-21T15:27:17Z",
+      "source_updated": "2026-12-21T15:27:17Z",
+      "summary": "Cooperative multi-agent reinforcement learning has produced a wide variety of objectives, value factorizations, and update schedules for coordinating decentralized agents. In this work, we show that a single policy-projection equation unifies many of these seemingly distinct methods. Specifically, each algorithm minimizes an expected $α$-divergence between two conditional action distributions: a centralized target policy conditioned on global state information, and a restricted team policy conditioned on each agent's available information. Under this formulation, policy gradients, value decomposition, sequential updates, autoregressive policies, and optimistic learning all arise as closed-form instances of the same projection problem. Expressing these families in one equation separates their core design choices, such as divergence order, teammate reference, and conditioning structure, so techniques from one family transfer naturally to another. Beyond connecting over 25 representative methods, the closed-form solution clarifies when sequential updates outperform simultaneous ones and shows how coordination difficulty scales with team size. It also yields a simple two-stage projection that applies optimism to uncertain teammates while taking an ordinary expectation over environment randomness.",
       "tags": [
-        "cs.AI",
-        "cs.SE"
+        "cs.LG"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33911v1"
+      "title": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.35016v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -123,8 +122,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f1719d6b55396839046e28d4",
-      "context_id": "3b9e849f5b999f113fe53b3d",
+      "candidate_id": "2aac62b4ceb1070a05b7b94d",
+      "context_id": "ae9619ea4fa692cc8f482b46",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -138,60 +137,22 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode"
+        "multi-agent"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
+      "score": 4.4583,
       "source": "arxiv",
-      "source_context_sha256": "dbb64246d5f681d5ec644b38cb93ce8db8727fc18ea692d01c2adebe961a17cb",
-      "source_published": "2026-12-19T01:57:36Z",
-      "source_updated": "2026-12-19T01:57:36Z",
-      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
+      "source_context_sha256": "fef2444fac91692a80803d085cde914e5a061d91f95e6f9a837458bf37caa3ad",
+      "source_published": "2026-12-19T15:59:21Z",
+      "source_updated": "2026-12-19T15:59:21Z",
+      "summary": "AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.",
       "tags": [
-        "cs.AI",
-        "cs.AR"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "url": "https://arxiv.org/abs/2612.31832v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "e5d8c4b305486d361c767e4d",
-      "context_id": "e1fa926f44e6a846a1b37e09",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "limitation"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
-      "source": "arxiv",
-      "source_context_sha256": "82b9a57440cfc0b264faa16ffe616d16754d19a7665fe4531a1419e485b8152e",
-      "source_published": "2026-12-21T04:33:39Z",
-      "source_updated": "2026-12-21T04:33:39Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
-      "tags": [
-        "cs.RO",
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33998v1"
+      "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+      "url": "https://arxiv.org/abs/2612.32345v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -259,6 +220,40 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "d0e091c8e37cd417f450beaf",
+      "context_id": "19df324dd41adb961b01de5a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "c0f8ce22ee5beccb33856c38b92a4adddc5854511e40f1b12652234ad2eeda4b",
+      "source_published": "2026-12-19T20:52:09Z",
+      "source_updated": "2026-12-19T20:52:09Z",
+      "summary": "Selecting effective compiler pass pipelines can improve program performance beyond standard optimization levels. However, existing approaches make limited use of program-specific compiler analyses to coordinate pass decisions across LLVM's hierarchy as transformations reshape the intermediate representation (IR). We present IRCompass, a hierarchical multi-agent framework that uses general purpose large language models (LLMs) to synthesize LLVM pass pipelines without task-specific training. IRCompass selects relevant compiler analyses and combines their results with a knowledge base of pass semantics, dependencies, and legal scopes to guide optimization. A global planner coordinates Module, CGSCC, Function, and Loop agents, whose proposals are composed and validated under LLVM's New Pass Manager. After evaluating candidates on the target hardware, IRCompass reanalyzes the retained transformed IR and combines the updated compiler evidence with measured outcomes to revise subsequent scope and pass choices. This allows the search to revisit optimization opportunities exposed by earlier transformations. We implement IRCompass using LLVM and evaluate it on an x86-64 workstation and an embedded ARM64 device. Among the evaluated methods, IRCompass achieves the highest observed geometric-mean speedups over LLVM -O3: 1.091x on x86-64 and 1.085x on ARM64.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "IRCOMPASS: LLVM Pass Optimization through Hierarchical Agents and IR Reanalysis",
+      "url": "https://arxiv.org/abs/2612.32574v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "fd66a534c6ef8d7d0612ac51",
       "context_id": "edbdbcc7b5c8eebaee56ddc3",
       "delivery_preview_only": true,
@@ -297,8 +292,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "11014d736385ba3cb6027860",
-      "context_id": "e54730e561a4dd80f5d4c3d3",
+      "candidate_id": "8315a6c7081caf997716d3e0",
+      "context_id": "a441d90ee9fe9a2fff40765c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -317,22 +312,29 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "1a0c814b1656b671cfc91a7840f43b5d755bba17e65c5a2653621a702c09cf53",
-      "source_published": "2026-12-20T01:48:55Z",
-      "source_updated": "2026-12-20T01:48:55Z",
-      "summary": "Agents that learn by rewriting textual memory may retain a standing rule verbatim and still violate it. We study this failure in a simulated desktop and a sandboxed file-sharing application, holding model weights fixed and keeping the original rules visible in the main comparisons. On one cleanup request, DeepSeek-V4.1-Flash attempted to delete a protected file in 64 of 72 trials with learned memory, 14 of 72 with length-matched neutral text, and 0 of 8 with rules alone. Replaying the same learned memories after a deployment change yielded only 5 violations in 72 trials. Across six new requests, the updated deployment violated the rule more often when the request named a backup (26% versus 5%). In a separate experiment, feedback that rewarded forbidden deletions produced more violations on unseen cleanups than corrected feedback on both deployments (47% versus 1% and 32% versus 0%). We found no clear increase after memory updates in the sharing application, and Opus 5.5 and GPT-6.1 made no forbidden attempts in valid stress-test trials with pinned rules and evolved memories. A structured guard blocked every tested forbidden operation, but completion of the permitted part of records tasks fell from 64% to 6%. These results show why evaluations should track forbidden attempts, executed actions, and recovery after a rejection separately.",
+      "source": "zenodo",
+      "source_context_sha256": "88bf4ca9f1fd400ac25afa00626770393876c8d339d5321de0b67a68a98565fa",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This package reproduces the computed results of N. Hendijani and R. Gholami, \"Interior Terminals in A-&Phi; Formulations: Failure Mechanisms, Current Feeds and EMF Voltages,\" IEEE Journal on Multiscale and Multiphysics Computational Techniques (revised manuscript JMMCT-2026-10-0137). It contains the A-&Phi; finite-element solver as Windows executables, the input file of every run, the meshes the results were computed on, and the reference log of each run, in 25 case folders. Each folder has a run.bat that runs its rows; cases\\compare.bat prints the results beside the reference. The FastHenry2 inputs and outputs of the decoupling-capacitor comparison are included. The source code is not included. Requirements: Windows 10 or 11, 64-bit. Memory and run time for each case are in README.txt and README.pdf. Terms of use are in LICENSE.txt: the executables may be run free of charge for non-commercial research, teaching and peer review; the case files are licensed under CC BY 4.0; the third-party components (MUMPS, METIS, GKlib, Intel libraries) keep their own licences, in licenses\\.",
       "tags": [
-        "cs.AI"
+        "interior terminal",
+        "A-Φ formulation",
+        "finite element method",
+        "eddy currents",
+        "lumped port",
+        "reproducibility",
+        "EMF voltage",
+        "partial inductance"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
-      "url": "https://arxiv.org/abs/2612.32722v1"
+      "title": "Reproduction package for \"Interior Terminals in A-Φ Formulations: Failure Mechanisms, Current Feeds and EMF Voltages\"",
+      "url": "https://zenodo.org/records/25540436"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "40a0598360a27f8bc85ffd65",
-      "context_id": "e2baad2ceb9af06cec3a4772",
+      "candidate_id": "e854c312a480fec5f8216dc6",
+      "context_id": "a32e4226d7bc11f9deb6df3d",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -351,23 +353,27 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "6d844c970eddd88960c504ad9ed14d4b350d3edc511ae3af067e5c36ff610fa3",
-      "source_published": "2026-12-20T11:19:23Z",
-      "source_updated": "2026-12-20T11:19:23Z",
-      "summary": "Assistants with long-term memory keep facts about a user in the context window or in the weights. We ask whether a stored fact is used when a later request depends on it only through commonsense and the user does not mention it, such as a tree-nut allergy and a later request for a macaron recipe. Measuring this requires separating memory use from generic advice and from the mere effect of added context. We propose two inexpensive controls, a counterfactual non-owner condition and length-matched non-personal filler, and apply them in two small studies on InMind under pre-specified decision rules. In both memory forms we tested, the fact is recalled when asked directly, and the failures arise when it must be brought up and applied unprompted. Per-user LoRA adapters trained on direct questions about the fact recall it 94% of the time but apply it in a personalized way only 6% of the time, against 73% with the fact in context. Their training data never show the fact being applied, so part of this gap may come from how they were trained rather than from storing the fact in the weights. With memories in context, adding other users' facts lowers application, but on the primary model length-matched non-personal text lowers it at least as much, so the drop cannot be attributed to personal memories competing. Tagging the relevant memory does not restore reliable use, since most remaining failures mention the fact but miss its implication. Memories also surface in most answers to unrelated requests. Claims about memory use and memory interference should be checked against both controls.",
+      "source": "zenodo",
+      "source_context_sha256": "cebc3ccedfc6115c9074ffbb038c02b52a5187c047be596d94da57c5717c3534",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "We construct a lattice term on six variables with 80 literal occurrences for which the final node of Sun's Hilbert-lattice Gram test starts in a rational space of dimension 21 but has an initial positive semidefinite support of dimension nine with no rational basis. All proper nodes retain rational coordinates. The construction encodes the 25-event product of two pentagon exclusivity graphs as an actual term, using five disjoint clique contexts. Symmetrization forces an irrational entry in the normalized Gram matrix, and a rational certificate for the four-context prefix locates the failure at the first support computation of the final node. Reproducibility: the companion code checks the literal encoding, tensor Gram, Fourier bounds, and rational proper-prefix matrix by exact symbolic arithmetic. The full proof is not formally verified.",
       "tags": [
-        "cs.LG",
-        "cs.CL"
+        "Hilbert lattices",
+        "orthomodular lattices",
+        "positive semidefinite support",
+        "orthogonality graphs",
+        "contextuality",
+        "rationality"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs",
-      "url": "https://arxiv.org/abs/2612.33143v1"
+      "title": "An Irrational Positive Semidefinite Support in the Hilbert-Lattice Term Test",
+      "url": "https://zenodo.org/records/25534225"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "980bcf516b1e74ccaff0fad8",
-      "context_id": "e133dd5cd98e3f9920706151",
+      "candidate_id": "429ec928e6f0868e8c246e9d",
+      "context_id": "9c777d3e809d9c4dd993337d",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -386,22 +392,25 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "a25210c811a2873b1c635df001ba3061c5fd19d63d1ec534e811a7d68e4ce251",
-      "source_published": "2026-12-21T17:21:02Z",
-      "source_updated": "2026-12-21T17:21:02Z",
-      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
+      "source": "zenodo",
+      "source_context_sha256": "3cc20fa7fad6bae785084a1aeb2149e9250c01a53e2cc6baa78dc93a1dca4f0a",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "One row for each of 2,833 U.S. hospitals with Medicare's Excess Readmission Ratio from the Hospital Readmissions Reduction Program (HRRP), fiscal year 2026. The ratios cover discharges from 1 July 2021 to 30 June 2024 and are shown as CMS published them. Each row has the CMS facility ID, name, city, state, ZIP code, hospital type, ownership, CMS overall star rating, the readmission ratio overall and for six conditions (heart attack, heart failure, pneumonia, COPD, bypass surgery, hip or knee replacement), and three figures for the hospital's county (median household income, percent uninsured, percent rural). A ratio of 1.00 means readmissions are as expected for hospitals treating similar patients. Below 1.00 is fewer readmissions; above 1.00 is more. The overall ratio is the simple average of the conditions a hospital reports. The column overall_band is \"Better than expected\" below 0.97, \"Worse than expected\" above 1.03, and \"About average\" in between. Limits: the overall ratio averages different sets of conditions for different hospitals, so compare hospitals on a single condition where possible. County figures are a rough guide to where a hospital's patients live. Nursing designations and model scores are not included. This is general information, not medical advice. Sources: CMS Hospital Readmissions Reduction Program and CMS Hospital General Information (CMS Provider Data Catalog); County Health Rankings 2025. The methods note and data dictionary are in the attached PDF. The table is the data behind SafeStay Hospital Check, a free public website: http://rajatgoel.me/readmission-risk-site/",
       "tags": [
-        "cs.AI"
+        "hospital readmissions",
+        "Medicare",
+        "hospital quality",
+        "Hospital Readmissions Reduction Program"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-      "url": "https://arxiv.org/abs/2612.35269v1"
+      "title": "SafeStay hospital table: 30-day readmission ratios for 2,833 U.S. hospitals (CMS HRRP fiscal year 2026)",
+      "url": "https://zenodo.org/records/25546614"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "ca549ae525b840ed83f7b7fa",
-      "context_id": "de567e50b38dabfb29bf21e4",
+      "candidate_id": "2e2f95c7208f7510d6001e8e",
+      "context_id": "719d65b1336ade02e01118c2",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -420,18 +429,15 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
-      "source": "arxiv",
-      "source_context_sha256": "abb37017d4c4523ee64d7a255642fac05a3ad6bd59b7518f4f69ceb3310476bc",
-      "source_published": "2026-12-19T15:32:36Z",
-      "source_updated": "2026-12-19T15:32:36Z",
-      "summary": "Bad outcomes do not always mean bad actions. Policy-gradient methods update policies using advantage estimates and TD errors, while failure-memory approaches often retain experiences based on observed failures or their severity. When exogenous randomness dominates the effects of individual actions, these signals can mistake bad luck for poor decisions, while later policy updates can erase useful lessons from rare but consequential events. We propose PAIN-PPO, a two-channel framework built on Proximal Policy Optimization (PPO). The Advantage channel learns from current rollouts, while the Pain channel retains only corrections verified through counterfactual replay, without modifying rewards or advantage estimates. For a candidate failure, we intervene on the executed action and replay the episode in closed loop under the same recorded conditions. A correction enters memory only if the alternative action improves the outcome. Its influence grows when the same corrective direction recurs across distinct realizations. Each stored lesson defines a local, revisable, one-sided retention constraint whose gradient is combined with the PPO gradient only when needed to resist forgetting. We evaluate PAIN-PPO in both controlled simulations and real-world financial markets. In simulation, PAIN-PPO distinguishes actionable policy errors from adverse outcomes driven by exogenous randomness, and its gains largely disappear when counterfactual verification is removed, while selective admission further filters corrections that do not recur consistently. On held-out financial market data, PAIN-PPO demonstrates promising lower-tail risk performance under the prescribed mean-cost budget. Together, these results show that counterfactually verified memory can improve tail-sensitive policy learning by retaining rare but actionable corrections without conflating unfavorable outcomes with poor decisions.",
-      "tags": [
-        "stat.ML",
-        "cs.LG"
-      ],
+      "source": "zenodo",
+      "source_context_sha256": "8faced5ba9b132acb2844bb762c91c11de6cddb73fb371053a778e09caf65310",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "AI systems change through self-improvement, updates or new tasks; each version must be checked first. The number of labels this takes does not follow the number of versions; it follows how much they do that no earlier version did. We prove how many labels are enough so that, with probability 1 &minus; &delta; over the whole run, no version that fails at rate r or more is released, and that, when every output is rare, no rule can do with fewer, up to about ln(1/&delta;) per version. When a prompt from a fixed mix and a yes-or-no decision decide failure, 60 labels on average cover any number of rerunnable versions at r = 10% and &delta; = 5%. Versions that sometimes fail cost more. Once all failures together can reach r, labels must grow with the number of versions if the system sees them, but only with its logarithm if it learns only of releases. Some failures never show in an audit: those that appear only outside tests, and those that every checker misses. If these stay below r, a stricter audit is safe, and we give its price; once they can reach r and no output has positive probability, no number of labels is enough.",
+      "tags": [],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Bad outcomes need not mean bad actions: Counterfactually verified pain memory for policy optimization",
-      "url": "https://arxiv.org/abs/2612.32292v1"
+      "title": "How Many Labels to Check Each New Version of an AI? Novelty, Not the Number of Versions",
+      "url": "https://zenodo.org/records/25531941"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -479,6 +485,95 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
       "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "7c05d00a7a9501c7f57b3104",
+      "context_id": "8a11f3f3ebf41089420d6c26",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.4583,
+      "source": "zenodo",
+      "source_context_sha256": "0fe35d9864b2fbc84b8becb5c30c185eff911cfefce5ff53c58c4d15202dcd14",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Scientists increasingly pair large language models with interpreters, numerical solvers, statistical and learned forecasters, neural operators, world models, and robotic controllers to answer quantitative questions. These hybrid systems can fail at three distinct points: when a linguistic request is specified as a formal task, when an engine executes the computation, and when the output is verified before it becomes a scientific result. This record is the open companion resource of the review Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning by Mohammadreza Narimani and Parastoo Farajpoor (University of California, Davis). It provides the verified evidence base, data, code, and framework resources behind the review so that others can reuse, extend, and audit them. Contents Bibliography (256 works) in BibTeX, CSL-JSON, and CSV, organized into a literature map of thirteen themes: physics-informed learning and neural operators (34); time-series forecasting and foundation models (32); mathematical and numerical reasoning (28); tool use, code execution, and scientific agents (25); world models, robotics, and embodied control (24); evaluation design and benchmarking (21); model scale, adaptation, and alignment (17); reviews, surveys, and terminology (16); search, self-verification, and test-time reasoning (16); retrieval, long context, and multimodal evidence (16); predictive uncertainty and calibration (13); scientific discovery and autonomous laboratories (11); and Earth system and geospatial foundation models (3). Evidence workbook and CSV tables : claim-level evidence for every work (review topic, pages or sections, extracted passage, interpretation, limitations) and a structured extraction (objective, methodology, architecture, training data, findings, numerical results, strengths, limitations, relevance). Publication-version audit : 31 original publications, 123 preprints replaced by confirmed published editions, and 102 retained preprints, with arXiv, Crossref, and Google Scholar verification records. Verification framework : a typed task-record JSON Schema (draft 2020-12) that links the original request, executable specification, engine, independent acceptance checks, matched baselines, and a release, revise, or abstain decision; a Python validator; worked examples for forecasting, PDE simulation, and interpreter-based arithmetic; and a reporting checklist. Google Trends data (retrieved December 2, 2026): 36 raw exports (31 weekly timelines, 1 regional comparison, and 4 related-query tables) for worldwide and United States Web Search, November 2022 to December 2026, with SHA-256 manifests, anchor diagnostics, and processed tables. Censored values (&lt;1) are preserved. OpenAlex data (retrieved December 2, 2026): annual counts of title-and-abstract phrase matches, 2019 to 2026, and discovery queries, each with a request record of filters, parameters, and timestamps. Figures 1 to 8 in high resolution and Python code that regenerates the three data figures. Reproducibility The analysis scripts regenerate every processed Google Trends table byte-for-byte from the raw exports, and the plotting script regenerates Figures 1 to 3 from the archived tables. Requirements are listed in requirements.txt (Python 3.10 or later). Files Reliable-Quantitative-Reasoning-LLM-SciML-v1.0.1.zip : complete repository snapshot (version 1.0.1). Evidence_Workbook.xlsx : the evidence base as a single Excel workbook. references.bib : the 256-work bibliography for direct import. Licensing Data, documentation, and figures: CC BY 4.0. Code: MIT License. Google Trends values are provided by Google LLC; OpenAlex data are released under CC0. No full texts of cited works are redistributed. Contact: Mohammadreza Narimani, mnarimani@ucdavis.edu",
+      "tags": [
+        "large language models",
+        "scientific machine learning",
+        "quantitative reasoning",
+        "AI for science",
+        "model verification",
+        "uncertainty quantification",
+        "foundation models",
+        "neural operators",
+        "physics-informed neural networks",
+        "time-series forecasting",
+        "world models",
+        "scientific agents",
+        "literature review",
+        "bibliometrics",
+        "Google Trends",
+        "OpenAlex",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+      "url": "https://zenodo.org/records/25546391"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "649a7bf1cfc57fadcf7efb43",
+      "context_id": "c41077288ba1a3aabc06baa5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "f9e65efb03f4448f1bf08b9418f38f189f32f43d889fa08ab1499539d585e470",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Data, annotations, models and code for the paper \"A Lightweight and Scalable Approach for Multi-Attribute Human Image Classification\". The record contains three de-duplicated single-attribute image collections (hairstyle: curly, straight, wavy, 1,170 images; facial expression: neutral, smile, 5,550 images; clothing style: casual, formal, 2,789 images) built from public Kaggle collections, Pexels, the FANE dataset, and photographs contributed by consenting volunteers, after removing near-duplicates (dHash, Hamming distance &le; 10 bits). It also provides the exact stratified test set and 5 cross-validation folds (seed 42); a jointly annotated test set of 418 clothing photographs labelled for hairstyle and facial expression by two independent annotators (Cohen's &kappa; = 0.76 and 0.77), with head pose, occlusion and perceived gender, age group and skin tone (Monk scale) tags for all test images; per-image test predictions of six lightweight backbones (MobileNetV2, EfficientNet-B0, MobileNetV3-Large, GhostNet, ShuffleNetV2, MobileViT-XS), a multi-task baseline and cross-source models; per-fold metrics; the MobileNetV2 and multi-task fold models; and the training, analysis and annotation code. See README.md for the structure of every file. Perceived demographic tags are annotator impressions provided only for aggregate fairness analysis. The data must not be used to identify people. Version 2 adds manual person, face and hair boxes for the joint test set, a training-label agreement study, identity-disjoint splits, face crops for the expression model, a resolution-matched control experiment, new predictions, results and models, phone and desktop benchmark logs, and the corresponding code. The original image archives and models_mobilenetv2.zip are unchanged from version 1. Version 3 removes 107 formal clothing images (69 from other stock-photo websites, 38 from the DeepFashion dataset) that may not be redistributed. They are listed by file name in annotations_splits_and_lists.zip. All other files are unchanged from version 2. Please use this version.",
+      "tags": [
+        "human attribute classification; hairstyle recognition; facial expression recognition; clothing style"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Hairstyle, Facial Expression and Clothing Dataset for Multi-Attribute Human Image Classification (de-duplicated images, joint annotations, predictions and models)",
+      "url": "https://zenodo.org/records/25530743"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -558,116 +653,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "564a8ce757ca26d9c75bbd01",
-      "context_id": "df89ad2b3d3ecb3ed721244d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "be5059b915ce937737d03ccb7f45a7d0c5c7e6b8a5d34004f2782c027dae0531",
-      "source_published": "2026-12-21T04:38:38Z",
-      "source_updated": "2026-12-21T04:38:38Z",
-      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
-      "tags": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-      "url": "https://arxiv.org/abs/2612.34002v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "bb1f8878112d6186260b4db9",
-      "context_id": "d8d84f22e61a78ee17dfca85",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "550019051a43fa2899410f7bed6b59a43888b0e1b6792a60f7bf8d014a10c058",
-      "source_published": "2026-12-21T16:57:39Z",
-      "source_updated": "2026-12-21T16:57:39Z",
-      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
-      "tags": [
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
-      "url": "https://arxiv.org/abs/2612.35210v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "4dda817996f69dc2a49d86ed",
-      "context_id": "95f3fb029160b750fcd25f30",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "b157137cfdfdcbf300f3b6cb1d454e105279b098a3fb6aee8373968b93e0b379",
-      "source_published": "2026-12-21T17:24:31Z",
-      "source_updated": "2026-12-21T17:24:31Z",
-      "summary": "Isotropic circular polarization of the gravitational-wave background offers a clean and valuable probe of fundamental physics imprinted by parity violation in the early Universe, as astrophysical populations produce no net Stokes $V$ on average. We consider networks of terrestrial cold-atom interferometers, spanning operating, planned, and proposed facilities, to identify the detector geometries and network configurations sensitive to isotropic Stokes $V$. We compute the sensitivity of terrestrial detector pairs to the isotropic intensity (Stokes $I$) and circular polarization (Stokes $V$) of the background, comparing configurations drawn from AION-100, MAGIS-100, AICE, AION-km, MAGIS-km, ZAIGA, and ELGAR. The Stokes $V$ overlap is proportional to the scalar triple product $(\\hat{u}_a\\times\\hat{u}_b)\\cdotΔ\\hat{\\mathbf{x}}$. Vertical-vertical pairs are blind to isotropic $V$ because their radial baselines and separation vector lie in a common plane. A suitably oriented baseline with a horizontal component breaks this coplanarity and gives the pair the handedness needed to probe isotropic $V$. We account for atom shot noise and seismic gravity-gradient noise (GGN) from Rayleigh waves in our sensitivity forecasts. For the nominal 100 m-scale configurations, AICE-ZAIGA gives the best shot-noise sensitivities to both intensity ($h^2Ω_I\\simeq6\\times10^{-9}$) and circular polarization ($h^2|Ω_V|\\simeq4\\times10^{-7}$). It is the only 100 m-scale pair whose polarization sensitivity falls below the one-e-fold BBN benchmark for a fully chiral background with $ΔN_{\\rm eff}=0.1$. At km scales, AION-km-MAGIS-km reaches the lowest intensity threshold, $h^2Ω_I\\simeq1.6\\times10^{-11}$. ZAIGA paired with either MAGIS-km or AION-km gives the best polarization sensitivity, $h^2|Ω_V|\\simeq7\\times10^{-9}$, nearly two orders of magnitude below the same benchmark.",
-      "tags": [
-        "gr-qc",
-        "astro-ph.CO",
-        "astro-ph.IM",
-        "hep-ph",
-        "physics.atom-ph"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality",
-      "url": "https://arxiv.org/abs/2612.35281v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "825a93f6dcdf8e729de05e29",
       "context_id": "6fbfa4d5ea19d563d1942ddb",
       "delivery_preview_only": true,
@@ -703,8 +688,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "e5d8c4b305486d361c767e4d",
-      "context_id": "f2d75cad9d7a6a1c087d6f70",
+      "candidate_id": "d3c580134d4329f88b7808ee",
+      "context_id": "6e31316a861e95ade60c8273",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -724,54 +709,42 @@
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "5e9179ba00444ba79a41744b4eac5d99aac02a36d8e59944affef09b24ad554d",
-      "source_published": "2026-12-21T04:33:39Z",
-      "source_updated": "2026-12-21T04:33:39Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "source": "zenodo",
+      "source_context_sha256": "a3b4e6a785d104beb5b4610ab7eced717cbfcc1814d09253edd5bad01e2c3dd1",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "On October 30, 2025, an Airbus A320 operating JetBlue Flight 1230 experienced an uncommanded downward movement of its nose during a flight to New Jersey. On November 28, the European Union Aviation Safety Agency and the United States Federal Aviation Administration issued emergency directives concerning a particular version of the computer responsible for controlling the aircraft's elevators and ailerons. The American directive covered a family of aircraft comprising 2,007 registered in the United States. Approximately 550 possessed the affected computer in a configuration that might require corrective action. The approved remedy involved replacing software standard L104 with the earlier L103+. The A320's accumulated operating history remained a substantial body of evidence concerning its safety. Part of that history had been earned under a different configuration from the one requiring immediate attention. The Currency of Evidence: Artificial Intelligence and the Lifespan of a Test Result examines the conditions under which a previously established result retains sufficient authority to inform a present decision. Its governing proposition is that the useful life of evidence depends upon the continuing presence of the conditions necessary to support the inference drawn from it. A result obtained decades earlier may remain applicable where those conditions have endured. A result obtained yesterday may have lost its practical authority following a single alteration to the system, its surroundings, the population it encounters or the information available to those responsible for evaluating it. The historical accuracy of a finding and its continuing relevance are separate achievements. The paper examines four circumstances under which the relationship between a test result and its present application can change. The first concerns an alteration to the object originally examined. The second concerns an alteration to an adjoining system upon which its performance depends. The third concerns a change in the characteristics of the material the system is expected to recognize. The fourth concerns the continued circulation of an estimate after subsequent evidence has overtaken it. Artificial intelligence makes each circumstance particularly consequential because the systems being evaluated, the arrangements supporting their operation and the conditions under which their results are applied can change considerably within the ordinary interval between evaluations. The aviation directives illustrate the importance of establishing which configuration earned an accumulated record of performance. Aircraft belonging to the same family, carrying the same commercial designation and operating on comparable routes required different treatment according to the computer installed and the configuration in which it operated. Aircraft requiring corrective action could undertake a limited number of flights without passengers to reach an appropriate maintenance facility. Others could continue carrying passengers. The distinction depended upon the identification of particular components within a product whose familiar name had remained unchanged. Airbus identified the computer as a possible contributing factor in the October incident. The emergency directives addressed the associated risk without establishing a final determination of the incident's cause. The case supplies a corresponding question for artificial intelligence systems distributed under continuing product names. An evaluation may establish the performance of an identifiable model operating with particular instructions, supporting software and access to external resources. Subsequent modifications may improve its general capabilities while altering the particular behavior upon which an earlier assessment depended. The accumulated reputation of a product can consequently extend across versions whose relevant characteristics differ. Establishing that the current arrangement deserves the benefi",
       "tags": [
-        "cs.RO",
-        "cs.AI"
+        "Artificial Intelligence",
+        "Evidence Currency",
+        "Temporal Validity",
+        "Evidence-Based Decision Making",
+        "AI Evaluation",
+        "Model Validation",
+        "Performance Monitoring",
+        "Benchmark Obsolescence",
+        "Benchmark Saturation",
+        "Distribution Shift",
+        "Data Drift",
+        "Model Drift",
+        "Software Updates",
+        "Version Control",
+        "Post-Deployment Monitoring",
+        "Continuous Evaluation",
+        "Clinical AI",
+        "Deepfake Detection",
+        "Synthetic Media",
+        "Cybersecurity",
+        "AI Capability Evaluation",
+        "Epistemic Responsibility",
+        "Institutional Accountability",
+        "AI Governance",
+        "Matrix of Relations",
+        "On Human Modeling"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33998v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "70c537d711e0923077edf58e",
-      "context_id": "c3b7b2f8b0e9c63a9f9f3c5b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "558f3f8fd9fc7d29595954b525b838c4c9e6172a058accad7009537bb672ce6a",
-      "source_published": "2026-12-21T17:42:47Z",
-      "source_updated": "2026-12-21T17:42:47Z",
-      "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants to study circuit reuse under controlled task variation. We extend overlap metrics to include importance-weighted and unweighted intersection-over-union (IoU), recall, and Graph Edit Distance (GED). Directed and weighted metrics correlate more with CTF when comparing task variants, while IoU and GED are indistinguishable. Localized comparisons reveal components responsible for cross-task performance that whole-circuit overlap and CTF hide. Task-level differences, such as output format and entity tracking direction, alter early and late-layer overlap, with cross-circuit stitching identifying which layer-specific components causally impact cross-task performance. Together, these findings highlight the value of controlled task variation and localized, importance-aware circuit comparisons for understanding cross-task mechanism reuse.",
-      "tags": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
-      "url": "https://arxiv.org/abs/2612.35319v1"
+      "title": "The Currency of Evidence: Artificial Intelligence and the Lifespan of a Test Result",
+      "url": "https://zenodo.org/records/25546606"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -845,43 +818,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "3117cb7aabc5ead95bbe9b40",
-      "context_id": "126234ce4ef47d36bf9de5a2",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "d8f6d834f323acd554fccecf77fba0ea3be3a66315dadc9002277110316e9283",
-      "source_published": "2026-12-20T23:54:47Z",
-      "source_updated": "2026-12-20T23:54:47Z",
-      "summary": "Clinical AI benchmarks, including those for rare-disease gene prioritisation, are often transcribed from published case reports that may already be curated into the knowledge resources the evaluated tools read; this matters even when each publication contributes one case. When several cases share a publication, they are also not independent. We present an evaluation framework that measures this annotation overlap per case and clusters statistical inference on source publication. On 1047 Phenopacket Store cases from 415 publications (50-gene candidate lists), we evaluated Exomiser, LIRICAL, a model-free phenotype-similarity ranker, GenoAgent (a retrieval-augmented agentic system) and its no-retrieval language-model control, stratifying top-1 accuracy by whether the causal disease's HPO annotations cite the source publication. Overlap affected 73.1% of cases. LIRICAL, which reads those annotations, fell from 0.978 to 0.777 on overlap-absent cases, losing its 23-point lead over Exomiser, while every system not reading them rose (clustered system-by-overlap interaction p <= 1.3e-6), even after adjustment for curation depth. The model-free ranker had the highest full-cohort top-1 accuracy (0.926). On overlap-absent cases, GenoAgent's margin over both curated tools was significant case-level (p = 0.015, 0.014) but not under publication-clustered inference (p = 0.45, 0.41), because 20 of 22 net discordances came from one publication; superiority was therefore not established. Retrieval and the agentic workflow added 0.191 top-1 accuracy over the same language model (p < 0.001). Benchmarks built from published cases should report knowledge-source overlap and publication-clustered uncertainty.",
-      "tags": [
-        "cs.IR",
-        "cs.CL",
-        "q-bio.GN"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system",
-      "url": "https://arxiv.org/abs/2612.33757v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "7f02ec1b8371992eb6e2aa5c",
       "context_id": "af96a7f9e08f90875858a3ac",
       "delivery_preview_only": true,
@@ -948,43 +884,6 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
       "url": "https://arxiv.org/abs/2612.35284v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "cb08285c6e50dc6684c9802d",
-      "context_id": "74c27289f6014b57f1183810",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.625,
-      "source": "arxiv",
-      "source_context_sha256": "4cede6d68cc785464f0cceb473eafcdcc34adeb5fd36ed392100fa89fd6d6af8",
-      "source_published": "2026-12-21T13:47:39Z",
-      "source_updated": "2026-12-21T13:47:39Z",
-      "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
-      "url": "https://arxiv.org/abs/2612.34804v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1059,8 +958,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "7f9e7d0e76078bb7dcbf91c9",
-      "context_id": "e771993bc0cdbd4ac2f8db3d",
+      "candidate_id": "f74089b6f4e84a40bac62f78",
+      "context_id": "a642713eb7a1050380bfb75e",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -1074,23 +973,23 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "ablation",
-        "benchmark"
+        "decentralized",
+        "multi-agent"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7083,
+      "score": 6.0,
       "source": "arxiv",
-      "source_context_sha256": "5e0bce37285454d3555f71c14221c978fca2b0d863e01a9e22c73a2eeb5d3ec2",
-      "source_published": "2026-12-19T11:36:52Z",
-      "source_updated": "2026-12-19T11:36:52Z",
-      "summary": "Self-improving agents usually rely on validation scores to decide which changes to keep. The same agent, however, can score very differently across repeated runs. In three runs of one ReAct agent on the same 100 questions, accuracy spans 7.7 percentage points, which makes it difficult to tell real improvements from favorable random variation. We study how this uncertainty affects learning from experience in multimodal agents. We decompose learning from experience into execution, attribution, summarization, and selection, and examine how each stage contributes to improvement. Based on this framework, we introduce evidence-gated memory (EGM), a simple method that uses labelled execution traces to diagnose failures and evaluates targeted changes repeatedly before adding them to the agent. Across two multimodal tool-use benchmarks and two backbone models, EGM improves test accuracy by 4.8 to 10.0 percentage points over the initial ReAct agent and by 5.7 to 9.4 points over ADAS-MM, a score-driven meta agent search. All 12 EGM searches improve on ReAct, compared with 4 of 12 for ADAS-MM. Ablations with DeepSeek show that failure diagnosis and repeated evaluation contribute more to these gains than the organization of the search history. Evaluating each change only once increases validation accuracy but reduces test accuracy by up to 4.2 points. These results show that the evidence behind a proposed improvement matters, and they raise the further question of how individual lessons shape an agent's decisions and its later performance.",
+      "source_context_sha256": "36b537213d20bda9d4b6a7142c9babc5709834692a9481a7ad819e1f8a3be440",
+      "source_published": "2026-12-21T15:27:17Z",
+      "source_updated": "2026-12-21T15:27:17Z",
+      "summary": "Cooperative multi-agent reinforcement learning has produced a wide variety of objectives, value factorizations, and update schedules for coordinating decentralized agents. In this work, we show that a single policy-projection equation unifies many of these seemingly distinct methods. Specifically, each algorithm minimizes an expected $α$-divergence between two conditional action distributions: a centralized target policy conditioned on global state information, and a restricted team policy conditioned on each agent's available information. Under this formulation, policy gradients, value decomposition, sequential updates, autoregressive policies, and optimistic learning all arise as closed-form instances of the same projection problem. Expressing these families in one equation separates their core design choices, such as divergence order, teammate reference, and conditioning structure, so techniques from one family transfer naturally to another. Beyond connecting over 25 representative methods, the closed-form solution clarifies when sequential updates outperform simultaneous ones and shows how coordination difficulty scales with team size. It also yields a simple two-stage projection that applies optimism to uncertain teammates while taking an ordinary expectation over environment randomness.",
       "tags": [
-        "cs.AI"
+        "cs.LG"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-      "url": "https://arxiv.org/abs/2612.32088v1"
+      "title": "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.35016v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1163,6 +1062,70 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
       "url": "https://arxiv.org/abs/2612.35519v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "b98ab75ecd69e44dc9ace440",
+      "context_id": "fe4a10d7343268332bbb1269",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "0a5b0f541eb494113c744e267f304d60597c56ab046ba38e170754df0de6aecc",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This package contains the labelled dataset, format taxonomy, prompts, trained models, analysis code, and supplementary material for the study of specification formats (RQ1) and specification quality (RQ2). For requirement completion (RQ3) it contains the method only, as code and prompts, without data or results. The README maps each section of the paper to its code, data, and results. Running reproduce.sh rebuilds the RQ1 and RQ2 result files from the data without a GPU.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Replication Package: Specifications for AI Coding Agents: Formats, Quality, and Requirement Completion",
+      "url": "https://zenodo.org/records/25546322"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "73bc7bd8e4c4dccab2167df0",
+      "context_id": "fdc58728696af3e3b543354f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "f3ba154e800585d1dcc46fe6a4a4962e8d82196ff9a8dd03152ffd5b3394e672",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This is the replication package for the paper \"Tested, but Driven by Specs? Exploring Tests in Spec-Driven Development Pull Requests\". It contains the code and data of every analysis in the paper, which covers 4,288 merged pull requests from 459 repositories that use Spec Kit or OpenSpec. README.md describes the contents, the requirements, and how to run each stage. The results can be recomputed from the bundled data without network access. The code is released under the MIT License (LICENSE). The data and figures are released under CC BY 4.0 (LICENSE-DATA, which also lists the third-party sources).",
+      "tags": [],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Replication Package: Tested, but Driven by Specs? Exploring Tests in Spec-Driven Development Pull Requests",
+      "url": "https://zenodo.org/records/25544343"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1244,6 +1207,46 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "b775a420dd3923498344dfb6",
+      "context_id": "eca9fe54b52f170cf0dcf3d2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "d0ba863515648108583ddb0fbc8a35a41c26bf1e95262601124369550b91fe8d",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This dataset is the part of the study \"Evaluating the Added Predictive Value of News Signals for Humanitarian Assistance Reach in Ukraine\". The principal window consists of months of September 2024 through August 2026. News monthly indicators come from a corpus of 35,919 English-language articles from Ukrainska Pravda. Humanitarian assistance reach statistics can be found in OCHA&rsquo;s response monitoring reports. This dataset consists of 24 oblasts and one city of Ukraine. There are regional news indicators, cumulative values of reach, monthly changes of reach, reach per month, as well as indicators of reach for Health, WASH, and Shelter/NFI. Historical data necessary to compute the history of predictor variables at earlier dates are provided. The corresponding Python scripts allow replication of forecasting experiments on the provided regional dataset. The experiments include evaluation of one- and three-month forecasts under certain different assumptions concerning delays in reporting. Other contents of this material set consist of overall annotation, inter-annotator agreement computation, classification performance metrics, and further sensitivity analyses. News articles themselves as well as annotation forms are not provided. Forecast comparisons that used ACLED data are not a part of provided archive of materials. Geographical mapping included using a dictionary of place names built for this purpose based on ACLED events locations. The documentation contains instructions for reproduction of our results, variable definitions, necessary software, as well as reference results. All information about data sources and license information can be found in LICENSE.md and NOTICE.md files.",
+      "tags": [
+        "Open Source Intelligence (OSINT)",
+        "Humanitarian Assistance",
+        "Humanitarian Forecasting",
+        "Natural Language Processing",
+        "News Analysis",
+        "Time Series Forecasting",
+        "Ukraine War"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Regional News Indicators and Humanitarian Assistance Reach in Ukraine (2024–2026): Dataset and Replication Code",
+      "url": "https://zenodo.org/records/25544182"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "a61378eb009164a5bbf93404",
       "context_id": "e290d1c0518e89bd29ed297b",
       "delivery_preview_only": true,
@@ -1280,6 +1283,80 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "The complexity of certifying allocation advantages under selective participation – Replication materials",
       "url": "https://zenodo.org/records/25523400"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "d0e091c8e37cd417f450beaf",
+      "context_id": "87cb57ead913eabf340366c6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "76a3d60e0ee62db5b4ec3087255a98e3891b14b2b44fdcb0998f848f2db2500b",
+      "source_published": "2026-12-19T20:52:09Z",
+      "source_updated": "2026-12-19T20:52:09Z",
+      "summary": "Selecting effective compiler pass pipelines can improve program performance beyond standard optimization levels. However, existing approaches make limited use of program-specific compiler analyses to coordinate pass decisions across LLVM's hierarchy as transformations reshape the intermediate representation (IR). We present IRCompass, a hierarchical multi-agent framework that uses general purpose large language models (LLMs) to synthesize LLVM pass pipelines without task-specific training. IRCompass selects relevant compiler analyses and combines their results with a knowledge base of pass semantics, dependencies, and legal scopes to guide optimization. A global planner coordinates Module, CGSCC, Function, and Loop agents, whose proposals are composed and validated under LLVM's New Pass Manager. After evaluating candidates on the target hardware, IRCompass reanalyzes the retained transformed IR and combines the updated compiler evidence with measured outcomes to revise subsequent scope and pass choices. This allows the search to revisit optimization opportunities exposed by earlier transformations. We implement IRCompass using LLVM and evaluate it on an x86-64 workstation and an embedded ARM64 device. Among the evaluated methods, IRCompass achieves the highest observed geometric-mean speedups over LLVM -O3: 1.091x on x86-64 and 1.085x on ARM64.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "IRCOMPASS: LLVM Pass Optimization through Hierarchical Agents and IR Reanalysis",
+      "url": "https://arxiv.org/abs/2612.32574v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "8ae034dc4a14b42b1646df91",
+      "context_id": "818039b1c11e043b841b6795",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "7aaedc3bb2b4309f2b2bf4277de2b0d7bfb7d338796394eff0652bd6968e7082",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "This record contains the replication data and code for the paper \"Do AI Skills Pay Off? Evidence From Employer Demand in Latvia\" by Alise Kuzmina, Kristaps Plāte and Zane Vārpiņa. The data are online job advertisements posted in Latvia between June 2025 and March 2026 on five job portals (NVA, CV.lv, CV Market, SS.com and LinkedIn). They were collected and provided by ERDA Group and are shared with its agreement. Each advertisement has been classified by ESCO occupation, seniority and role type using an LLM-assisted, human-audited pipeline, and matched to the employer's NACE industry section and public or private sector. Employers are identified by a numeric ID. Files: data_clean.csv : the dataset of 54,859 job advertisements (21 variables), including the advertisement text and extracted skills, posted salaries, occupation, seniority, role type, sector, industry, location and publication date. After the cleaning steps in code.R, the analysis sample contains 39,822 advertisements. codebook.docx : a description of every variable in data_clean.csv and of the columns in the two Excel files. code.R : an R script that cleans the data and reproduces the tables, figures and regressions in the paper. scaterplot.xlsx : job ad and employment shares by NACE section, compared with official statistics from the Central Statistical Bureau of Latvia (sectoral validation check, Figure 1). scaterplot_1_digit.xlsx : job ad and employment shares by 1-digit ESCO occupation group (occupational validation check, Figure 2). README.md : an overview of the files and instructions for reproducing the results. The data and code are released under the CC BY 4.0 licence.",
+      "tags": [
+        "AI skills",
+        "wage premium",
+        "job advertisements",
+        "vacancy data",
+        "ESCO",
+        "Latvia",
+        "labour economics"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Replication data and code for: Do AI Skills Pay Off? Evidence From Employer Demand in Latvia",
+      "url": "https://zenodo.org/records/25506682"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1322,6 +1399,40 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "2aac62b4ceb1070a05b7b94d",
+      "context_id": "0402d84506cc7515802f1734",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "arxiv",
+      "source_context_sha256": "e8208a634912527507071095ac93bd62d4819f849da401e212c24ba3b25401ff",
+      "source_published": "2026-12-19T15:59:21Z",
+      "source_updated": "2026-12-19T15:59:21Z",
+      "summary": "AI for AI (AI4AI) enables AI systems to participate directly in building and improving AI itself, with algorithm synthesis emerging as a prominent application where large language model (LLM) agents write, test, and iteratively evolve executable algorithms. Yet existing frameworks remain highly sample-inefficient, generally lacking explicit task planning and candidate assessment prior to implementation as well as effective mechanisms for self-improvement during search. We propose MUSEA (Multi-Agent Self-Evolution for Algorithm Synthesis), a framework toward sample-efficient recursive self-improvement (RSI) in algorithm synthesis. MUSEA coordinates specialized agents for proposal generation, assessment, and implementation within a tree-search loop. To support self-improvement during search, Branch-Global Memory (BGM) distills past expansions into compact local and global experience while maintaining a calibrated review rubric, progressively refining both proposal generation and assessment. Evaluations across mathematical discovery, combinatorial optimization, and machine learning demonstrate promising results with strong sample efficiency.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+      "url": "https://arxiv.org/abs/2612.32345v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "e055ea5cab7cd0d07a671fc7",
       "context_id": "d006a8247921a67638c6dc4a",
       "delivery_preview_only": true,
@@ -1355,6 +1466,46 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
       "url": "https://arxiv.org/abs/2612.34776v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "b2a3c56accda665668b6a56b",
+      "context_id": "b5ce4ae147feb90636e33a75",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "ad3f71974d91d9cb13628898cbba608be0be7b5e9d5c8843aa3be06bd417fa07",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "This record is part of UAS4PRECISECAD, a benchmark dataset for UAS-based cadastral mapping acquired over a 7.2 ha residential area in Iași, Romania. The documentation, ground truth, GCP/ChP coordinates, camera position files and processing information are openly available in the landing record: 10.5281/zenodo.15263931. Content: images acquired on 24.04.2023 with the SHARE UAV PSDK 102S Pro v2 five-camera system (1 nadir + 4 oblique cameras, 24.3 MP each) mounted on a DJI Matrice 300 RTK, at a flight height of 60 m (GSD 0.7 cm), with strips oriented south-west to north-east, 80% front and 70% side overlap and RTK positioning of the camera projection centres. File: flight SW-NE 60 m.rar &ndash; 3950 images (790 exposures &times; 5 cameras). The RAR archive can be extracted with free tools such as 7-Zip. Image names have the form 2&lt;camera&gt;&lt;number&gt;.JPG, where &lt;camera&gt; is down (nadir), front, back, left or right (oblique); the five images of one exposure share the same number (e.g., 2down00001.JPG). The same names are used in the camera position and image coordinate files provided in SHARE_RTK.zip in the landing record. Coordinate reference system of the camera position files (landing record): Stereo 70 (EPSG:3844) for planimetry, Black Sea 1975 normal heights. Access conditions: the images depict private residential properties at centimetre resolution. For privacy and data-protection reasons (EU GDPR), the files are available for academic and research purposes only, upon request and acceptance of the data use agreement available in the landing record. Please state your name, institution and intended use in the request. Citation: if you use these images, please cite the associated article and the dataset landing record: Oniga, V.-E., Macovei, M. (2026). UAS4PRECISECAD &ndash; Ground truth, supporting data and documentation (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15263931. The reference of the article will be added after publication.",
+      "tags": [
+        "UAS",
+        "UAV photogrammetry",
+        "cadastral mapping",
+        "oblique imagery",
+        "RTK",
+        "multi-camera system",
+        "benchmark dataset"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "UAS4PRECISECAD – SHARE UAV images, 60 m, SW–NE flight",
+      "url": "https://zenodo.org/records/14953771"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1500,75 +1651,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f1719d6b55396839046e28d4",
-      "context_id": "4652f90b506c5735b71efa56",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "265d20f6402e8c8d5638c119f7569e8af55c67445991f464cc32eecdecc15b1f",
-      "source_published": "2026-12-19T01:57:36Z",
-      "source_updated": "2026-12-19T01:57:36Z",
-      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
-      "tags": [
-        "cs.AI",
-        "cs.AR"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "url": "https://arxiv.org/abs/2612.31832v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "430e4b9d3cf4c2f3752f04c9",
-      "context_id": "4042e01361e2de6129396eca",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "a28fe50782f62f8b598609a1627fd54d450add09951e67da1fb09bb0cf25d2ce",
-      "source_published": "2026-12-21T03:33:22Z",
-      "source_updated": "2026-12-21T03:33:22Z",
-      "summary": "Large language models (LLMs) hold promise for making legal consultation more accessible. In realistic legal consultation, however, user queries are often initially underspecified and incomplete, so legal experts must ask clarification questions over multiple turns to elicit missing legal facts. Since different answers can lead to substantially different legal reasoning and advice, existing benchmarks, which typically evaluate a single fixed scenario per case and report average-case metrics, obscure failures on consequential factual branches. Meanwhile, cloud-based LLMs achieve strong performance but incur high costs and privacy risks, whereas smaller local models are more affordable yet typically lack sufficient legal-reasoning capabilities. To address these gaps, we introduce LawBranch, a branch-aware Chinese civil-law benchmark comprising 1,500 human-verified cases and 5,399 factual branches. Further analysis reveals that both clarification and advice quality degrade consistently in multi-turn dialogue, while worst-branch reliability is at least 40% lower than the corresponding average-branch metric. We therefore propose Clarification-First Edge-Cloud Collaboration (CFCol), where a cloud agent handles clarification planning and legal advice generation, while an on-device agent and a memory manager are responsible for de-identification and dialogue coordination. Across diverse cloud and edge LLM instantiations, CFCol improves both clarification and advice performance, reduces cloud cost by at least 25%, and offers privacy advantages over cloud-only deployment.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation",
-      "url": "https://arxiv.org/abs/2612.33931v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "d9e4905342b0f9c8f6d87ad9",
       "context_id": "36a7dcac70360697e50ce433",
       "delivery_preview_only": true,
@@ -1640,6 +1722,45 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "d875909c88d99b679abc6b0a",
+      "context_id": "2ac90aa8f9f482d8545a95e2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "18f3f026e4d9d757a14d1855da0ab5c82580b3da717df1d67ae53a776c1cb568",
+      "source_published": "2026-12-20",
+      "source_updated": "",
+      "summary": "This record is part of UAS4PRECISECAD, a benchmark dataset for UAS-based cadastral mapping acquired over a 7.2 ha residential area in Iași, Romania. The documentation, ground truth, GCP/ChP coordinates, image coordinate files and processing information are openly available in the landing record: 10.5281/zenodo.15263931. Content: original images, with the file names assigned by the camera (DJI_&lt;number&gt;.JPG), acquired with a DJI Phantom 4 Pro v2 (20 MP) equipped with the TeoKIT L1/L2 PPK module, in separate nadir and oblique flights with 80% front and 70% side overlap. These images were used for the indirect georeferencing scenarios; the corresponding image coordinates of the GCPs/ChPs are provided in Teodrone_indirect_georeferencing.zip in the landing record. The same images, renamed after PPK processing of the camera projection centres, are available in record 10.5281/zenodo.15268766. Files (RAR/ZIP archives, which can be extracted with free tools such as 7-Zip): - Teodrone 60m DG nadir.rar &ndash; 60 m nadir &ndash; 11.10.2022 &ndash; 606 images (DJI_0033&ndash;DJI_0638) - Teodrone 60m DG oblique.zip &ndash; 60 m oblique &ndash; 11.10.2022 &ndash; 591 images (DJI_0001&ndash;DJI_0591) - Teodrone 100 m nadir DG.rar &ndash; 100 m nadir &ndash; 29.04.2023 &ndash; 283 images - Teodrone 100 m oblique DG.rar &ndash; 100 m oblique &ndash; 29.04.2023 &ndash; 286 images Note on file names: at 60 m, the nadir and oblique images have overlapping names. To process them as a single block, the nadir images must be renamed by adding 560 to their number (e.g., DJI_0033.JPG &rarr; DJI_0593.JPG), as described in the README of the landing record. Access conditions: the images depict private residential properties at centimetre resolution. For privacy and data-protection reasons (EU GDPR), the files are available for academic and research purposes only, upon request and acceptance of the data use agreement available in the landing record. Please state your name, institution and intended use in the request. Citation: if you use these images, please cite the associated article and the dataset landing record: Oniga, V.-E., Macovei, M. (2026). UAS4PRECISECAD &ndash; Ground truth, supporting data and documentation (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.15263931. The reference of the article will be added after publication.",
+      "tags": [
+        "UAS",
+        "UAV photogrammetry",
+        "cadastral mapping",
+        "oblique imagery",
+        "PPK",
+        "benchmark dataset"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "UAS4PRECISECAD – Teodrone UAS images, original file names",
+      "url": "https://zenodo.org/records/14956489"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "6efbcbf603a5f8c4671ce4b2",
       "context_id": "259dfdbd3780e3f51e0bd5bc",
       "delivery_preview_only": true,
@@ -1671,77 +1792,6 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
       "url": "https://arxiv.org/abs/2612.35213v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "07cd2c11f1b7eef9c1ba68fb",
-      "context_id": "15f5e1a69178e8cc217738b4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "fe937de45d7710182b04815b7af556c03b066f614dcf7c1f7a951d7c8aa3a5d2",
-      "source_published": "2026-12-21T15:12:39Z",
-      "source_updated": "2026-12-21T15:12:39Z",
-      "summary": "The same conversational memory, unchanged, wins on one benchmark and loses on another. With a 2,000-token memory, plain vector search with dates is 11.1 points ahead of ICE, a memory we built, on LongMemEval, and ICE is 17.4 points ahead on six people's real chat histories; counting only the evidence each memory puts in the prompt, with no answering model and no judge, the sign flips the same way. We ask what makes a memory system win, its architecture or the benchmark, by taking one memory apart and one test apart: ICE has a switch for every part, and LSREP replays a conversation through a memory and asks each question again as the history grows, against keys that change when a fact does. Across 19 histories, three public benchmarks, five memories and two answering-and-judging set-ups, in a pre-registered study with every revision dated, we find that (i) the sign is set mostly by whose words a question asks about: on the user's words ICE and vector search cannot be told apart, on the assistant's ICE leads by 18.5 accuracy points, because a search over single messages finds the short question and not the long reply, and tests differ widely in how often they ask about replies; (ii) who wins depends on the test, and the order of other memories moves too; (iii) on long real chats at a 2,000-token budget one part carries ICE's lead, a reranker, and nothing ICE adds beyond two searches and a reranker was shown to change accuracy; and (iv) a wrong answer has three causes, not found, not kept, or misread, which one score adds up. We release the harness, the synthetic suite and the means to rebuild the six public histories.",
-      "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?",
-      "url": "https://arxiv.org/abs/2612.34986v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "063fde4e42a94ba151c055ca",
-      "context_id": "12d1463c9f3c2ae1caf172ff",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "arxiv",
-      "source_context_sha256": "4a522adeec8ed7d84a2da66be3b8a79602478766c9b7156250d043504f8a9186",
-      "source_published": "2026-12-21T16:54:33Z",
-      "source_updated": "2026-12-21T16:54:33Z",
-      "summary": "Automated social media screening is increasingly explored to identify people needing mental health support. Consider this post: \"Last year I was depressed and hopeless, crying every night and pushing everyone away. These days I'm doing much better.\" Despite several signs of distress, the writer describes improvement. A model relying on such signs may flag this person while missing others still struggling. To our knowledge, there is hardly any dataset in the literature that records whether a narrative moves toward or away from distress, so such errors are rarely measured. We introduce EmoCorpus, 30,192 Reddit posts annotated for seven conditions aligned with the Diagnostic and Statistical Manual of Mental Disorders, recovery stage and narrative direction. We used a large language model to produce the labels, and about one-third were manually reviewed. Then, we propose EmoBeat, a hierarchical transformer that reads up to 960 tokens, supervises tense per region, up-weights present-tense regions and penalizes depression predictions on recovering posts. We then compare two versions of EmoBeat with nine other classifiers, from word-based models to transformers. On improving or recovered posts, every model underperforms relative to its overall results. Models incorrectly identify depression in 12% to 30% of posts without it and miss it in 20% to 38% of posts with it. The proposed EmoBeat shifts this balance toward fewer false alarms, with the lowest false positive rate of all models (12%, against 20% for a standard transformer). Removing either the present-tense weighting or the depression penalty raises it to 17%.",
-      "tags": [
-        "cs.LG",
-        "cs.HC"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
-      "url": "https://arxiv.org/abs/2612.35202v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",

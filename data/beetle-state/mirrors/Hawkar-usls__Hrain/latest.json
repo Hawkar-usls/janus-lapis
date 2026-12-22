@@ -1,5 +1,5 @@
 {
-  "batch_id": "afeca46bcb0bd204797a",
+  "batch_id": "650470c4e0c9ef396ade",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
@@ -58,42 +58,6 @@
       "target_repository": "Hawkar-usls/Hrain",
       "title": "DIO/ODI ORKG Interoperability Export",
       "url": "https://zenodo.org/records/25531079"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "980bcf516b1e74ccaff0fad8",
-      "context_id": "de97a9d655fae5d3f1bf71d3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::REVERSE",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "index",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "REVERSE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 9.8333,
-      "source": "arxiv",
-      "source_context_sha256": "ea0a67ce76d0c1cbf1e1dfd2779d7d410b7e006a435cee3fd846ffbd9fba8de4",
-      "source_published": "2026-12-21T17:21:02Z",
-      "source_updated": "2026-12-21T17:21:02Z",
-      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-      "url": "https://arxiv.org/abs/2612.35269v1"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -475,12 +439,12 @@
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "980bcf516b1e74ccaff0fad8",
-      "context_id": "0f8534f6f8a5f8b1f2d04e3c",
+      "candidate_id": "726c75258a239dbd3498dc7a",
+      "context_id": "63852fe5816c2546b36d2577",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "direction_id": "memory_cortex_incremental_sources::REVERSE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -490,212 +454,24 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "index",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 14.125,
-      "source": "arxiv",
-      "source_context_sha256": "59f783e0d3ae48582a06fc7bc2c88a90b343d76fec30c34143455fffeef4f6b9",
-      "source_published": "2026-12-21T17:21:02Z",
-      "source_updated": "2026-12-21T17:21:02Z",
-      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-      "url": "https://arxiv.org/abs/2612.35269v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "44b201c378e77c59f350c5ac",
-      "context_id": "d2abab97739e881094b29cd5",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "failure",
+        "inverse",
         "memory"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.125,
+      "score": 8.5417,
       "source": "arxiv",
-      "source_context_sha256": "f6fc1291ab39dad6e6d0caf57ffa02b711d6bfea92ecacb5aea2b0439da4200d",
-      "source_published": "2026-12-21T03:16:27Z",
-      "source_updated": "2026-12-21T03:16:27Z",
-      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
+      "source_context_sha256": "ec12fe6067280970c4116336bab30af3ba8cfab53246ada1335d979de9618617",
+      "source_published": "2026-12-19T02:56:17Z",
+      "source_updated": "2026-12-19T02:56:17Z",
+      "summary": "Distributed Hessian sketching gives each worker only a small sketched matrix. Averaging the workers' Newton directions reduces random error, but not the bias that all small sketches share. Positive-shift debiasing requires the sketch size $m$ to exceed the effective dimension of the Hessian; we study memory-capped workers with smaller $m$. We show that no stable sketched inverse with a positive or negative shift recovers the mean Newton direction when $m$ is below a smaller threshold that we call the fold. This holds for any number of workers once the gradient has components on two distinct Hessian eigenvalues. We introduce finite-time Hessian sketching (FT): each worker runs a negatively shifted gradient flow on its sketched quadratic and stops it at a finite time, which keeps the worker operator positive semidefinite even when the shifted sketched Hessian is indefinite. Our main result assumes Gaussian sketches in the proportional limit, weak regularization and a Hessian with a few large eigenvalues above a tail of high effective rank. Let $ζ$ be the ratio of the sketched-tail spread to the smallest large eigenvalue. When the large eigenvalues and the gradient's weights on them stay in fixed proportion, every stable shifted inverse keeps a mean-direction loss of at least order $ζ^2$, whereas FT with explicit parameters reaches $O(ζ^4\\log^2(1/ζ))$ under conditions on the tail spread. Below the fold, FT has a smaller mean-direction loss than every stable shifted inverse for any gradient with weight on two or more eigenvalues in the limit. Averaging $q$ workers of a fixed policy reduces the remaining variance at rate $1/q$, which gives contraction bounds on quadratics with no condition on the sketch size. Experiments confirm the predicted response matching and worker crossover and show fewer outer iterations on synthetic and real-data problems with small local sketches.",
       "tags": [
-        "cs.AI",
-        "cs.SE"
+        "cs.LG",
+        "stat.ML"
       ],
       "target_repository": "Hawkar-usls/Hrain",
-      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33911v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "980bcf516b1e74ccaff0fad8",
-      "context_id": "69994f2f3934c5057cb01e25",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "memory",
-        "retrieval",
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.375,
-      "source": "arxiv",
-      "source_context_sha256": "156aba9a60d9458d008e0341b27d9f7a55320118caf8e8ff7f030cfc636d7ca6",
-      "source_published": "2026-12-21T17:21:02Z",
-      "source_updated": "2026-12-21T17:21:02Z",
-      "summary": "Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency temporal phase decay crowd out older frames inside attention. Existing pose-indexed memory systems assume accurate camera execution, so forcing recall over camera drift leaks weight into self-attention and triggers single-frame pop-ins at causal-VAE chunk boundaries. We present LoopSync, a training-free, zero-extra-model method that calibrates return motion online from clean VAE latents, rotates high-frequency temporal phase, transfers stale weight without disturbing self-attention, blends newly uncovered edges, and executes via 3-block FlashAttention (Turbo-LSE, saving 9.42 GiB VRAM at 14B). On our primary testbeds, LoopSync raises 5B LOCI WBench-Long revisit success from 49.4% to 58.5% with zero pair-pass losses (47/50 wins on MIND-50). On 14B WorldKV (n=12), it cuts closure drift 5.4x while improving chunk-entry smoothness below unmodified inference (10/12 passing strict continuity checks). Cross-model migrations to Matrix-Game, Orbia, and SANA-WM confirm this two-loop boundary (open-loop injection hurts drifted 5B Matrix-Game-3.0) and isolate mid-return stalls, unmasked seam jumps, and 3D-parallax hard-cuts under active repair.",
-      "tags": [
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
-      "url": "https://arxiv.org/abs/2612.35269v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "b3e8c6f09966b842c3d9cf5c",
-      "context_id": "f7bac3a3e1f0b79fad2a6b93",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "continual",
-        "failure",
-        "memory",
-        "provenance"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.3333,
-      "source": "arxiv",
-      "source_context_sha256": "2b47b75cdd35e2ef60a9c8423bd16fcf31af166a6fabbd562b9f4a8f853d2f3a",
-      "source_published": "2026-12-20T09:15:14Z",
-      "source_updated": "2026-12-20T09:15:14Z",
-      "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided harness evolution (RHE), which introduces behavioral rubrics as an implementation-agnostic interface between execution evidence and harness modifications. By decoupling behavioral objectives from concrete harness realizations across prompts, memory, tools, and middleware, a single rubric can guide diverse implementations of the same behavioral requirement. A hierarchical experience memory further preserves the provenance among execution evidence, behavioral rubrics, and historical realizations, enabling continual reuse across evolution iterations. We evaluate RHE on SWE-bench Verified and AppWorld across three backbone models, where it consistently outperforms existing harness-evolution and experience-based self-improvement methods. Cross-environment transfer experiments further show that behavioral rubrics discovered on SWE-bench Verified transfer effectively to AppWorld, demonstrating that behavioral rubrics enable generalizable harness evolution for self-evolving agents beyond trajectory-specific optimization.",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33053v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "e5d8c4b305486d361c767e4d",
-      "context_id": "cf32697055a95b4722830a50",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "continual",
-        "failure",
-        "limitation",
-        "memory"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.3333,
-      "source": "arxiv",
-      "source_context_sha256": "df6bbb62cd44bd686152e7ad58dd165c064a81686ffe286745f74058ea59d03d",
-      "source_published": "2026-12-21T04:33:39Z",
-      "source_updated": "2026-12-21T04:33:39Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33998v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "44b201c378e77c59f350c5ac",
-      "context_id": "618b58f3207df034d646e5a9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "counterexample",
-        "failure",
-        "memory"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.125,
-      "source": "arxiv",
-      "source_context_sha256": "ff987f92410b27856f9a3d35d1a93fd6a164e86e31db070d8f3d21ca71130fab",
-      "source_published": "2026-12-21T03:16:27Z",
-      "source_updated": "2026-12-21T03:16:27Z",
-      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
-      "tags": [
-        "cs.AI",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33911v1"
+      "title": "Finite-Time Hessian Sketching Below the Effective-Dimension Threshold",
+      "url": "https://arxiv.org/abs/2612.31865v1"
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
@@ -892,43 +668,6 @@
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "f1719d6b55396839046e28d4",
-      "context_id": "3eafb03d9cfdaeaf82d8a075",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "failure mode",
-        "memory"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0417,
-      "source": "arxiv",
-      "source_context_sha256": "515bde82359ba7d6856dddd81493bbc8557c9864b5a6fd5e4aeaba307b39c4c0",
-      "source_published": "2026-12-19T01:57:36Z",
-      "source_updated": "2026-12-19T01:57:36Z",
-      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
-      "tags": [
-        "cs.AI",
-        "cs.AR"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
-      "url": "https://arxiv.org/abs/2612.31832v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
       "candidate_id": "e273ebb849893144fbab456a",
       "context_id": "00a68465528f6278ff1e0ab1",
       "delivery_preview_only": true,
@@ -963,6 +702,388 @@
       "target_repository": "Hawkar-usls/Hrain",
       "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
       "url": "https://arxiv.org/abs/2612.34037v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0067c5d74585658bee696ca2",
+      "context_id": "1167be6ddf9b476259c6daa2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "2a7b5d14569f71698d623ecae88ca3bfde6c435e6a68a51a7f447ff6f4cab088",
+      "source_published": "2026-12-21T18:41:35Z",
+      "source_updated": "2026-12-21T18:41:35Z",
+      "summary": "Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect, and near contact a small imagination error can make the leader fail when executed. A slower but more accurate checker, such as a simulator, a digital twin or a larger world model, can expose such failures, yet its cost allows only a few checks per decision. The planner must therefore decide which candidates to check before knowing which of them can improve on the leader. Existing allocation rules check the candidates that the world model ranks highest, re-imagine them, or rerank them using the world model's own outputs. All of these share the world model's error, and a check can change the decision only where the checked candidate errs differently from the leader. To address this gap, we introduce YODO (You Only Dream Once), a training-free check-allocation algorithm that imagines every candidate once, checks the leader, and gives the remaining checks to candidates from other sources, such as scripts, policies or other planners, whose proposals are produced without the world model's ranking. When these sources compete for checks, YODO orders them by how weakly their errors correlate with the leader's on a few development episodes. Even a script that holds the arm still, which never succeeds on its own, becomes useful: at the steps where holding still beats the leader, the planner executes it instead. Across ten settings and five world models, YODO outperforms random checking, published check-allocation rules and a learned reranker at equal checks, raising average success by 22.7 points over planning without checks. On recorded real-world navigation, its routes also stay closer to the driven routes than those of the official planner.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+      "url": "https://arxiv.org/abs/2612.35444v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "9ea4b2d11e996e19f4f23398",
+      "context_id": "2df64102bf08a3968c0357ce",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "ed44cc3b71030322922032e8c041b9bd18609894ef9364d13f42b7fe819e46bc",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "A versioned, machine-readable interoperability dataset connecting Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI) research outputs represented in the Open Research Knowledge Graph (ORKG) with external vocabulary and registry records. Version 2.0.0 is published as signed nanopublications in the production Knowledge Pixels registry. Its dataset root lists 186 hasPart items: 185 component nanopublications and one resource-parent nanopublication. Five additional publication templates are separately published infrastructure dependencies and are not counted in hasPart. The archival release includes TriG nanopublication sources, publication and preflight manifests, validation and publication evidence, and a public availability/inventory audit. Public production registry root: https://registry.knowledgepixels.com/np/RAogKyqtOaCk8q-gKTZ2gGWC3He4Q_RgVuAWz0vJbutvs The public availability and inventory audit dated 2026-12-22 compared the 185 local component identifiers and the resource-parent identifier against the root's dcterms:hasPart list. The sets matched exactly (186 expected and 186 listed items). Each of the 186 entries was then retrieved individually from the production registry: 186/186 successful retrievals and zero failed retrievals. This audit checks inventory, HTTP availability and basic TriG content; it is not a fresh independent cryptographic verification of all 186 retrieved representations. The publication workflow separately performed local signature and Trusty URI checks before publication. Known non-fatal Nanopub CLI notices include creation timestamps older than one hour, missing nanopublication types on some records, and missing assertion/provenance template declarations on six supporting shards. These notices were not signature failures; the registry accepted all 192 planned production records. The CC BY 4.0 license applies to the original and curated contributions in this deposit. Third-party material, where included or referenced, remains subject to its own applicable rights and license terms.",
+      "tags": [
+        "Digital Identity Optimization",
+        "DIO",
+        "Ontology of Digital Identity",
+        "ODI",
+        "digital identity",
+        "identity reconstruction",
+        "knowledge graphs",
+        "ORKG interoperability export",
+        "Open Research Knowledge Graph (ORKG)",
+        "nanopublication dataset",
+        "registry interoperability",
+        "referential continuity",
+        "semantic coherence",
+        "RDF",
+        "semantic web",
+        "linked data",
+        "knowledge representation",
+        "semantic interoperability",
+        "provenance",
+        "stable concept URIs"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "DIO/ODI ORKG Interoperability Export",
+      "url": "https://zenodo.org/records/25531079"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "c05e17e49e2b861ee632ab23",
+      "context_id": "c8cac5f9f7d4d487c080984b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "21be678834d943049c47ec93b3e299b087ec7ce77264301708fc12b9550c31d8",
+      "source_published": "2026-12-19T02:27:54Z",
+      "source_updated": "2026-12-19T02:27:54Z",
+      "summary": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowledge that subsequent queries may never use. We present PocketGraph, a lightweight GraphRAG method that requires no upfront graph construction and builds a lean graph on the fly, deciding when to build, use, and adapt it based on the query demand. To do so, a query router inspired by online caching, together with a simple rule that grows the graph around its most central entities, maintains a compact memory of highly reusable knowledge and controls the cumulative cost across graph construction, retrieval, and query answering. On query streams derived from diverse multi-hop question-answering benchmarks and real-world timestamped search logs, PocketGraph maintains competitive answer quality while storing at least 71% fewer relations than established graph construction methods and reduces total tokens for answering, retrieval, and online graph construction combined by up to 23% relative to standard RAG. Its savings grow as queries concentrate on recurring topics and adapt as user interests shift, enabling progressively more token-efficient GraphRAG over time with a small, slowly growing storage overhead.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.31845v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "8340fae426f94178a1f554bd",
+      "context_id": "7c35fbc0b0d0f69e80b7b7b3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "d81e9e348b09cdedbc22807b31292c22e9c5ee3fe9e845e6c5c35885927523c8",
+      "source_published": "2026-12-19T17:26:34Z",
+      "source_updated": "2026-12-19T17:26:34Z",
+      "summary": "A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure whether the system respects access boundaries (Access), retrieves current facts (Currency), finds relevant evidence (Recall), and returns private notes to their owners (Private Memory). We evaluated Achiral's ACT-R-inspired memory system through its public API. Across 370 distinct access questions, the system returned no unauthorized events. It retrieved the current fact among the top three source events on all 70 update questions, compared with 66% for BM25 under identical access rules. BM25 retrieved the owner's private note on all 70 owner questions. Achiral did so on 57 questions in every replicate and on 59 in at least one. In the first registered test of background consolidation, the benchmark score fell by 0.042 when each source event occupied one retrieval slot and rose by 0.025 when each summary occupied one slot. The reversal persisted after controlling for source order. Achiral developed the benchmark, generated the synthetic streams, and built the only memory product tested. The findings may not generalize to other architectures or real team histories. Benchmarks for shared AI memory should measure access and recall separately and define what counts as one retrieval before comparing systems that consolidate records into summaries.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+      "url": "https://arxiv.org/abs/2612.32428v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "32cb9ddee04558b479638958",
+      "context_id": "7a1a1cceb0cfd458fc9aaa57",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "59a254d79710f0876601a4a7bf50679701d8bfdfe9a91b188660a2896ed558a1",
+      "source_published": "2026-12-21T18:59:59Z",
+      "source_updated": "2026-12-21T18:59:59Z",
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "d9e4905342b0f9c8f6d87ad9",
+      "context_id": "30f1dee39df1fa41bdb1c1d0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "1d75046cf4902aaf4cf4f8cbe1453d23c8727a99c6811309a5514b525943c103",
+      "source_published": "2026-12-21T09:56:54Z",
+      "source_updated": "2026-12-21T09:56:54Z",
+      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression rather than what is merely retrieved. For credit assignment, Messi incorporates the resulting feedback into the search and memory conversations, encouraging the reasoning, querying, and memory-writing actions to jointly produce more useful retained states. The framework preserves outcome-level supervision, requires only final-answer annotations, and introduces no additional inference-time scoring module. On seven question-answering benchmarks, Messi achieves 45.41% and 48.89% average exact match with Qwen2.5-3B and Qwen2.5-7B, respectively. The rate of positive-gain memory updates rises by 10.9% relative to MemSearcher.Our code is available at https://github.com/yfsong00/MemCredit",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://arxiv.org/abs/2612.34425v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "8315a6c7081caf997716d3e0",
+      "context_id": "46c2a5b64385384a0e4c1462",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.5417,
+      "source": "zenodo",
+      "source_context_sha256": "5607cf83fd15cb06df521617de37d332f6cd22fef3cfb5cf7f343a43ab9fb079",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This package reproduces the computed results of N. Hendijani and R. Gholami, \"Interior Terminals in A-&Phi; Formulations: Failure Mechanisms, Current Feeds and EMF Voltages,\" IEEE Journal on Multiscale and Multiphysics Computational Techniques (revised manuscript JMMCT-2026-10-0137). It contains the A-&Phi; finite-element solver as Windows executables, the input file of every run, the meshes the results were computed on, and the reference log of each run, in 25 case folders. Each folder has a run.bat that runs its rows; cases\\compare.bat prints the results beside the reference. The FastHenry2 inputs and outputs of the decoupling-capacitor comparison are included. The source code is not included. Requirements: Windows 10 or 11, 64-bit. Memory and run time for each case are in README.txt and README.pdf. Terms of use are in LICENSE.txt: the executables may be run free of charge for non-commercial research, teaching and peer review; the case files are licensed under CC BY 4.0; the third-party components (MUMPS, METIS, GKlib, Intel libraries) keep their own licences, in licenses\\.",
+      "tags": [
+        "interior terminal",
+        "A-Φ formulation",
+        "finite element method",
+        "eddy currents",
+        "lumped port",
+        "reproducibility",
+        "EMF voltage",
+        "partial inductance"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reproduction package for \"Interior Terminals in A-Φ Formulations: Failure Mechanisms, Current Feeds and EMF Voltages\"",
+      "url": "https://zenodo.org/records/25540436"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "7c05d00a7a9501c7f57b3104",
+      "context_id": "6e3b9c062c800a24ed4154a9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control",
+        "retrieval",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 20.2917,
+      "source": "zenodo",
+      "source_context_sha256": "228bae6567e8569a2c010e149f2eba5d36bfc1e521352d3278945657873c99cf",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Scientists increasingly pair large language models with interpreters, numerical solvers, statistical and learned forecasters, neural operators, world models, and robotic controllers to answer quantitative questions. These hybrid systems can fail at three distinct points: when a linguistic request is specified as a formal task, when an engine executes the computation, and when the output is verified before it becomes a scientific result. This record is the open companion resource of the review Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning by Mohammadreza Narimani and Parastoo Farajpoor (University of California, Davis). It provides the verified evidence base, data, code, and framework resources behind the review so that others can reuse, extend, and audit them. Contents Bibliography (256 works) in BibTeX, CSL-JSON, and CSV, organized into a literature map of thirteen themes: physics-informed learning and neural operators (34); time-series forecasting and foundation models (32); mathematical and numerical reasoning (28); tool use, code execution, and scientific agents (25); world models, robotics, and embodied control (24); evaluation design and benchmarking (21); model scale, adaptation, and alignment (17); reviews, surveys, and terminology (16); search, self-verification, and test-time reasoning (16); retrieval, long context, and multimodal evidence (16); predictive uncertainty and calibration (13); scientific discovery and autonomous laboratories (11); and Earth system and geospatial foundation models (3). Evidence workbook and CSV tables : claim-level evidence for every work (review topic, pages or sections, extracted passage, interpretation, limitations) and a structured extraction (objective, methodology, architecture, training data, findings, numerical results, strengths, limitations, relevance). Publication-version audit : 31 original publications, 123 preprints replaced by confirmed published editions, and 102 retained preprints, with arXiv, Crossref, and Google Scholar verification records. Verification framework : a typed task-record JSON Schema (draft 2020-12) that links the original request, executable specification, engine, independent acceptance checks, matched baselines, and a release, revise, or abstain decision; a Python validator; worked examples for forecasting, PDE simulation, and interpreter-based arithmetic; and a reporting checklist. Google Trends data (retrieved December 2, 2026): 36 raw exports (31 weekly timelines, 1 regional comparison, and 4 related-query tables) for worldwide and United States Web Search, November 2022 to December 2026, with SHA-256 manifests, anchor diagnostics, and processed tables. Censored values (&lt;1) are preserved. OpenAlex data (retrieved December 2, 2026): annual counts of title-and-abstract phrase matches, 2019 to 2026, and discovery queries, each with a request record of filters, parameters, and timestamps. Figures 1 to 8 in high resolution and Python code that regenerates the three data figures. Reproducibility The analysis scripts regenerate every processed Google Trends table byte-for-byte from the raw exports, and the plotting script regenerates Figures 1 to 3 from the archived tables. Requirements are listed in requirements.txt (Python 3.10 or later). Files Reliable-Quantitative-Reasoning-LLM-SciML-v1.0.1.zip : complete repository snapshot (version 1.0.1). Evidence_Workbook.xlsx : the evidence base as a single Excel workbook. references.bib : the 256-work bibliography for direct import. Licensing Data, documentation, and figures: CC BY 4.0. Code: MIT License. Google Trends values are provided by Google LLC; OpenAlex data are released under CC0. No full texts of cited works are redistributed. Contact: Mohammadreza Narimani, mnarimani@ucdavis.edu",
+      "tags": [
+        "large language models",
+        "scientific machine learning",
+        "quantitative reasoning",
+        "AI for science",
+        "model verification",
+        "uncertainty quantification",
+        "foundation models",
+        "neural operators",
+        "physics-informed neural networks",
+        "time-series forecasting",
+        "world models",
+        "scientific agents",
+        "literature review",
+        "bibliometrics",
+        "Google Trends",
+        "OpenAlex",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+      "url": "https://zenodo.org/records/25546391"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "7c05d00a7a9501c7f57b3104",
+      "context_id": "2e322206cbbc2f9a2feb67f6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 18.8333,
+      "source": "zenodo",
+      "source_context_sha256": "b2853cefc2c8e49734789f6370f65c27a10afe4c14ddcd1b003b0da16acb76bc",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Scientists increasingly pair large language models with interpreters, numerical solvers, statistical and learned forecasters, neural operators, world models, and robotic controllers to answer quantitative questions. These hybrid systems can fail at three distinct points: when a linguistic request is specified as a formal task, when an engine executes the computation, and when the output is verified before it becomes a scientific result. This record is the open companion resource of the review Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning by Mohammadreza Narimani and Parastoo Farajpoor (University of California, Davis). It provides the verified evidence base, data, code, and framework resources behind the review so that others can reuse, extend, and audit them. Contents Bibliography (256 works) in BibTeX, CSL-JSON, and CSV, organized into a literature map of thirteen themes: physics-informed learning and neural operators (34); time-series forecasting and foundation models (32); mathematical and numerical reasoning (28); tool use, code execution, and scientific agents (25); world models, robotics, and embodied control (24); evaluation design and benchmarking (21); model scale, adaptation, and alignment (17); reviews, surveys, and terminology (16); search, self-verification, and test-time reasoning (16); retrieval, long context, and multimodal evidence (16); predictive uncertainty and calibration (13); scientific discovery and autonomous laboratories (11); and Earth system and geospatial foundation models (3). Evidence workbook and CSV tables : claim-level evidence for every work (review topic, pages or sections, extracted passage, interpretation, limitations) and a structured extraction (objective, methodology, architecture, training data, findings, numerical results, strengths, limitations, relevance). Publication-version audit : 31 original publications, 123 preprints replaced by confirmed published editions, and 102 retained preprints, with arXiv, Crossref, and Google Scholar verification records. Verification framework : a typed task-record JSON Schema (draft 2020-12) that links the original request, executable specification, engine, independent acceptance checks, matched baselines, and a release, revise, or abstain decision; a Python validator; worked examples for forecasting, PDE simulation, and interpreter-based arithmetic; and a reporting checklist. Google Trends data (retrieved December 2, 2026): 36 raw exports (31 weekly timelines, 1 regional comparison, and 4 related-query tables) for worldwide and United States Web Search, November 2022 to December 2026, with SHA-256 manifests, anchor diagnostics, and processed tables. Censored values (&lt;1) are preserved. OpenAlex data (retrieved December 2, 2026): annual counts of title-and-abstract phrase matches, 2019 to 2026, and discovery queries, each with a request record of filters, parameters, and timestamps. Figures 1 to 8 in high resolution and Python code that regenerates the three data figures. Reproducibility The analysis scripts regenerate every processed Google Trends table byte-for-byte from the raw exports, and the plotting script regenerates Figures 1 to 3 from the archived tables. Requirements are listed in requirements.txt (Python 3.10 or later). Files Reliable-Quantitative-Reasoning-LLM-SciML-v1.0.1.zip : complete repository snapshot (version 1.0.1). Evidence_Workbook.xlsx : the evidence base as a single Excel workbook. references.bib : the 256-work bibliography for direct import. Licensing Data, documentation, and figures: CC BY 4.0. Code: MIT License. Google Trends values are provided by Google LLC; OpenAlex data are released under CC0. No full texts of cited works are redistributed. Contact: Mohammadreza Narimani, mnarimani@ucdavis.edu",
+      "tags": [
+        "large language models",
+        "scientific machine learning",
+        "quantitative reasoning",
+        "AI for science",
+        "model verification",
+        "uncertainty quantification",
+        "foundation models",
+        "neural operators",
+        "physics-informed neural networks",
+        "time-series forecasting",
+        "world models",
+        "scientific agents",
+        "literature review",
+        "bibliometrics",
+        "Google Trends",
+        "OpenAlex",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+      "url": "https://zenodo.org/records/25546391"
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
@@ -1180,6 +1301,59 @@
       "url": "https://zenodo.org/records/25518774"
     },
     {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "7c05d00a7a9501c7f57b3104",
+      "context_id": "659607c2b993e3116b6d0501",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.4583,
+      "source": "zenodo",
+      "source_context_sha256": "51ac257f68e5951b20eea74fc8a22ef1d8bf1e730d9622f84770b09b3f49da01",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Scientists increasingly pair large language models with interpreters, numerical solvers, statistical and learned forecasters, neural operators, world models, and robotic controllers to answer quantitative questions. These hybrid systems can fail at three distinct points: when a linguistic request is specified as a formal task, when an engine executes the computation, and when the output is verified before it becomes a scientific result. This record is the open companion resource of the review Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning by Mohammadreza Narimani and Parastoo Farajpoor (University of California, Davis). It provides the verified evidence base, data, code, and framework resources behind the review so that others can reuse, extend, and audit them. Contents Bibliography (256 works) in BibTeX, CSL-JSON, and CSV, organized into a literature map of thirteen themes: physics-informed learning and neural operators (34); time-series forecasting and foundation models (32); mathematical and numerical reasoning (28); tool use, code execution, and scientific agents (25); world models, robotics, and embodied control (24); evaluation design and benchmarking (21); model scale, adaptation, and alignment (17); reviews, surveys, and terminology (16); search, self-verification, and test-time reasoning (16); retrieval, long context, and multimodal evidence (16); predictive uncertainty and calibration (13); scientific discovery and autonomous laboratories (11); and Earth system and geospatial foundation models (3). Evidence workbook and CSV tables : claim-level evidence for every work (review topic, pages or sections, extracted passage, interpretation, limitations) and a structured extraction (objective, methodology, architecture, training data, findings, numerical results, strengths, limitations, relevance). Publication-version audit : 31 original publications, 123 preprints replaced by confirmed published editions, and 102 retained preprints, with arXiv, Crossref, and Google Scholar verification records. Verification framework : a typed task-record JSON Schema (draft 2020-12) that links the original request, executable specification, engine, independent acceptance checks, matched baselines, and a release, revise, or abstain decision; a Python validator; worked examples for forecasting, PDE simulation, and interpreter-based arithmetic; and a reporting checklist. Google Trends data (retrieved December 2, 2026): 36 raw exports (31 weekly timelines, 1 regional comparison, and 4 related-query tables) for worldwide and United States Web Search, November 2022 to December 2026, with SHA-256 manifests, anchor diagnostics, and processed tables. Censored values (&lt;1) are preserved. OpenAlex data (retrieved December 2, 2026): annual counts of title-and-abstract phrase matches, 2019 to 2026, and discovery queries, each with a request record of filters, parameters, and timestamps. Figures 1 to 8 in high resolution and Python code that regenerates the three data figures. Reproducibility The analysis scripts regenerate every processed Google Trends table byte-for-byte from the raw exports, and the plotting script regenerates Figures 1 to 3 from the archived tables. Requirements are listed in requirements.txt (Python 3.10 or later). Files Reliable-Quantitative-Reasoning-LLM-SciML-v1.0.1.zip : complete repository snapshot (version 1.0.1). Evidence_Workbook.xlsx : the evidence base as a single Excel workbook. references.bib : the 256-work bibliography for direct import. Licensing Data, documentation, and figures: CC BY 4.0. Code: MIT License. Google Trends values are provided by Google LLC; OpenAlex data are released under CC0. No full texts of cited works are redistributed. Contact: Mohammadreza Narimani, mnarimani@ucdavis.edu",
+      "tags": [
+        "large language models",
+        "scientific machine learning",
+        "quantitative reasoning",
+        "AI for science",
+        "model verification",
+        "uncertainty quantification",
+        "foundation models",
+        "neural operators",
+        "physics-informed neural networks",
+        "time-series forecasting",
+        "world models",
+        "scientific agents",
+        "literature review",
+        "bibliometrics",
+        "Google Trends",
+        "OpenAlex",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reliable Quantitative Reasoning with Large Language Models and Scientific Machine Learning: Literature Map, Evidence Workbook, Verification Framework, and Bibliometric Data",
+      "url": "https://zenodo.org/records/25546391"
+    },
+    {
       "base_direction_id": "memory_cortex_incremental_sources",
       "candidate_id": "e273ebb849893144fbab456a",
       "context_id": "fcd1a8c7f06942eaac6d5685",
@@ -1216,44 +1390,6 @@
       "target_repository": "Hawkar-usls/Hrain",
       "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
       "url": "https://arxiv.org/abs/2612.34037v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "e5d8c4b305486d361c767e4d",
-      "context_id": "c7f14acd8a77ff573aa60d3d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::CONTROL",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "continual",
-        "control",
-        "memory"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 14.2917,
-      "source": "arxiv",
-      "source_context_sha256": "6c7ea133462ef89cead0eb91ce2eb9ac9ddb77ffd809ba15f6b616c8754e2ebb",
-      "source_published": "2026-12-21T04:33:39Z",
-      "source_updated": "2026-12-21T04:33:39Z",
-      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
-      "tags": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.33998v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1294,79 +1430,6 @@
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "564a8ce757ca26d9c75bbd01",
-      "context_id": "afae08c4c63a05c1a90251d6",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::CONTROL",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.0833,
-      "source": "arxiv",
-      "source_context_sha256": "2ddb4a601664bfd78f570e43036c861ebe71cbd4e1911ecbb6ad282bfe2a89b9",
-      "source_published": "2026-12-21T04:38:38Z",
-      "source_updated": "2026-12-21T04:38:38Z",
-      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
-      "tags": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-      "url": "https://arxiv.org/abs/2612.34002v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "bb1f8878112d6186260b4db9",
-      "context_id": "a54c0eab93cf31c5828cbc17",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "memory_cortex_incremental_sources::CONTROL",
-      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.0833,
-      "source": "arxiv",
-      "source_context_sha256": "e5d555f99eb1a808999f5c18e66cbabf1f15186f873b0e5cf110998bb456a4d7",
-      "source_published": "2026-12-21T16:57:39Z",
-      "source_updated": "2026-12-21T16:57:39Z",
-      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
-      "tags": [
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
-      "url": "https://arxiv.org/abs/2612.35210v1"
-    },
-    {
-      "base_direction_id": "memory_cortex_incremental_sources",
       "candidate_id": "3117cb7aabc5ead95bbe9b40",
       "context_id": "1bcdcdb91620864ae83992af",
       "delivery_preview_only": true,
@@ -1404,9 +1467,45 @@
       "url": "https://arxiv.org/abs/2612.33757v1"
     },
     {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "649a7bf1cfc57fadcf7efb43",
+      "context_id": "b688b1696cfb568ddc0a5a61",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "df4f65fcab551c856840697b56f626b1039f820130a9af641e38d497ca6b7c3e",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Data, annotations, models and code for the paper \"A Lightweight and Scalable Approach for Multi-Attribute Human Image Classification\". The record contains three de-duplicated single-attribute image collections (hairstyle: curly, straight, wavy, 1,170 images; facial expression: neutral, smile, 5,550 images; clothing style: casual, formal, 2,789 images) built from public Kaggle collections, Pexels, the FANE dataset, and photographs contributed by consenting volunteers, after removing near-duplicates (dHash, Hamming distance &le; 10 bits). It also provides the exact stratified test set and 5 cross-validation folds (seed 42); a jointly annotated test set of 418 clothing photographs labelled for hairstyle and facial expression by two independent annotators (Cohen's &kappa; = 0.76 and 0.77), with head pose, occlusion and perceived gender, age group and skin tone (Monk scale) tags for all test images; per-image test predictions of six lightweight backbones (MobileNetV2, EfficientNet-B0, MobileNetV3-Large, GhostNet, ShuffleNetV2, MobileViT-XS), a multi-task baseline and cross-source models; per-fold metrics; the MobileNetV2 and multi-task fold models; and the training, analysis and annotation code. See README.md for the structure of every file. Perceived demographic tags are annotator impressions provided only for aggregate fairness analysis. The data must not be used to identify people. Version 2 adds manual person, face and hair boxes for the joint test set, a training-label agreement study, identity-disjoint splits, face crops for the expression model, a resolution-matched control experiment, new predictions, results and models, phone and desktop benchmark logs, and the corresponding code. The original image archives and models_mobilenetv2.zip are unchanged from version 1. Version 3 removes 107 formal clothing images (69 from other stock-photo websites, 38 from the DeepFashion dataset) that may not be redistributed. They are listed by file name in annotations_splits_and_lists.zip. All other files are unchanged from version 2. Please use this version.",
+      "tags": [
+        "human attribute classification; hairstyle recognition; facial expression recognition; clothing style"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Hairstyle, Facial Expression and Clothing Dataset for Multi-Attribute Human Image Classification (de-duplicated images, joint annotations, predictions and models)",
+      "url": "https://zenodo.org/records/25530743"
+    },
+    {
       "base_direction_id": "memory_cortex_incremental_sources",
-      "candidate_id": "cb08285c6e50dc6684c9802d",
-      "context_id": "b399702d43ef8e9b335b49bc",
+      "candidate_id": "649a7bf1cfc57fadcf7efb43",
+      "context_id": "9e30ea8378e5783185d15e0b",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "memory_cortex_incremental_sources::CONTROL",
@@ -1421,25 +1520,59 @@
       ],
       "keyword_hits": [
         "baseline",
-        "control",
-        "retrieval"
+        "benchmark",
+        "control"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 13.0,
-      "source": "arxiv",
-      "source_context_sha256": "388c346b923c3ce7dee3240d203148f13a3662c5e884fc2d471900c3b8601e65",
-      "source_published": "2026-12-21T13:47:39Z",
-      "source_updated": "2026-12-21T13:47:39Z",
-      "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which updates a Lagrangian cost weight from overrun across queries at deployment through a Lyapunov queue. Trained offline with implicit Q-learning on a classroom tutor's logs from roughly 1,500 undergraduates, one checkpoint per seed keeps the five-seed mean held-out cost below five budgets from 500 to 1,300 units. Without the update, a matched weight-conditioned policy with a multiplier calibrated on training queries overruns 600 and 700 by 9% on a later-term, student-disjoint split, and a safety margin chosen on one shift overruns another, while the update holds both budgets. Tighter budgets are overrun where the logs rarely answer early; adding early answers lowers the lowest cost from 398 to 314 units. At 700 ORACLE needs 40% less measured serving time than the strongest cost-blind baseline, with audited completeness 1.3 points lower and 6.7 lower at 450. At 600 and 700 the GPT-4o judge used as its reward scores it 0.18 above a per-budget cost-tuned Search-R1 at lower cost.",
+      "source": "zenodo",
+      "source_context_sha256": "44061cdb7d68c9d5a2b40104a6a284925887a60f8bcfd8720c15288a260b1ee9",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Data, annotations, models and code for the paper \"A Lightweight and Scalable Approach for Multi-Attribute Human Image Classification\". The record contains three de-duplicated single-attribute image collections (hairstyle: curly, straight, wavy, 1,170 images; facial expression: neutral, smile, 5,550 images; clothing style: casual, formal, 2,789 images) built from public Kaggle collections, Pexels, the FANE dataset, and photographs contributed by consenting volunteers, after removing near-duplicates (dHash, Hamming distance &le; 10 bits). It also provides the exact stratified test set and 5 cross-validation folds (seed 42); a jointly annotated test set of 418 clothing photographs labelled for hairstyle and facial expression by two independent annotators (Cohen's &kappa; = 0.76 and 0.77), with head pose, occlusion and perceived gender, age group and skin tone (Monk scale) tags for all test images; per-image test predictions of six lightweight backbones (MobileNetV2, EfficientNet-B0, MobileNetV3-Large, GhostNet, ShuffleNetV2, MobileViT-XS), a multi-task baseline and cross-source models; per-fold metrics; the MobileNetV2 and multi-task fold models; and the training, analysis and annotation code. See README.md for the structure of every file. Perceived demographic tags are annotator impressions provided only for aggregate fairness analysis. The data must not be used to identify people. Version 2 adds manual person, face and hair boxes for the joint test set, a training-label agreement study, identity-disjoint splits, face crops for the expression model, a resolution-matched control experiment, new predictions, results and models, phone and desktop benchmark logs, and the corresponding code. The original image archives and models_mobilenetv2.zip are unchanged from version 1. Version 3 removes 107 formal clothing images (69 from other stock-photo websites, 38 from the DeepFashion dataset) that may not be redistributed. They are listed by file name in annotations_splits_and_lists.zip. All other files are unchanged from version 2. Please use this version.",
       "tags": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
+        "human attribute classification; hairstyle recognition; facial expression recognition; clothing style"
       ],
       "target_repository": "Hawkar-usls/Hrain",
-      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
-      "url": "https://arxiv.org/abs/2612.34804v1"
+      "title": "Hairstyle, Facial Expression and Clothing Dataset for Multi-Attribute Human Image Classification (de-duplicated images, joint annotations, predictions and models)",
+      "url": "https://zenodo.org/records/25530743"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "649a7bf1cfc57fadcf7efb43",
+      "context_id": "4b571d1805697f3c3c9b76cc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0,
+      "source": "zenodo",
+      "source_context_sha256": "b065d45fe36a7485b55e1decc65cc103c61c58e4e0d64d60c1ca200edcbd0603",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Data, annotations, models and code for the paper \"A Lightweight and Scalable Approach for Multi-Attribute Human Image Classification\". The record contains three de-duplicated single-attribute image collections (hairstyle: curly, straight, wavy, 1,170 images; facial expression: neutral, smile, 5,550 images; clothing style: casual, formal, 2,789 images) built from public Kaggle collections, Pexels, the FANE dataset, and photographs contributed by consenting volunteers, after removing near-duplicates (dHash, Hamming distance &le; 10 bits). It also provides the exact stratified test set and 5 cross-validation folds (seed 42); a jointly annotated test set of 418 clothing photographs labelled for hairstyle and facial expression by two independent annotators (Cohen's &kappa; = 0.76 and 0.77), with head pose, occlusion and perceived gender, age group and skin tone (Monk scale) tags for all test images; per-image test predictions of six lightweight backbones (MobileNetV2, EfficientNet-B0, MobileNetV3-Large, GhostNet, ShuffleNetV2, MobileViT-XS), a multi-task baseline and cross-source models; per-fold metrics; the MobileNetV2 and multi-task fold models; and the training, analysis and annotation code. See README.md for the structure of every file. Perceived demographic tags are annotator impressions provided only for aggregate fairness analysis. The data must not be used to identify people. Version 2 adds manual person, face and hair boxes for the joint test set, a training-label agreement study, identity-disjoint splits, face crops for the expression model, a resolution-matched control experiment, new predictions, results and models, phone and desktop benchmark logs, and the corresponding code. The original image archives and models_mobilenetv2.zip are unchanged from version 1. Version 3 removes 107 formal clothing images (69 from other stock-photo websites, 38 from the DeepFashion dataset) that may not be redistributed. They are listed by file name in annotations_splits_and_lists.zip. All other files are unchanged from version 2. Please use this version.",
+      "tags": [
+        "human attribute classification; hairstyle recognition; facial expression recognition; clothing style"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Hairstyle, Facial Expression and Clothing Dataset for Multi-Attribute Human Image Classification (de-duplicated images, joint annotations, predictions and models)",
+      "url": "https://zenodo.org/records/25530743"
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
@@ -1781,79 +1914,6 @@
       "target_repository": "Hawkar-usls/Hrain",
       "title": "Closer is not always better: evaluating latent predictions for video world models",
       "url": "https://arxiv.org/abs/2612.35131v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "564a8ce757ca26d9c75bbd01",
-      "context_id": "f260e398000e11ac0d374845",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0833,
-      "source": "arxiv",
-      "source_context_sha256": "87b8b7dd1e9195e7f0d2f34a71cb33a408a8e3a55fe904112971ca27ca3090fb",
-      "source_published": "2026-12-21T04:38:38Z",
-      "source_updated": "2026-12-21T04:38:38Z",
-      "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than learnable retrieval spaces, making it difficult to distinguish which entities and hyperedges should participate in retrieval and how they should propagate information. Consequently, irrelevant information is propagated together with useful evidence, resulting in accumulated retrieval noise and weakened multi-hop evidence discovery. To address these challenges, we propose HyperGNN-RAG, a HyperGNN-based retrieval-augmented generation framework that learns hypergraph retrieval via multi-perspective higher-order message passing. HyperGNN-RAG jointly models entities and documents within a unified hypergraph space and employs a HyperGNN as the core retriever. By integrating query semantics, entity semantics, hyperedge semantics, and hypergraph topology into a learnable message passing process, it automatically identifies informative entities and hyperedges while learning higher-order propagation, thereby improving the separability between relevant evidence and retrieval noise. Extensive experiments on multiple multi-hop question answering benchmarks demonstrate that HyperGNN-RAG consistently outperforms state-of-the-art baselines in both retrieval and question answering.",
-      "tags": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-      "url": "https://arxiv.org/abs/2612.34002v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "bb1f8878112d6186260b4db9",
-      "context_id": "8c4b9c664f1f77cf4516c42c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0833,
-      "source": "arxiv",
-      "source_context_sha256": "81f351c698b7e02f302c02f7392a8a5d61ea9756c666fb4fbc5c8ccc04817f3c",
-      "source_published": "2026-12-21T16:57:39Z",
-      "source_updated": "2026-12-21T16:57:39Z",
-      "summary": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
-      "tags": [
-        "cs.IR"
-      ],
-      "target_repository": "Hawkar-usls/Hrain",
-      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
-      "url": "https://arxiv.org/abs/2612.35210v1"
     },
     {
       "base_direction_id": "memory_cortex_incremental_sources",
