@@ -1,7 +1,7 @@
 {
-  "finished_at": "2026-12-23T11:02:49.507979Z",
+  "finished_at": "2026-12-23T15:46:20.521268Z",
   "graze": {
-    "finished_at": "2026-12-23T11:02:49.507959Z",
+    "finished_at": "2026-12-23T15:46:20.521242Z",
     "tasks": [
       {
         "kind": "uwa_hdf5_channel",
@@ -13,16 +13,27 @@
     ]
   },
   "mode": "both",
-  "receipt_head": "8fbd86b29febaf0c88a4017f1495553f6e402b4c12822d9130ab51c36c43c14d",
+  "receipt_head": "ad504620f739d011298859f8210499b335189d909aea40e8e043d7e34db255ef",
   "scout": {
-    "errors": [],
-    "finished_at": "2026-12-23T11:02:38.430626Z",
-    "metadata_bytes": 879742,
-    "new_candidates": 28,
-    "requests": 34,
-    "started_at": "2026-12-23T11:00:36.749190Z"
+    "errors": [
+      {
+        "direction": "formal_proof_verification::FORWARD",
+        "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://export.arxiv.org/api/query?search_query=all%3A%22proof+complexity%22+OR+all%3A%22SAT+solving%22+OR+all%3A%22proof+certificate%22&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "registry_provenance::REVERSE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22data+provenance%22+OR+all%3A%22research+reproducibility%22+OR+all%3A%22workflow+provenance%22%29+AND+%28all%3A%22inverse%22+OR+all%3A%22reverse%22+OR+all%3A%22reconstruction%22+OR+all%3A%22inversion%22%29&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      }
+    ],
+    "finished_at": "2026-12-23T15:45:55.344779Z",
+    "metadata_bytes": 1041787,
+    "new_candidates": 13,
+    "requests": 35,
+    "started_at": "2026-12-23T15:42:41.706659Z"
   },
-  "started_at": "2026-12-23T11:00:36.749021Z",
+  "started_at": "2026-12-23T15:42:41.706571Z",
   "tool": "JANUS UNIVERSAL BEETLE",
   "version": "1.0.0"
 }
