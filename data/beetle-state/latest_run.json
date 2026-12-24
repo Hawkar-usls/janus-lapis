@@ -1,7 +1,7 @@
 {
-  "finished_at": "2026-12-23T20:57:24.891610Z",
+  "finished_at": "2026-12-24T01:14:29.391967Z",
   "graze": {
-    "finished_at": "2026-12-23T20:57:24.891570Z",
+    "finished_at": "2026-12-24T01:14:29.391940Z",
     "tasks": [
       {
         "kind": "uwa_hdf5_channel",
@@ -13,16 +13,37 @@
     ]
   },
   "mode": "both",
-  "receipt_head": "a3bbdca7bfc5b3d03a38857da05eb0b6363db27d3cb7147a405639f0d53b1553",
+  "receipt_head": "5554a94ddc306d55b3947f20361216a857af6ae9c7fe989b1c3a76177921822f",
   "scout": {
-    "errors": [],
-    "finished_at": "2026-12-23T20:56:56.323559Z",
-    "metadata_bytes": 869641,
-    "new_candidates": 17,
-    "requests": 35,
-    "started_at": "2026-12-23T20:55:05.806551Z"
+    "errors": [
+      {
+        "direction": "cognition_memory_reverse::FORWARD",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG%29+AND+%28all%3A%22memory%22+OR+all%3A%22world+model%22+OR+all%3A%22inverse+model%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "cognition_memory_reverse::REVERSE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28%28cat%3Acs.AI+OR+cat%3Acs.LG%29+AND+%28all%3A%22memory%22+OR+all%3A%22world+model%22+OR+all%3A%22inverse+model%22%29%29+AND+%28all%3A%22inverse%22+OR+all%3A%22reverse%22+OR+all%3A%22reconstruction%22+OR+all%3A%22inversion%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "swarm_distributed_systems::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28%28all%3A%22multi-agent%22+OR+all%3A%22distributed+agents%22%29+AND+%28all%3A%22fault+tolerance%22+OR+all%3A%22coordination%22%29%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22inverse+problem%22+OR+all%3A%22identifiability%22+OR+all%3A%22provenance%22+OR+all%3A%22bidirectional%22%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      }
+    ],
+    "finished_at": "2026-12-24T01:14:08.700022Z",
+    "metadata_bytes": 855198,
+    "new_candidates": 15,
+    "requests": 34,
+    "started_at": "2026-12-24T01:09:55.733128Z"
   },
-  "started_at": "2026-12-23T20:55:05.806417Z",
+  "started_at": "2026-12-24T01:09:55.732906Z",
   "tool": "JANUS UNIVERSAL BEETLE",
   "version": "1.0.0"
 }
