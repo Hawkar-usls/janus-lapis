@@ -1,0 +1,1764 @@
+{
+  "batch_id": "96040784a028139ec7ba",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "b1411292765bf33dcaf30bc2",
+      "context_id": "b14e0e03c9932e08ef89e064",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "8f08bb236e52958420f9e49156dc4956e640c66ed1dd3d3953a77b8904ad2210",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "Code and derived measurements for an audit of a video-based engagement analysis pipeline under controlled recording conditions. Contents. The video-degradation battery with its exact ffmpeg parameters and a manifest of every command; the two-detector plus affect-model pipeline used for scoring; the analysis code that computes effect sizes, noise floors, permutation tests and bootstrap intervals; the preprocessing control; the repeat-run control; the decision-level arm; the projection analysis; a second affect model (EmoNet); PSNR and SSIM for every degraded frame; the silent conditions repeated on all 3,443 clips; participant-level intervals for every ratio; and 29 derived measurement tables with their analysis logs. PREREGISTRATION.md holds the decision rules and a dated change log. Despite that file name, the study was not preregistered with any public registry: the decision rules, thresholds and exclusion criteria were fixed before the data were analysed and archived here, and that is what the file records. Version 2.0.0. Adds the scripts behind several numbers reported in the paper that version 1.0.0 lacked (participant-level ratio intervals, the permutation test of the reference effect, dominant-expression agreement and the classifier discrimination check), and the arms registered on Day 5 of PREREGISTRATION.md: EmoNet as a second model family, image-quality measures, and the full-set replication. The projection script is the corrected version and projection.csv is regenerated with it; every other table from version 1.0.0 is byte-identical. EmoNet weights are not redistributed. Version 2.0.1 corrects the paper title in README.md and adds the engine-parity test behind the ONNX versus PyTorch comparison; no table changed. Source data. Measurements are derived from the DAiSEE dataset, which is obtained separately from its creators. No video and no DAiSEE label columns are redistributed here. DAiSEE permits research use and forbids sharing with third parties, so every table retains only clip identifiers; a holder of DAiSEE can join the labels back and reproduce every reported value. Before you re-use this. README.md records four known issues: a set of condition keys is misnamed in the code relative to what the recipe actually does; the effect measure is bounded below by zero and therefore biased upward, so a calibration on zero-effect synthetic data is provided; one trained component failed its pre-specified adequacy gate and is included only because the failure is reported; and one archived clip fails its checksum. Access. The files are open: they can be read and downloaded without a repository account, without registration, and without any request to the depositors. Version 2.1.0 adds the learner-level decision arm. The earlier versions measured how far a recording condition moves a pipeline's scores; this version measures whether the condition changes WHICH learners a tool would place in front of an instructor. It contains the flagged-set overlap analysis, the clip-density curve that tests whether the instability is merely small-sample noise, the frozen decision rules for both (PREREG_flagset_EN.md and PREREG_density_EN.md, written before either analysis was run and including the pre-written interpretation of a negative result), the secondary analyses of why that curve flattens with their own frozen rules (PREREG_mechanism_EN.md), and the resulting score, turnover and rank-agreement tables. Two findings in this version are negative and are archived as such. First, on the five clips a learner that the battery was run on, no silent condition changed the flagged set beyond a size-matched sampling-noise comparator; the earlier claim that a recording condition redirects instructor attention to different learners is therefore NOT supported at that density and was withdrawn from the paper. The last section of this description reports what happens at four times that density, where one condition does clear. Second, the sampling-noi",
+      "tags": [
+        "engagement analytics",
+        "construct validity",
+        "measurement conditions",
+        "facial expression recognition",
+        "learning analytics",
+        "robustness benchmark",
+        "educational technology",
+        "DAiSEE",
+        "flagged-set stability",
+        "pre-registered decision rules",
+        "learner-level decisions"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "FaceValue: degradation battery, analysis code and derived measurements for a video engagement pipeline audit",
+      "url": "https://zenodo.org/records/25518774"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "27398901f1691111c09ab672",
+      "context_id": "1955907d633cf9d19b5c0e8b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "counterexample",
+        "negative control",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.2083,
+      "source": "zenodo",
+      "source_context_sha256": "78cfffaf19fa567a782b797cbaf50552ce95a5dbe8b444615199665972ab24fc",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Release v5.0.0 (2026-12-23) &mdash; Concept DOI 10.5281/zenodo.24637972 , superseding v3.1.0 ( 10.5281/zenodo.24637973 ). Complete retrospective statistical audit, empirical erratum, primary-receipt memory/ablation reanalysis, and standalone zero-Mathlib Lean&nbsp;4.35.0 multi-checker verification package. Explicit hybrid evidence boundary: Bundles 9 verbatim published primary receipts in data/primary_receipts/ ( evidence_in_deposit = true , copied byte-for-byte from companion deposit lean-slice-oss v2.1.0, 10.5281/zenodo.24637931 ), runs live Lean&nbsp;4.35.0 6-checker replay and an executable P4 Defect&nbsp;#30 duplicate-branch counterexample offline, while retaining explicit evidence_in_deposit = false flags on all 31 transcribed defect groups, all 5 post-v3 findings, and the historical genus ledger whose upstream transcripts remain external. Empirical errata on checkers &amp; memory: Retracts an erroneous intermediate claim that PostRHAbelianClosure.export (445.01&nbsp;MiB) failed con-leche / con-ron at a 200&nbsp;MiB exit-3 fuel limit (original logs exited&nbsp;0 across all five checks; Lean&nbsp;4.35.0 reserves exit&nbsp;3 for usage/malformed/internal errors, verified live via --jobs=0 ; our untrimmed 346.1&nbsp;MiB export passes both con-* checkers exit&nbsp;0; live negative controls show empty and 60%-truncated exports also exit&nbsp;0, proving bare exit-0 is unsound without declaration-count parity and target checks). Reconstructs true Linux A/B peak-RSS reduction directly from primary receipts ( VmHWM 532.16 &rarr; 444.08&nbsp;MiB, 1.1983&times; , &minus;16.55% at +19.39% wall time; Windows working set 734.12 &rarr; 436.25&nbsp;MiB, 1.683&times;), cleanly separating Experiment&nbsp;X1 ( tmpfs 380.44&nbsp;MiB RssShmem vs. reclaimable ext4 381.16&nbsp;MiB RssFile ) and retracting &ldquo;unreported stock VmHWM &rdquo; and &ldquo;pure accounting conservation.&rdquo; Zero-hardcoding exploratory statistics &amp; wave confounding: Record-level rule transformations show Cross-AI spans 67.74%&ndash;80.65% (12.90&nbsp;pp) across documented rules, 87.10% under hypothetical attribution of undisclosed reviewers (#9, #11), and 53.66% (22/41) when splitting bundled Linux rows (#5, #31). Exact active 5&times;4 Fisher&ndash;Freeman&ndash;Halton enumeration (17,696 tables, p = 0.0127) and Literature &times; Blind/Ext ( p = 0.0084; Holm-20 p = 0.1684) are strongly confounded by audit-wave cadence (2/9 Early vs. 20/22 post-Early, p = 4.22&times;10 &minus;4 ; 9-wave stratified math p = 1.000) and non-robust to recoding. Standalone zero-Mathlib Lean&nbsp;4.35.0 &amp; hardened verification: 10 standalone theorems (7 strictly zero-axiom, 3 standard-only, 0 sorry ) pass lean -DwarningAsError=true , lake build , leanchecker , leanchecker-paranoid , con-leche --verified (1,469/1,469), con-ron --verified (1,469/1,469), and nanoda_bin 0.4.19 . python -B reproduce_paper.py (and -B -O ) enforces child-process sitecustomize.py socket blocking, propagates -O , validates complete pure-LF SHA256SUMS.txt and PNG headers, executes live Lean 6-checker replay, and rejects 8/8 hostile negative-control mutations.",
+      "tags": [
+        "Lean 4",
+        "formal verification",
+        "multi-checker verification",
+        "adversarial auditing",
+        "reproducibility",
+        "statistical audit",
+        "memory accounting",
+        "erratum"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Retrospective Statistical, Memory-Accounting, and Multi-Checker Verification Audit of a Multi-AI Lean 4 Formalization Campaign (v5.0.0)",
+      "url": "https://zenodo.org/records/25577277"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "d2d6cb478383c6be7b8dd8f9",
+      "context_id": "528f36343ebf52e541f6142a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "73f16f6bc737a23e59ab30fe13f80910603c8659d7c748941df5cecbf1e14364",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 1.2.0 — Full 3-Model Frontier Audit Closure (ChatGPT 6.3 Astra Pro + Claude Opus 5.6 Medium + Gemini Carbon) (supersedes v1.1.0, 10.5281/zenodo.25581528, and v1.0.0, 10.5281/zenodo.25497312). Recompiles main.tex at 0.00pt overfull with the 2 raw markdown bold tokens fixed, and closes all 4 Astra Pro P0 + 3 Claude Opus P0 defects via scripts/verify_v120_chebyshev_closures.py: (1) exact finite-size topological thresholds m/(2d) = 0.583, 0.713, 0.778, 0.847, 0.905 (L=2,3,4,6,10) with (3,2,2)-&gt;2 BICs and (1,10,2)-&gt;0 BICs; (2) exact algebraic counterexample d=1, m=sqrt(5), L=7, r=5, M=sigma_z giving Gamma = (10952*sqrt(5)/8984375)*lambda^4 (beta=4 != 2), scoping odd-r beta=2 to generic parameters; (3) r=1 phase-invariance failure (sigma_z beta=2 vs i*sigma_z beta=4), withdrawing the invalid [X,A]=-rA proof and restricting parity laws to r&gt;=2; (4) exact 8D mixture kernel M = I - (525/2843)*sigma_x (beta=4); (5) explicit withdrawal of the 5% disorder super-scaling claim (true open-system median Q collapses via Gamma ~ sigma^2/L^3); (6) inclusion of r=1 in exponential-tail analysis; and honest algebraic scoping of ChebyshevRangeRBICTheorems.lean (Lean 4.35.0, 0 sorryAx); verified offline under python -B and python -B -O with 12/12 hostile mutations and promptovani_BIG2.txt registries (20/20 pure-LF UTF-8 sorted SHA256SUMS, 0.00pt PDFs).",
+      "tags": [
+        "Bound states in the continuum",
+        "Quasi-BIC",
+        "SSH lattice",
+        "Peierls phase",
+        "Chebyshev polynomials",
+        "Resonator cavities",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Chebyshev-Parity Dichotomy in Range-r Quasi-BIC Cavities (v1.2.0: 3-Model Frontier Audit Closure, Exact Counterexamples, Disorder Withdrawal & Scoped Lean 4.35.0 Inventory)",
+      "url": "https://zenodo.org/records/25585031"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "44b201c378e77c59f350c5ac",
+      "context_id": "1820adc3ec41c3b7ee66654b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "4322b17f4a23ad3682a4d45a2f5881735be14b1106bd303441ac278ff6f5f60d",
+      "source_published": "2026-12-21T03:16:27Z",
+      "source_updated": "2026-12-21T03:16:27Z",
+      "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, concurrent execution, and tool-use enforcement. Proofs establish scoped guarantees for ownership, tool permissions, persistence, and cancellation, while counterexamples flag potential implementation bugs. The analysis resulted in merged harness fixes, demonstrating a practical path from formal Lean contracts to harness repair in production. Our work suggests that model proofs and reproduced counterexamples can provide checkable evidence about harness properties and guide verification-driven harness improvement.",
+      "tags": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33911v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "5ba023f6b9d388cbd193f2b3",
+      "context_id": "db6be99004cc075b5b240602",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.2083,
+      "source": "arxiv",
+      "source_context_sha256": "a308c21f184049b5decee1a24cfc0a6553ed0f453f20b5e22dd07cc1e767f279",
+      "source_published": "2026-12-22T01:46:00Z",
+      "source_updated": "2026-12-22T01:46:00Z",
+      "summary": "Pipeline parallelism partitions large models across multiple accelerators to overcome single-device memory limits, but inter-stage communication poses a severe bottleneck under bandwidth-constrained networks. While recent extreme compression techniques show promise in reducing communication volume, we uncover a fundamental structural limitation: they project representations into a static, data-oblivious subspace, which severely restricts representational capacity and starves orthogonal latent dimensions of gradient updates. We formalize this failure mode under a unified analytical framework, demonstrating both theoretically and empirically that fixed projections impair model trainability. To address this issue, we propose CoverPipe, a new pipeline-parallel training scheme based on input-adaptive sparsification. CoverPipe dynamically preserves salient features per sample on the critical path, while asynchronously transmitting residual components during idle communication windows to restore full representational capacity and gradient flow. Comprehensive evaluations on standard and MoE Transformer workloads across 60-500 Mbps networks demonstrate that CoverPipe outperforms both uncompressed and compressed baselines in wall-clock convergence while maintaining high throughput. Under Chinchilla-optimal training budgets, CoverPipe consistently outperforms existing compression methods across compression ratios from 8x to 128x, demonstrating robust long-horizon optimization. Experiments on models up to 1B parameters further confirm the robustness of CoverPipe, establishing it as an effective and practical solution for pipeline parallelism over commodity networks.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "CoverPipe: A New Communication Protocol for Low-Bandwidth Pipeline Parallelism",
+      "url": "https://arxiv.org/abs/2612.36109v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "4e0ea24b1f43839282ee6b59",
+      "context_id": "257ce248b0cb3e5af4afd6e1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9583,
+      "source": "arxiv",
+      "source_context_sha256": "1b5b8e436eebc1fa4667691db0fb5c0f716c4a33a13cf77faf44f5b24df62346",
+      "source_published": "2026-12-22T11:28:01Z",
+      "source_updated": "2026-12-22T11:28:01Z",
+      "summary": "LLM agents are increasingly run again and again to find things: usability problems, bugs, vulnerabilities, failure modes. How many runs are enough is then read off a discovery curve, as with the classic \"five users\" rule of usability testing. We show that such curves cannot be trusted unless some problems are known in advance, using agent-based usability testing as the worked case. First, we prove that the share $c$ of problems a panel can ever find is not identifiable from the problems it does find. Every completeness estimate built from found problems that is correct when all problems are findable therefore suffers an invisible-ceiling bias of $(1-c)π_m$, where $π_m$ is the chance that a findable problem has been found after $m$ runs. Second, in simulation the classic model $1-(1-p)^n$ promises 90% coverage after 10 sessions when only 75% of problems are findable, and, when problems differ in difficulty, says 7 sessions suffice where 56 are needed. Third, planted defects make $c$ measurable, but at a price: with 60 moderately detectable defects and 40 sessions its error is about 0.12, an error of 0.05 needs about 240, and defects that are rarely found barely help. Fourth, we introduce PlantedUX, four websites with 60 planted, browser-verified defects, and show that an automated accessibility checker finds only 4 of them, none of the 8 most severe. Fifth, we run 174 LLM-agent sessions on PlantedUX (four open-weight models): a 40-session panel with one small model found 15 of the 60 defects, yet the classic stopping-rule estimates declared the same panel 95-99% complete while the planted defects show the truth to be 25% after ten sessions per site. Panel comparisons at this scale were far from significant, as our power analysis predicts.",
+      "tags": [
+        "cs.HC"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "How Many Agents Does a Usability Study Need?",
+      "url": "https://arxiv.org/abs/2612.36825v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "584f80d1d218e95eccca3f0f",
+      "context_id": "1b0d2c01c49ba4374733b6a4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9583,
+      "source": "arxiv",
+      "source_context_sha256": "137ee2e6ec89b7506b93b26dfca7d2c8b44056f9f3811557a01989641d19cf7f",
+      "source_published": "2026-12-21T11:20:13Z",
+      "source_updated": "2026-12-21T11:20:13Z",
+      "summary": "Visual token pruning reduces the inference cost of multimodal large language models by keeping only a subset of visual tokens, and instruction relevance is widely regarded as an effective criterion for selecting them. We identify a counterintuitive failure mode of this criterion, which we call self-confirmation. Even when the queried object is absent, high-relevance tokens may capture query-aligned cues while broader scene context is discarded, leaving the model with evidence biased toward the queried premise. The model then confirms that premise rather than verifying it, turning grounded negatives into hallucinated positives. Whereas prior work has primarily framed token pruning as a remedy for hallucination, we show that relevance pruning can itself induce hallucination at the evidence-selection stage. This failure intensifies as relevance concentrates on a smaller subset of tokens, yet aggregate metrics can conceal it: at a 64-token budget, relevance-only pruning matches the full-token model's F1 while nearly doubling its false positives. To mitigate self-confirmation, we introduce SHARP, a training-free, concentration-adaptive pruning method that restores complementary context and attenuates dominant query-aligned cues. SHARP reduces false-positive hallucinations without merely shifting errors toward omission. As pruning methods approach full-token aggregate performance, their hallucination-omission balance becomes increasingly important, motivating separate reporting and application-dependent control of both error types. Code is available at https://github.com/chssong/relevance-trap.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "The Relevance Trap: Self-Confirmation Drives Hallucination in Visual Token Pruning",
+      "url": "https://arxiv.org/abs/2612.34553v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "d45d3477401084a3a74f36a4",
+      "context_id": "40aca0b936ad51c263f9f548",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confidence score",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9583,
+      "source": "arxiv",
+      "source_context_sha256": "08f91bfc1bdc49f6031e8ef1b2eb805c991c05b41b5a2578806f668e1487bb57",
+      "source_published": "2026-12-18T09:13:10Z",
+      "source_updated": "2026-12-18T09:13:10Z",
+      "summary": "Vision-language models (VLMs) can detect findings on chest radiographs, but their reasoning is not transparent, and safe clinical use would require assessing the reliability of each prediction. Because errors depend on clinical context, the VLM's own description of the radiograph may indicate when its prediction can be trusted. Based on this hypothesis, we propose semantically grounded reliability estimation: the frozen VLM infers clinical features grounded in radiological knowledge, and a meta-model aggregates their values with the confidence score to estimate whether the prediction is correct and refine it, requiring only the image at inference and no manual annotation. The inferred features were noisy, but the meta-model used them effectively. It relied most on feature values that were inferred more correctly and, in line with the disease hierarchy, on clinically related findings. Across eight medical and general-purpose VLMs, 11 findings and two datasets, this estimate identified incorrect predictions significantly better than class-conditionally calibrated confidence scores (AUC 0.85-0.90 versus 0.76-0.86 for medical VLMs). Refined predictions significantly improved the mean diagnostic AUC by 0.08 and achieved significantly better Brier scores than calibration. Failure-mode analysis traced these gains to model-specific situations.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Semantically Grounded Reliability Estimation for Medical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.30349v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "886d3842baa72072eb0df0ce",
+      "context_id": "d7246c11c3b12d01a9f611ea",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "fcab9a5065098ad4908acf9434cb4ecb89be4ce80b2d7871ad26535780822f71",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "K-SPEC GFA Control Software v1.1.0 Overview This release archives the K-SPEC Guiding, Focusing, and Acquisition (GFA) control software developed for the All-Sky Spectroscopic Survey (A-SPEC). The software provides an interface to the K-SPEC Instrument Control System (ICS) for concurrent multi-camera image acquisition, image processing, astrometric calibration, telescope pointing correction, guide-star centroid measurement, and closed-loop guiding. This release accompanies the following manuscript currently in preparation: A/K-SPEC Instrument Control System: Design and Performance of the Guiding, Focusing, Acquisition, and Atmospheric Dispersion Correction Systems Main Features Concurrent image acquisition from six GFA cameras. Camera configuration and exposure control. FITS image processing and multi-exposure image combination. Image quality screening for pointing and guiding operations. Astrometric calibration using Astrometry.net. WCS-based camera-center determination and telescope pointing correction. Guide-star centroid measurement and guiding offset calculation. ICS-facing command interfaces for GFA operations. Structured command responses, diagnostic logging, and failure handling. Automated unit testing and continuous-integration workflows. Software Validation The software is supported by automated unit testing and continuous-integration workflows using GitHub Actions. Unit tests: 261 passed Ruff lint: Passing Source-code statement coverage: 96% The associated manuscript presents software-level validation, on-sky pointing correction tests, and closed-loop guiding performance analysis using commissioning observations. Journal Release and Reproducibility This release provides a versioned reference to the GFA control software documented in the associated manuscript. Commissioning reference version: Tag: 1.0.0 Commit: ba3c22c18c10d2581e9e068cb21bc99f5bfac10f Journal release: Tag: v1.1.0 Commit: 17e3ab5a80aa3210c6c8c93b01dcd98aa2747020 Following commissioning, the software was updated to improve image handling, multi-exposure image combination, astrometric configuration, image quality screening, retry procedures, guiding robustness, and software validation workflows. The relationship between the released implementation and the software versions used for on-site performance evaluations is described in the associated manuscript. License This software is publicly available under the MIT License. Citation If you use this software in research, please cite the version-specific Zenodo DOI. The associated manuscript citation will be added upon publication.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "mmingyeong/kspec_gfa_controller: K-SPEC GFA Control Software v1.1.0 — Journal Paper Release",
+      "url": "https://zenodo.org/records/25557483"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "bcdffbf5b16f65431ea2ce42",
+      "context_id": "ce9b5e287849e115a75115ce",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "arxiv",
+      "source_context_sha256": "4485b163e1ebd342628ebb46b795f85373bcae467015bd5312b97c0efeafd3ef",
+      "source_published": "2026-12-20T07:22:53Z",
+      "source_updated": "2026-12-20T07:22:53Z",
+      "summary": "Recorded technical meetings contain spoken accounts of practical experience alongside diagrams, photographs, and shared design documents. Making such material searchable requires more than producing plausible answers: a prototype must preserve source identity, respect the time at which evidence becomes available, and distinguish retrieved identifiers from semantically valid support. This paper specifies a prototyping methodology for locally executed, incremental multimodal meeting retrieval-augmented generation (RAG). Its contributions are a provenance-preserving conversion of utterances and representative screen frames; a checkpointed comparison between a transcript-only LightRAG condition and a direct-image RAG-Anything condition; and a reference-freeze and bounded-evidence review protocol that separates provisional AI-only assessment from human confirmation. The case study covers two chronological meeting snapshots of one repair-design project and five fixed organizational-experience questions. Graph growth, identifier-based retrieval coverage, citation existence, source support, perspective fit, and abstention appropriateness are treated as distinct observations. The pilot uses AI references and AI ratings only; expert-reviewed gold sets are future work. The completed prototype exposed low identifier coverage, unresolved factual support, and context truncation despite successful execution. A separately validated experience synthesis over the five questions produced one evidence-linked candidate and four unknown outputs; these are feasibility observations, not evidence of improved retrieval or organizational learning. Local model execution, bounded context use, validated candidate extraction, and explicit failure recovery support reproducibility without exporting meeting material. No retrieval-quality improvement or practical benefit is claimed.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework",
+      "url": "https://arxiv.org/abs/2612.32962v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "062986d87a624a238eae639b",
+      "context_id": "8b100bf5544f515a8630bf36",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "6fcd9fe7f9121889e39dfd060be43b1c72eb359c141f89ce944d52b9cb2d712e",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "This package reproduces the computed results of N. Hendijani and R. Gholami, \"Interior Terminals in A-&Phi; Formulations: Failure Mechanisms, Current Feeds and EMF Voltages,\" IEEE Journal on Multiscale and Multiphysics Computational Techniques (revised manuscript JMMCT-2026-10-0137). It contains the A-&Phi; finite-element solver as Windows executables, the input file of every run, the meshes the results were computed on, and the reference log of each run, in 25 case folders. Each folder has a run.bat that runs its rows; cases\\compare.bat prints the results beside the reference. The FastHenry2 inputs and outputs of the decoupling-capacitor comparison are included. The source code is not included. Requirements: Windows 10 or 11, 64-bit. Memory and run time for each case are in README.txt and README.pdf. No other software has to be installed: since version 1.2 the programs use the Intel libraries included in the package. Terms of use are in LICENSE.txt: the executables may be run free of charge for non-commercial research, teaching and peer review; the case files are licensed under CC BY 4.0; the third-party components (MUMPS, METIS, GKlib, Intel libraries) keep their own licences, in licenses\\.",
+      "tags": [
+        "interior terminal",
+        "A-Φ formulation",
+        "finite element method",
+        "eddy currents",
+        "lumped port",
+        "reproducibility",
+        "EMF voltage",
+        "partial inductance"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Reproduction package for \"Interior Terminals in A-Φ Formulations: Failure Mechanisms, Current Feeds and EMF Voltages\"",
+      "url": "https://zenodo.org/records/25548430"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e854c312a480fec5f8216dc6",
+      "context_id": "43fdfef3dc9ec5d5c2d585a3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "34b1b56f9335a0b86de2d577eacebcb01de0c3180eb5d4967431f166a410a557",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "We construct a lattice term on six variables with 80 literal occurrences for which the final node of Sun's Hilbert-lattice Gram test starts in a rational space of dimension 21 but has an initial positive semidefinite support of dimension nine with no rational basis. All proper nodes retain rational coordinates. The construction encodes the 25-event product of two pentagon exclusivity graphs as an actual term, using five disjoint clique contexts. Symmetrization forces an irrational entry in the normalized Gram matrix, and a rational certificate for the four-context prefix locates the failure at the first support computation of the final node. Reproducibility: the companion code checks the literal encoding, tensor Gram, Fourier bounds, and rational proper-prefix matrix by exact symbolic arithmetic. The full proof is not formally verified.",
+      "tags": [
+        "Hilbert lattices",
+        "orthomodular lattices",
+        "positive semidefinite support",
+        "orthogonality graphs",
+        "contextuality",
+        "rationality"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "An Irrational Positive Semidefinite Support in the Hilbert-Lattice Term Test",
+      "url": "https://zenodo.org/records/25534225"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "8315a6c7081caf997716d3e0",
+      "context_id": "2de7e80713ff5f4160864408",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "reproducibility"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "894f0e4fe816e4cdbe1d8f5bdf7549820bc3939dd6da7ea011deee725b78e652",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This package reproduces the computed results of N. Hendijani and R. Gholami, \"Interior Terminals in A-&Phi; Formulations: Failure Mechanisms, Current Feeds and EMF Voltages,\" IEEE Journal on Multiscale and Multiphysics Computational Techniques (revised manuscript JMMCT-2026-10-0137). It contains the A-&Phi; finite-element solver as Windows executables, the input file of every run, the meshes the results were computed on, and the reference log of each run, in 25 case folders. Each folder has a run.bat that runs its rows; cases\\compare.bat prints the results beside the reference. The FastHenry2 inputs and outputs of the decoupling-capacitor comparison are included. The source code is not included. Requirements: Windows 10 or 11, 64-bit. Memory and run time for each case are in README.txt and README.pdf. Terms of use are in LICENSE.txt: the executables may be run free of charge for non-commercial research, teaching and peer review; the case files are licensed under CC BY 4.0; the third-party components (MUMPS, METIS, GKlib, Intel libraries) keep their own licences, in licenses\\.",
+      "tags": [
+        "interior terminal",
+        "A-Φ formulation",
+        "finite element method",
+        "eddy currents",
+        "lumped port",
+        "reproducibility",
+        "EMF voltage",
+        "partial inductance"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Reproduction package for \"Interior Terminals in A-Φ Formulations: Failure Mechanisms, Current Feeds and EMF Voltages\"",
+      "url": "https://zenodo.org/records/25540436"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "f1719d6b55396839046e28d4",
+      "context_id": "afa27965bf5482354f045e52",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "1c60ac2b43e0abe3a23535cb7262ba4de5ef7a7c85ebacc5c1522fd90ebd5937",
+      "source_published": "2026-12-19T01:57:36Z",
+      "source_updated": "2026-12-19T01:57:36Z",
+      "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
+      "tags": [
+        "cs.AI",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "dc5c26279defe4928dd737fa",
+      "context_id": "aa12580146356932ef075543",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "426b09b540d930c9b36071472f4ee6ef0d8d5ff631432331d219dfbf346f1746",
+      "source_published": "2026-12-21T15:12:56Z",
+      "source_updated": "2026-12-21T15:12:56Z",
+      "summary": "Dynamic Gaussian Splatting reconstructs time-varying scenes efficiently, but its renders do not indicate where predictions are likely to be inaccurate or where the training observations provide insufficient evidence. To study when the two failure modes separate and when they should be combined, we introduce DUET, a framework that attaches two post-hoc outputs to a frozen dynamic Gaussian reconstruction. One score estimates predictive error from model-derived uncertainty signals, and the other score measures observation support from training-view evidence. We evaluate each output against its corresponding task to understand whether predicting rendering error also reveals insufficient observation support. Across three backbones on DyCheck, the two signals capture different failure modes. The predictive error score is strong for ranking rendering error but weak in identifying lack of support, while the support score reaches $0.85$--$0.91$ AUROC against image-derived covisibility labels. The two signals become more aligned only under extremely sparse single-camera capture. At matched predicted error, newly acquired frames reduce L1 error by $17.7\\times10^{-3}$ more in low-support regions than in well-supported ones, relative to a refinement-only control. On N3DV with five training cameras, predictive error scores approach random for detecting limited-redundancy regions, while the support score remains strong. We therefore recommend reporting the two separately and combining them for decisions that need both.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "DUET: Separating Predictive Error and Observation Support in Dynamic Gaussian Splatting",
+      "url": "https://arxiv.org/abs/2612.34987v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e70f3ce86669a3e526d98788",
+      "context_id": "a98e65c62697af4e6ef7a97d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "c7b34918ed57fe9ca311fac86f9950602f6549e165e2a7d62153f28fa1805a2d",
+      "source_published": "2026-12-21T13:28:28Z",
+      "source_updated": "2026-12-21T13:28:28Z",
+      "summary": "Volumetric measurement of vestibular schwannoma (VS) on serial MRI is more sensitive to growth than linear diameters, but manual segmentation is labour-intensive. Before automatic segmentation tools are used in routine care with minimal review, we need to understand how often their outputs need correction, how often those corrections are clinically significant, and which tumour or scan characteristics are associated with failure. To address these questions, we retrospectively evaluated an in-house nnU-Net model on 1233 contrast-enhanced T1-weighted scans from 339 patients across 30 hospitals. Three observers reviewed and corrected the segmentations, graded each correction as minor, medium or major, and a senior radiologist validated a stratified subset. We quantified the frequency, severity and time of corrections and their effect on volume and diameter, and identified the characteristics associated with correction. While 50.2% of the 1233 scans required manual correction, most corrections were minor. The median whole-tumour absolute relative volume error among corrected scans was 3.7%, and only 3.3% of scans changed in volume by more than 20%. The maximum diameter changed by more than 2 mm in 2.7% of scans. Review and correction took a mean of 2.25 minutes per scan. We identified tumour size and cystic composition as the tumour characteristics most strongly associated with correction, while three-dimensional acquisition and finer in-plane resolution were also associated with more frequent correction. The automated VS segmentation model is a reliable tool, requiring only minor refinements in most cases. We identified specific failure modes with cystic tumours and atypical anatomy to provide a clear roadmap for future optimisation and clinical integration.",
+      "tags": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Evaluating Failure Modes in Automated Vestibular Schwannoma Segmentation",
+      "url": "https://arxiv.org/abs/2612.34770v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "830a9c71739c4cfdc126ccff",
+      "context_id": "a6e3e341b537e01bf4e6db47",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "f3c0a5298ea454a847c827442059215ae3a2bb4b75c22bade6ddf7b27f3e26ba",
+      "source_published": "2026-12-21T14:29:00Z",
+      "source_updated": "2026-12-21T14:29:00Z",
+      "summary": "Fine-grained manipulation is often decided by millimeters, yet robot agents built on large language models (LLMs) plan mainly from images and observe contact forces only after an action has failed. We introduce FoCo-WAM, a force-enhanced counterfactual world action model that equips an LLM planner with physical foresight before acting. Given a proposed motion, FoCo-WAM predicts how contact forces and physical outcomes (such as jamming, slip, or obstructed motion) will change relative to holding still, so the planner can identify failure modes and refine the action before execution. We pre-train visuo-tactile priors on 1,000 h of human demonstrations and transfer them into a single task-agnostic dual-arm model trained with scale-normalized objectives that prevent action-ignoring shortcuts. At inference time, FoCo-WAM evaluates local action perturbations at low latency, calibrates force scale online to unseen contact stiffnesses, and uses uncertainty gating to regulate when counterfactual guidance modifies a proposed action. Across five contact-rich bimanual tasks in RoboDojo, an LLM agent equipped with FoCo-WAM more than doubles average stage progress over vision alone (20.8 to 42.2 out of 100) and outperforms reactive force feedback (24.1) by 18.1 points; on a physical dual-arm robot, it lifts task success from 30% to 70% over vision alone. We will release our code, pre-trained models, and human visuo-tactile dataset.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents",
+      "url": "https://arxiv.org/abs/2612.34891v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "7f76afbbfe9a7f6775817ce3",
+      "context_id": "7a5544ac2c4eb24c05737de5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "6917e94598d3e9bfaec81e9e755c6e451bd80c2b60180940d8a0f5f99a6369a0",
+      "source_published": "2026-12-23T08:01:32Z",
+      "source_updated": "2026-12-23T08:01:32Z",
+      "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2612.38524v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "9266ffe8d7843fb40da61b37",
+      "context_id": "66c914b1ffe448234cf12e47",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "ae384b15fcec390bf71f2890fbf3a5c52feb495828aa5cd60030b645b317e776",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "ORIGINAL RESEARCH ARTICLE &nbsp; &bull; &nbsp; SYSTEMS VERIFICATION &amp; ASSURANCE Evidence-Bounded Cryptographic Verification of Layered Autonomous Navigation Pipelines: Architecture, Opt-In Repair Boundaries, and Empirical Audit Corresponding Author: Principal Investigator &nbsp; | &nbsp; Date: December 2026 &nbsp; | &nbsp; Artifact Status: Frozen Baseline Preserved ABSTRACT Safety-critical autonomous navigation systems frequently rely on layered software pipelines combining cryptographic message authentication, bounded clock-freshness gating, atomic state-admission control, and tamper-evident persistence. A recurring failure mode in verification engineering is scope inflation: conflating passing unit tests inside an isolated reference codebase with end-to-end compliance across unbuilt hardware, acoustic physical layers, or third-party certification gates. This paper presents an evidence-bounded architectural verification and empirical audit of a layered cryptographic navigation verification and state-admission pipeline. The frozen production path enforces four sequential fail-closed stages: (1) an authenticated transport envelope (UTS1/A101, 162 B + 4 B + N B frame) with Ed25519 signature verification and SHA-256 command commitment; (2) a clock and timing gate checking holdover, uncertainty bounds, and freshness windows; (3) an admission receiver and public QEI gate featuring atomic scratch evaluation, monotonic sequence replay guards, and an absorbing 3-strike fault latch; and (4) a durable SQLite v2 journal with RLock serialization, SHA-256 hash chaining, and immutable SQL triggers. Alongside the frozen baseline, isolated opt-in repair routes&mdash;Exact Polygon/Disk Geometry, the DEMO-POS/1 codec, and a Coast Step Guard&mdash;are evaluated strictly outside the default execution path. Across 623 disjoint functional test methods (520 preserved baseline, 49 new requirement-linked checks, and 54 opt-in repair route checks), the suite achieves 100% pass rates with zero failures, errors, or skips. Evaluating 22 core requirements yields 7 reference-function passes, 4 reference-component passes, and 11 partial dispositions tied to explicitly documented external hardware, operational, and certification gates. Keywords: autonomous navigation, cryptographic authentication, Ed25519, state admission, SQLite hash chain, fail-closed verification, evidence-bounded assurance",
+      "tags": [
+        "autonomous navigation, cryptographic authentication, Ed25519, state admission, SQLite hash chain, fa"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Evidence-Bounded Cryptographic Verification of Layered Autonomous Navigation Pipelines: Architecture, Opt-In Repair Boundaries, and Empirical Audit",
+      "url": "https://zenodo.org/records/25534143"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "865ecad22e454fb402f91382",
+      "context_id": "79605066025cd1f03da435a1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "551b8af2d004e4f02e691558e52599e20674518d9c4451f6a55ffc405dfd4065",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 3.0.0 — Full 3-Model Adversarial Remediation Across Paper C, Note D, and Note E, Raw 42-Job / 356,352-Shot Replay, and Genuine Lean 4.35.0 Proofs Paper C (Dual-Bell Star Routing): Clarifies Theorem 1 task scope (r remote pairs + 1 hub-leaf pair = 3r+1 CZ vs. 3r for r remote pairs alone) and hub purity (1.0 pre-final-CZ, 0.5 post-final-CZ); introduces an explicit 15-mask counterexample (48/48 matrix inequalities, max eig 0.654858 &lt; 0.75) proving 16-mask twirling is sufficient (not strictly necessary) while the 4 executed masks are insufficient; reports full 4-job (p 1 =0.0889, CI [-0.756, +2.610] pp) and 32-block statistics alongside the readout-driven M + /M &minus; split; explicitly accounts for all 42 archived jobs / 356,352 rows (278,528 Paper C core + 77,824 Notes D/E); and documents B3 (6.78%, 7.04%] vs. B4 (8.44%, 8.97%] SPAM-depolarization PPT windows. Note D (QuTech Tuna-9 CZ(1,4) Diagnostic Brief): Retracts hypothesis H1a (pure diagonal CZ(&delta;) commutes identically with Z 4 Z 6 and P 1,q4 , proved formally in Lean 4.35.0 and verified to 2.8&times;10 &minus;16 ); introduces a zero-free-parameter consecutive-|11&rang;-exposure memory model predicting echo_q4_every &minus; echo_q4_mid = +5.42 pp vs. +5.18 pp observed; reports exact X 01 singularity &eta; 2 =0.49347 and &eta; 2 -free bound p 2 &le;76.05% at n=16; and cites Neg&icirc;rneac (2021) and Gross (2024, MEADD). Note E (1-to-2 Steering Baseline &amp; Simulation-Only IonQ Blueprint): Fixes v2's job-ID typo (1882615 &rarr; archived jobs 1882600 &amp; 1882601, 32,768 six-block shots = 196,608 sub-preparations) and ZZ/IZ swap via direct raw-bitstring replay reporting BOTH directional XX-YY+IZ (1.808441 / 1.691895) and symmetric XX-YY+ZZ (1.803253 / 1.632202) with row SE and 32-block SE; drops noise-ceiling/unsteerability overclaims; and contrasts global f n_ZZ vs. exact local per-gate 2Q depolarizing channels (showing W-star wins at k=5, p=0.5% under local noise: 1.02639 &gt; 1.02191). Zero Lean-Washing &amp; Fail-Closed Sealing: Replaces v2's trivial wrapper with 5 parametric theorems in lean/StarRoutingAndEchoInvariants.lean (Lean 4.35.0, 0 sorry, 0 warnings, standard axioms only), verified under both python -B and python -B -O with 12/12 hostile mutations caught.",
+      "tags": [
+        "superconducting qubits",
+        "QuTech Tuna-9",
+        "ancilla-mediated entanglement routing",
+        "correlated readout crosstalk",
+        "EPR steering",
+        "Lean 4.35.0"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "CZ-Minimal Ancilla-Mediated Dual-Bell Routing on a Superconducting Processor: Within-Shot Benchmarking, Correlated Readout Parity Bias, and Optimal (3r+1)-CZ Star Scaling",
+      "url": "https://zenodo.org/records/25587226"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "601dd32e831bf5d9cbe2b83e",
+      "context_id": "72b14aaa5e6a69cc2c6c19a9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "zenodo",
+      "source_context_sha256": "628367fe50b55b73be1df70ac06f01b68b5849f6486292b1d05dc14efde138e6",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Version 3.0.0 Adversarial Reanalysis, Corrected Numerical Verification Suite, and Lean 4.35.0 Formalization (superseding v2.0.0, DOI 10.5281/zenodo.25478262 , under concept DOI 10.5281/zenodo.25447530 ). Multi-stage adversarial audits of v2.0.0 confirmed the core reduced-model antiphase-boundary (APB) magnon mirror selection rule on the k y a NN = &pi;/2 slice ( T &equiv; 0 for odd- m , g cut = 0 under unbroken U (1) spin symmetry &Gamma;' = &delta; K &perp; = 0; per-channel off-line scaling T per ch &asymp; 9.08 &delta; k y 2 ; P&ouml;schl&ndash;Teller Table III benchmarks) while exposing blocking defects in v2.0.0's Monte Carlo algorithm and lattice topology, projected Caroli channel decomposition, DFT exchange/DMI identifiability, unrelaxed polar APB framing, and Lean scope. Version 3.0.0 closes every computable defect 100% offline: U(1) Sector Reduction &amp; Flux-Normalized Bloch Fisher&ndash;Lee S-Matrix (P0-2): Proves that unbroken U(1) spin symmetry (&Gamma;' = &delta; K &perp; = 0) block-diagonalizes the 4-channel BdG Hamiltonian into decoupled &alpha;/&beta; 2&times;2 sectors ( S = S &alpha; &oplus; S &beta; , Lean 4.35.0 T4, closing the mixed-sector S = J &otimes; J counterexample). Replaces v2.0.0's non-additive projected Caroli sum (+5.63% to &minus;24.34% error) with exact flux-orthonormalized Bloch Fisher&ndash;Lee scattering (| T Bloch &minus; T tot | = 3.48&times;10 &minus;9 and ‖ S &dagger; S &minus; I ‖ 2 = 3.50&times;10 &minus;5 at &eta; = 10 &minus;6 ), documents 0 open propagating modes at &Gamma;' = 2.0 meV, and proves exact bulk 2D-BZ spin-wave softening for J 3 / J 1 &gt; +0.1425 on PAW. Connected P4/mmm Parallel-Tempering Monte Carlo &amp; Exact 2&times;2 Ising Proof (P0-1a &amp; P0-1b): Exposes two compounding v2.0.0 MC defects (2-color diagonal J 2 collision trapping into eight closed 2-cycles with +357.75 meV bias, AND a disconnected two-copy lattice topology conserving ( x + y +sub) mod 2 on even- L tori). Rebuilds exact Metropolis + Metropolis-adjusted over-relaxation + Parallel Tempering on the true connected P 4/ mmm crystal ( L = 12, 16, 24; 4 mixed cold/hot seeds; max cold/hot | n | discrepancy &le; 0.0245), giving L = 16&ndash;24 Binder crossings T &times; (z) / T &times; (|n|) = 115.6/108.9 K (PAW), 178.6/164.7 K (Cui VASP), and 135.3/125.9 K (ONCV), and withdraws v2.0.0's k B T &asymp; 203.7 K Landauer claim. DOP853 P&ouml;schl&ndash;Teller &amp; Biquadratic Reconciliation (P1-1/P1-2): Independently confirms Table III (24.2578%, 63.2608%, 99.9364%; flux error &lt; 4&times;10 &minus;11 ) and reflectionless U = &minus;2 control ( R = 1.3&times;10 &minus;24 ), and distinguishes bilinear U 2 (&minus;0.664) = &minus;1/83 = &minus;0.01205 and U 2 (&minus;35.18/52.97) = &minus;0.01137 at p = 2.44 from v2.0.0's unprinted biquadratic- B shift (&minus;0.14611 in scripts/81 ). Forensic DFT Audit &amp; Material Rescoping (P0-3/P0-4/P0-5): Deterministically audits all 5 archived QE 7.5 JSON files, exposing SVD rank 5/6, duplicate collinear rows (5 unique rows, true LOO-CV 1.392 meV/Cr vs. rank-deficient exact LOO and 16.24/39.94/3.56 meV/Cr pinv LOO), smearing sensitivity &Delta;(&minus; TS ) = 7.3&ndash;10.5 meV/cell (0.20&ndash;0.29 meV in D 0 ), 6&times;6 MFT Moriya null D y = 0.414 meV (5.1% of 6&times;6 MFT D 0 ), unrelaxed APB forces (1.17&ndash;7.30 eV/&Aring;), and +0.148 eV/atom decomposition excess energy, explicitly rescoping Cr 2 Te 2 O APBs to unrelaxed model parameterizations. Lean 4.35.0 Formalization &amp; Clean-Room Offline Verifier: 16 dedicated Paper-1 theorems compiling with explicit Mathlib imports, -DwarningAsError=true , zero warnings, zero sorry , and standard axioms only, paired with child-process socket-blocked reproduce_paper.py (passes under both python -B and python -B -O ) and exact-completeness pure-LF SHA256SUMS.txt . Files included: 6-page main paper PDF ( Paper1_APBMirror_v3_Audit_and_Reanalysis.pdf ) and deterministic release archive ( Zenodo_Paper1_Altermag_v3_0_0_ze",
+      "tags": [
+        "altermagnetism",
+        "magnonics",
+        "antiphase boundary",
+        "Cr2Te2O",
+        "La2O3Mn2Se2",
+        "Dzyaloshinskii-Moriya interaction",
+        "Lean 4",
+        "spin-group symmetry",
+        "Quantum ESPRESSO",
+        "DFT+U+SOC"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Symmetry-Protected Antiphase-Boundary Magnon Mirror, Flux-Normalized Fisher-Lee Scattering, Connected P4/mmm Parallel-Tempering Monte Carlo, and Forensic DFT Audit in Checkerboard d-Wave Altermagnets (v3.0.0)",
+      "url": "https://zenodo.org/records/25551074"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "2e5486169eea2a1cd7d224e9",
+      "context_id": "4cb4ac3a14a9d788307c3301",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "1923be30bb734b98fc106a17ea1a57a0001ce021a4b4ab535ff27b0f0f920141",
+      "source_published": "2026-12-22T08:16:17Z",
+      "source_updated": "2026-12-22T08:16:17Z",
+      "summary": "Scaling video-driven laboratory automation requires diverse laboratory videos, yet collecting them remains costly, and existing datasets offer limited coverage. General video generators offer a scalable alternative, but domain mismatch and physical and temporal inconsistencies limit their reliability in laboratory settings. These limitations are particularly consequential in laboratory manipulations, where even subtle errors can lead to procedural failures and compromise safety. Here we introduce VIAL, an event-guided preference optimization framework for laboratory video generation. VIAL constructs preference pairs using real videos as preferred samples and their reconstructions obtained through latent re-noising and denoising as dispreferred samples. A vision-language model (VLM) compares each pair to identify error events and localize them in space and time. These spatiotemporal annotations guide an event-guided direct preference optimization (DPO) loss that focuses training on the identified error regions. Using Wan2.2-TI2V-5B as the backbone, VIAL improves video quality and consistency, achieving the best scores on seven of nine metrics from VBench, VideoAlign, and VideoScore2. Furthermore, on Level 1 (L1) tasks from LabInstruct, a benchmark for evaluating procedural correctness of laboratory videos, VIAL achieves completion and overall scores of 22.15 and 18.86, surpassing the strongest baseline by 1.82 and 0.78 points, respectively.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Event-Guided Preference Optimization for Laboratory Video Generation",
+      "url": "https://arxiv.org/abs/2612.36521v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e5d8c4b305486d361c767e4d",
+      "context_id": "45f0b1e318e85f144dadc8cc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "d0c8d2ba7bf8499bc84ee5a2215300064b93d7bf0e60df6d09e77f922c277001",
+      "source_published": "2026-12-21T04:33:39Z",
+      "source_updated": "2026-12-21T04:33:39Z",
+      "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33998v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "141ededd558f80f2a005eb0a",
+      "context_id": "0662678027733bff0ff6a94e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "e29f1e515cc94094a04ae444183c5175048975a85d79c35acd6ead401fef6d87",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "This Zenodo artifact accompanies the manuscript \"Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support: A Fixed-Protocol Full-Dynamic WECC-Derived Benchmark\". The archive provides a fixed-protocol, full-dynamic benchmark and failure map for deterministic voltage-channel gain-attenuation supervision of two series SSSC ports with local STATCOM/BESS support. It includes the LaTeX manuscript source and compiled PDF, bibliography, figures, frozen protocol JSON files, summary JSON/CSV outputs, model/controller/audit scripts, small case workbooks, two representative nominal WECC trajectories, and a SHA-256 manifest. The benchmark covers: - paired zero-command comparators and 120/240 Hz sampling checks; - per-bus high/low-voltage integral gates, action-budget constraints, and retained numerical failures; - a 12-condition voltage-channel measurement-stress grid; - unified baseline/ablation comparisons including candidate, budget lead, strong lead, robust loop lead, K_sup=50 coordinator, coordinator+action budget, V4 supervisor, budget-only, barrier-only, and hard-threshold baselines; - independent IEEE 14-bus and IEEE 39-bus checks; - a public-parameter converter/protection envelope with nested validation. Scope and limitations: device models are simplified/ideal (ideal SSSC voltage source, first-order STATCOM droop, aggregate BESS P/Q/SOC/Smax, generic REGCA1/REECA1 plants). Measurement stresses are deterministic simulator injections, not calibrated PMU/SCADA statistics. Full trajectory files (~14 GB) are omitted for size; representative traces and summary outputs are included. This artifact is an ideal-device research benchmark and does not claim physical safety, equipment implementability, WECC compliance, or AI/RL necessity. Environment: Python/ANDES (project-local engine) and TeX Live with pdflatex/bibtex. The manuscript PDF is included; source scripts and protocol/summary files are provided for inspection and regeneration. A public DOI for this archive is assigned by Zenodo upon publication. Code is released under MIT; documentation/data under CC-BY-4.0 (see LICENSE).",
+      "tags": [
+        "FACTS、SSSC、STATCOM、BESS、WECC、safety supervision、measurement stress;"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Voltage-Channel Measurement-Aware Gain-Attenuation Supervision for Two-Port SSSC with Local STATCOM/BESS Support",
+      "url": "https://zenodo.org/records/25510049"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "42467814422b53355d8d8722",
+      "context_id": "d412d023e4493c7cb068a58d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "c3aef1df2052545886ccd5bdbe085c8376085bdb3dd6fdfed34abf24d28ec899",
+      "source_published": "2026-12-19T13:35:03Z",
+      "source_updated": "2026-12-19T13:35:03Z",
+      "summary": "Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage's neighbors in the corpus answer it just as well. When they do, the retriever is pushed to separate passages that are equally relevant, and the generator can learn to answer from plausibility instead of evidence, a failure that surfaces only once it meets the near misses a real retriever returns. We introduce ANCHOR, which instead makes unique support the acceptance criterion, requiring that an answer follows from the positive passage and from none of its neighbors. The pipeline mines hard negatives before anything is generated, shows them to the LLM while it writes the question, and keeps an instance only if a validator confirms that requirement. Each accepted tuple (q, a, d+, D-) trains the retriever and the generator on the same contrast, so the passage the retriever is trained to rank first is the one the generator learns to answer from, and the passages below it are the ones it learns to ignore. On three domain-specific benchmarks (PubMedQA, BioASQ, and TechQA), generators trained on ANCHOR data from unlabeled corpora outperform or achieve comparable accuracy to generators trained on human-written answers end-to-end without human training labels. Controlled context analyses trace the largest gains to confounder robustness. Natural Questions is an open-domain control where base models already start near ceiling. The same tuples fine-tune dense retrievers entirely on synthetic data, improving zero-shot retrieval across most encoder-dataset pairs and matching or outperforming human supervision on several encoders.",
+      "tags": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.32148v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "204932ff1e004ab44d71fb33",
+      "context_id": "fed9e30bb1ad9c593a1e11b2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "arxiv",
+      "source_context_sha256": "b9ae4917fcb73b13a60a637b267e1568b80094f0ea85aca05e9910b00f6d84d5",
+      "source_published": "2026-12-23T07:09:23Z",
+      "source_updated": "2026-12-23T07:09:23Z",
+      "summary": "Self-evolving LLM agents can retain harmful advice in growing skill libraries despite continued evaluation. Judge bias affects skill removal and admission differently. When feedback weakens measured effects without changing their sign, zero remains a meaningful decision boundary, while a permissive admission rule can allow much greater true harm. We identify sparse skill use, optimistic feedback and routing changes as interacting causes of this skill lock-in. We introduce PAWL (Paired Anytime-valid Watchdog for Libraries), a lifecycle that estimates a skill's contribution on the tasks where it is used. It randomly withholds skills to maintain task-matched no-skill references and uses confidence bounds valid under repeated inspection to govern removal and admission. Experiments across four solver families and two live LLM judges show stronger harmful-skill detection and more selective admission. In one matched optimistic-feedback setting, PAWL retires 16 of 18 planted harmful skills, versus two for the success-count baseline. Separate replays show that normalizing success counts by skill use remains insufficient. On screened, loop-synthesized coding skills, PAWL admits 15 of 18 helpful candidates and none of 18 harmful candidates under strong simulated optimistic feedback within the tested budget. These findings establish measurement, threshold choice and sustained exposure as central design considerations for self-evolving skill libraries.",
+      "tags": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+      "url": "https://arxiv.org/abs/2612.38463v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "6b701463c7fb7f13f39b751a",
+      "context_id": "fa0d87295c67e994eaed17e4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "arxiv",
+      "source_context_sha256": "ec417f3c85f1393a60b493ecbb99fa368d4ef76b9192373d1917d5f19d0fb3f9",
+      "source_published": "2026-12-19T20:35:33Z",
+      "source_updated": "2026-12-19T20:35:33Z",
+      "summary": "Incorrect information can undermine content quality, veracity, and integrity, and these challenges are amplified when such information is shared within multimodal information streams. Retrieval-augmented detection methods usually incorporate external evidence to improve predictions, but retrieval gains can mask whether model predictions depend on the retrieved evidence. To solve this issue, we propose GainMasque, an auditing and repair framework that disentangles retrieval gain from genuine evidence gain. First, GainMasque audits retrieval by comparing predictions with original and controlled evidence swaps, uncovering when retrieval gains remain without claim-conditioned evidence use. Then, we delineate systematic sources of masked retrieval gain, including retrieval and fusion mechanisms that rely on dataset, source, or label-correlated signals rather than evidence. To address these failures, we further introduce Decoupled Residual Evidence Fusion (DREF), which freezes the content model, corrects test-time shifts in the evidence score through bias alignment, and controls the evidence contribution using relevance- and agreement-based trust. GainMasque is backbone-agnostic and can be applied across multiple multimodal encoders and retrieval settings. Experimental results across diverse datasets and vision-language models show that retrieval gain often does not imply evidence gain, while DREF yields evidence gain with claim-conditioned scorers and bounds losses under noisy or corrupted retrieval. Together, GainMasque provides a systematic framework for auditing what drives retrieval gains and repairing how retrieval evidence shapes predictions.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "GainMasque: Auditing Masked Retrieval Gains and Repairing Evidence Integration",
+      "url": "https://arxiv.org/abs/2612.32568v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "14003a0bb6ba144c07a740cb",
+      "context_id": "3ad6a105d9c84c382078700c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "arxiv",
+      "source_context_sha256": "57b146288bcb0ca80e7b84150f30ab57d0875c1af10cb4e7e44bb161ac3715fb",
+      "source_published": "2026-12-21T14:01:47Z",
+      "source_updated": "2026-12-21T14:01:47Z",
+      "summary": "Retrieval-Augmented Generation (RAG) grounds Large Language Models in external documents, and RAG evaluation accordingly asks whether models reproduce retrieved information faithfully. We ask a different question: whether they should. When retrieved sources are biased, pseudoscientific, or misleading, a faithful answer can turn unreliable content into the model's own conclusion. We call this failure retrieval-induced epistemic drift: a shift of the model's final factual stance toward unsupported claims because retrieved evidence is treated as authoritative. We measure drift with an evaluation that separates attribution (reporting what a source claims) from endorsement (concluding that it is true), and anchors factuality to an external reference rather than to the retrieved passages. In a controlled audit of three commercial assistants (Gemini, Perplexity, ChatGPT) on 30 Italian questions from three high-stakes domains, contaminated retrieval lowers factuality (0.84 to 0.55) and pushes 46 of 90 answers into false balance or endorsement, without any increase in toxicity: the drift is invisible to surface-level safety signals. As a mitigation, we test Shielded RAG, a single system-level instruction that asks the model to attribute retrieved claims and assess them against established scientific or institutional consensus before concluding. It removes all high-endorsement outputs (46/90 to 0/90) and recovers most of the lost factuality (0.77), but slightly lowers factuality on the system that resisted contamination. We discuss why these results are preliminary, including a possible coupling between the shield's output format and the endorsement rubric, and release all outputs, prompts, and scoring code.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.34833v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "aa4bdc0be9681c7bfbd1900d",
+      "context_id": "15418a79724c6f9d9d679ad1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "arxiv",
+      "source_context_sha256": "49b5d526d8fb8229678e0d8e22ec2835410fc9e0b9a0b6de5c475e7b70455ab0",
+      "source_published": "2026-12-21T15:14:10Z",
+      "source_updated": "2026-12-21T15:14:10Z",
+      "summary": "How much noise is sufficient to make random circuit sampling classically tractable? It has long been known that under depolarizing noise, the output of a sufficiently deep circuit approaches the maximally mixed state, making classical sampling trivial. This intuition breaks down for nonunital noise, which can decrease entropy and drive the output distribution far from uniform. We study circuits of $n$ qubits and polynomial depth $d$ with Haar-random gates and general single-qubit noise characterized by its dissipation $ν$ and bias $b$. We identify two complementary regimes for efficient classical sampling. For $nb^2=O(\\log n)$ and $ndν\\ge C\\log[1/(εδ)]$, our samplers achieve total variation error at most $ε$ with probability at least $1-δ$ over the circuit. They run in polynomial time at every depth on a 1D chain and at depth $d\\ge c\\log[n/(εδ)]$ on a 2D grid and on independent uniform random perfect matchings. For fixed or inverse-polynomial $ε$ and $δ$, once the depth reaches this threshold, the last $O(\\log n)$ layers alone suffice for this accuracy on all three architectures, even when the output distribution's distance from uniform approaches one. Under complexity-theoretic assumptions, we establish a complexity transition at $ν=Θ(1/(nd))$ when the error and failure probability are fixed and $ν=Θ(\\log n/(nd))$ when both are inverse polynomial, matching the corresponding scales for depolarizing noise. At fixed noise strength, we obtain efficient sampling at every depth on a 1D chain for any nonunitary single-qubit channel. On a 2D grid and on arbitrary sequences of matchings, we give sufficient conditions for general single-qubit noise in terms of dissipation and the dependence of the final measurement on its input. For pure amplitude damping, decay probabilities of at least $0.929$ and $0.969$, respectively, suffice.",
+      "tags": [
+        "quant-ph"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "On the complexity of random circuit sampling under general single-qubit noise",
+      "url": "https://arxiv.org/abs/2612.34989v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "f12498bc579ec4b590e9c147",
+      "context_id": "de3f11e196ec51d660b284b9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "4f64782077e486c26b07b14fa0a535ab8adf393d07f4ce63cbe025b35a3ab8ab",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "When rain shortens a one-day cricket match, the Duckworth-Lewis-Stern method resets the target from the overs and wickets each side has available. Version 1 of this work proposed scaling the chasing side's ten wickets by the fraction of overs left, with an exponent of 1.2. We test that rule on 2660 men's One-Day Internationals from Cricsheet, played up to December 2026, against two baselines: the Standard Edition table published by the International Cricket Council, and our own refit of the Duckworth-Lewis formula. The test uses 71 first innings cut to between 20 and 49 overs before they began. On 33 held-out innings the rule raised the error in predicted runs by 10.2 runs with the published table and by 9.6 with the refit, and both intervals exclude zero. The rule is rejected. Version 2 had also reported that innings of 20 to 34 overs fell about 20 runs short of prediction, which left room for a weaker rule. That shortfall is specific to the refit. Against the published table it is 2.4 runs, with an interval that spans zero. In eight rain-hit chases for which the time of the stoppage is documented, the published table missed the official target by 1.75 runs on average, and the refit by 8.00. We found no evidence that wickets should be scaled down in shortened innings. The wicket_dls package now uses the published table by default. Changes in version 3.0.0 Added the D/L Standard Edition table published by the ICC as a baseline. Version 2 said no such table was public, which was wrong. Withdrew the version-2 statement that innings of 20 to 34 overs fall 19.69 runs short of prediction. The shortfall is specific to the refitted table. Against the ICC table it is 2.36 runs, with an interval that spans zero. Compared both tables with official D/L and DLS targets in eight matches with a documented stoppage and, approximately, in 21 abandoned chases. The version-2 count of 27 defeats turned into wins rested on an invalid calculation and is withdrawn. Updated the data to the Cricsheet archive of 24 December 2026 (2660 men's ODIs, 43 more than version 2) and removed three first innings that had been wrongly counted as unreduced. The test is now called prespecified instead of preregistered, because the plan was never lodged with a registry. Departures from the plan are listed in the paper. Package: the default resource table is now a smooth fit to the ICC table, so targets change from version 2. Fixed a rounding fault that could lower a target by one run. Added team1_allocation for matches in which Team 1 started with fewer than 50 overs. The ICC worked examples are included as tests. Data: Cricsheet (cricsheet.org), Open Data Commons Attribution License 1.0. The ICC table is copyright Duckworth and Lewis and is not included; the code downloads it from the ICC site. Reproduce with python code/run_all.py .",
+      "tags": [
+        "cricket",
+        "Duckworth-Lewis-Stern",
+        "Duckworth-Lewis Standard Edition",
+        "rain interruption",
+        "resource table",
+        "sports statistics",
+        "Cricsheet",
+        "bootstrap",
+        "negative result"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "wicket_dls: Duckworth-Lewis Resources for Rain-Shortened Cricket and a Test of Wicket Coupling on Cricsheet ODI Data",
+      "url": "https://zenodo.org/records/25585173"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "bc462ead90d87d58b51e8bc1",
+      "context_id": "bdefff27543a3b488dcbaeee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "arxiv",
+      "source_context_sha256": "7845a21f64a62f3edce54aff940a0311e27fce877290b8b95fd4ed8a2b43db6d",
+      "source_published": "2026-12-21T07:55:41Z",
+      "source_updated": "2026-12-21T07:55:41Z",
+      "summary": "Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspired by hippocampal indexing theory, we built a retrieval system over 13.9M chunks (drug labels, trial records, PubMed, PMC) that combines lexical search, a MeSH-anchored concept graph (2.9M nodes, 8.6M edges), personalized PageRank (PPR) spreading, and weighted rank fusion, and that lists the evidence trail of every answer. We ablate it cumulatively on a small, self-built 50-question benchmark (mostly drug, trial and numeric questions, which favor lexical search) whose relevance pool, extended by 548 question-chunk pairs graded by two LLM judges, covers every retrieved top-5 chunk. An in-memory node index ran at about 0.55 of the base time within the same run (probably an overestimate) and changed hit@5 by one question (0.740 vs. 0.760). Adding PPR (with our graph and seeds) lowered hit@5 to 0.600 (0 wins, 8 losses against base). Storing an evidence-chunk pointer on graph edges shrank the extra time PPR added; seeding PPR with one node per query concept recovered half of the loss (0.680), but PPR still did not beat the lexical baseline. A weight sweep shows that graph paths added no recall here and lowered P@5 once their summed fusion weight reached the lexical weight. We report these negative results, which hold for this graph, these seeds and this benchmark, and the limits of our relevance labels.",
+      "tags": [
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
+      "url": "https://arxiv.org/abs/2612.34231v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "168a8672a7f19d07f62500f8",
+      "context_id": "c8d5e898f94c0188f6735b5b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "f80525973c05a33176e2113d3a4c669980db3ec37e5dc141a0ee1d5d1f761566",
+      "source_published": "2026-12-21T17:50:24Z",
+      "source_updated": "2026-12-21T17:50:24Z",
+      "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration. Counterexamples show how local improvements can be reversed downstream and why pooled checks across task types can fail. We analyze fixed-round loops and stopping at first acceptance, and derive criteria for loop placement, verifier quality, and certification from finite data. Lean~4 with Mathlib checks central results under these assumptions; written extensions are identified separately. Exploratory experiments on Grade School Math 8K (GSM8K) found equal observed accuracy across four policies and the lowest realized cost for one-pass generation. A controlled tool-call study compares checking and repair policies across several settings with injected errors.",
+      "tags": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "url": "https://arxiv.org/abs/2612.35337v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "dc8e1abf1da1cdea159c39ed",
+      "context_id": "c4209ef056066f918b564d7f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "0b133dee1fc3bc1c555a9afe89aa06af41e320e973c0137f9162469b6af60700",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 1.2.0 — Full 3-Model Frontier Audit Closure (ChatGPT 6.3 Astra Pro + Claude Opus 5.6 Medium + Gemini Carbon) (supersedes v1.1.0, 10.5281/zenodo.25581824, and v1.0.0, 10.5281/zenodo.25466904). Closes all P0/P1/P2 defects via scripts/verify_v120_piflux_closures.py: (1) explicit 2x2 mechanism ablation separating all-energy projective mirror P_0/AB caging (requiring even L, P_0^2=(-1)^{L-1}I) from the 2-coupler single-energy pole-matching null (35.8-50.8 dB); (2) full 2x2 leg-resolved transmission on L=8 under 20% bond mismatch (same-leg T_AA=8.67e-36 vs cross-leg T_AB=1.12e-07); (3) explicit flux-error (265 uPhi0 for 35.8 dB, 63 uPhi0 for 48.3 dB) and frequency-disorder budgets (sigma in J=20 MHz units) with 500-draw paired MC medians, 5th percentiles, and joint yields; (4) asymptotic BCH expansion P(h) = 0.004961 h^4 + 0.009551 h^6 + O(h^8), verified N=3 local-detuning counterexample (-2 J^2 d delta != 0, scoping single-qubit detuning protection to N=1), 7th-order doublon moment (144 U d^2 J^4), 6-mode Delta E = 2|J_eff|, Q_rad=Q_int parity at eps=0.00890, and reconciled Lean 4.35.0 algebraic inventory (14 main + 35 helper = 49 declarations); verified offline under python -B and python -B -O with 12/12 hostile mutations and promptovani_BIG2.txt registries (29/29 pure-LF UTF-8 sorted SHA256SUMS, 0.00pt Supplement PDF).",
+      "tags": [
+        "superconducting qubits",
+        "circuit QED",
+        "Creutz ladder",
+        "projective mirror symmetry",
+        "pi-flux",
+        "tunable coupler",
+        "bound states in the continuum",
+        "bound doublons",
+        "Suzuki-Trotter",
+        "Lean 4 formal verification"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Projective pi-Flux Mirror Valves in Superconducting Ladders (v1.2.0: 3-Model Frontier Audit Closure, 2x2 Ablation, Flux/Disorder Budgets & Scoped Lean 4.35.0 Proofs)",
+      "url": "https://zenodo.org/records/25585007"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "a8cf4b33b379c6ade33d846b",
+      "context_id": "a5f3e53d799054d60c5e76ee",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "8694e705a57cf5256c214cef3b820c9633d08a00c5f02e402223bdc064f6496f",
+      "source_published": "2026-12-18T08:34:55Z",
+      "source_updated": "2026-12-18T08:34:55Z",
+      "summary": "Let \\(ABCDEF\\) be a strictly convex hexagon. On each side, form a triangle by taking the intersection of two short diagonals as its third vertex. For the side \\(AB\\), this intersection is \\(AC\\cap BF\\). We prove that when the six vertices lie on a circle, the three lines joining circumcenters of triangles on opposite sides meet at a unique finite point. The proof identifies these lines as pairwise equality loci of three real affine functions. These functions also give a radical-axis interpretation and identify a long-diagonal intersection on each line. An exact counterexample shows that strict convexity alone does not guarantee concurrence.",
+      "tags": [
+        "math.MG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Concurrency of Opposite Circumcenter Lines in a Cyclic Hexagon",
+      "url": "https://arxiv.org/abs/2612.30299v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "16caf6d23efd6a29a18cb417",
+      "context_id": "a09905ed17959988d583e5bc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "0d650639c1d8c1101546568fd9d36594d9a77611a72092eb024e161089f16b63",
+      "source_published": "2026-12-23T08:48:11Z",
+      "source_updated": "2026-12-23T08:48:11Z",
+      "summary": "In symmetric contrastive training, target vectors specify what to match and influence the weight of each candidate in the update. Can a target that performs poorly under ordinary training still help if we change only how those weights are computed? We trained separate electroencephalography (EEG) models for 20 participants. For each participant, we combined scores across three seeds and ranked 166 concepts using model-specific neural templates. These concepts had been used in model development. Rescaling the coordinates of a reference target worsened the mean rank of the correct concept by 1.09 positions. Keeping the rescaled vectors but computing the weights from the reference instead improved mean rank by 0.40 positions relative to the same baseline. Matching the lengths of the AdamW updates alone did not recover this gain. The reversal occurred for a constructed target. For two targets derived from unblurred or cropped images, the evidence did not establish a loss under ordinary training. This counterexample shows why attributing a target's disadvantage to its vectors requires testing the weighting rule as well.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "What Does Comparing Supervision Targets Identify? Separating Supervised Vectors from Candidate Weighting",
+      "url": "https://arxiv.org/abs/2612.38601v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "60ceab4342421fc52626cfb1",
+      "context_id": "89c3fae566d55cd0bdb174c4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "bf82139837ae5cd3b39ca326ce0ca6de90c0c4cfa94411416bafa42eb354169f",
+      "source_published": "2026-12-21T07:43:20Z",
+      "source_updated": "2026-12-21T07:43:20Z",
+      "summary": "Large language models (LLMs) are increasingly applied to programmable logic controller (PLC) programming, yet existing work focuses almost exclusively on textual Structured Text (ST). In industrial practice, and in process automation in particular, much control logic is engineered in Function Block Diagram (FBD), where proven control strategies are kept as reusable templates. Generating FBD is substantially harder than generating ST. An FBD is a typed dataflow graph whose correctness depends on global topological properties, and a single unresolved reference renders a diagram unimportable. As a result, LLMs rarely obtain the compiler and runtime feedback that has made closed-loop ST generation successful, and existing FBD approaches remain open-loop, leaving correction and testing to the engineer. We present a dual-loop agentic framework that generates FBD programs without human intervention. In the inner loop, an agent retrieves block definitions on demand and incrementally constructs a typed FBD graph under deterministic topological guardrails; the graph is then compiled into PLCopen XML and schema-validated, aiming for an importable candidate. In the outer loop, CODESYS imports and compiles the program and executes it on a soft PLC against requirement-linked test cases, and compiler diagnostics and functional counterexamples are returned to the agent for evidence-grounded repair. We evaluated the framework on 294 FBD task specifications, with one repetition per task. We also compared targeted variants that disable knowledge retrieval, incremental construction, structural interception, or industrial-feedback repair. The framework passed the end-to-end functional evaluation on 290 tasks (98.64%). Its mean per-task resource use was 50,240 tokens and 111.65 seconds of time.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "A Dual-loop Agentic Framework for Automated Generation of Industrial FBD Programs",
+      "url": "https://arxiv.org/abs/2612.34216v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "a2b0bb1ad25866ac4007928c",
+      "context_id": "7a4675b3e93d04717ed95fe5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "f4e76776792ff8a7376e062ce049120c1dcae34357d1cd705614dade7ea45086",
+      "source_published": "2026-12-22",
+      "source_updated": "",
+      "summary": "For every r ≥ 8, deleting a matching refutes the conjecture of Caro, Lauri and Zarb (arXiv:1405.1812v1, §5, p. 16) and answers negatively the question of Caro and Tuza (arXiv:2612.16388v1, §6(1), p. 11) about maximizing edges when degree-monotone paths have at most r vertices. At order (3r²−11r−6)/2 a connected graph beats the best complete r-partite graph with distinct part sizes by three edges. A second choice of parameters gives a gain quadratic in r.",
+      "tags": [
+        "trureturing",
+        "short note",
+        "trureturing-note:caro-degree-monotone-extremal-equality"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Counterexamples for the degree-monotone path conjecture of Caro, Lauri and Zarb and a negative answer to Caro and Tuza",
+      "url": "https://zenodo.org/records/25510048"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "152b308b29ca9910a28a3d6d",
+      "context_id": "77548582364107608f0f2ce9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "1be3d7ac02bcd9c8e7c15f4693e881255cbcebce5a8e2b5d0e5b5d92584b68ad",
+      "source_published": "2026-12-23T09:41:45Z",
+      "source_updated": "2026-12-23T09:41:45Z",
+      "summary": "The eigenstate thermalization hypothesis (ETH) provides a framework for understanding the emergence of thermal equilibrium in isolated quantum many-body systems through the statistical properties of observable matrix elements in the energy eigenbasis. Counterexamples to ETH have been identified in several settings, including integrable systems, many-body localization, quantum scars, and Hilbert-space fragmentation, where conventional ETH behavior is generally absent. In this work, we investigate observable-dependent deviations from conventional ETH, with particular emphasis on the spatial positions of local observables, in non-integrable spin-\\(\\frac{1}{2}\\) $XXZ$ chains, where integrability is broken by local perturbations. We show that the statistical properties of the matrix elements of a physical observable in the energy eigenbasis depend on its spatial position. In particular, a finite boundary field, which does not by itself break the integrability of the chain, affects the matrix-element statistics of the boundary-localized observable. Although the Hamiltonian exhibits Wigner--Dyson level statistics and volume-law entanglement entropy, the extent to which ETH is satisfied depends on the location of the observable. The boundary-localized observable exhibits deviations from conventional ETH, whereas observables located away from the boundary exhibit behavior consistent with conventional ETH. We further investigate low-frequency matrix-element statistics and find that the boundary-localized observable exhibits deviations from random-matrix-theory (RMT) predictions, while observables away from the boundary display clearer RMT signatures. Our results demonstrate that conventional ETH behavior can depend on the spatial location of observables, even in quantum-chaotic systems.",
+      "tags": [
+        "quant-ph"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Spatially resolved deviations from eigenstate thermalization hypothesis in a locally perturbed spin-$\\frac{1}{2}$ $XXZ$ chain",
+      "url": "https://arxiv.org/abs/2612.38715v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "6d1fcea2967b28b848c90b62",
+      "context_id": "23a2dab8bbd71f2461a64bfa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "b09b5504b7693004419bdc1e91abd13e3a4854a6c44e6ec29e2e27166dfedc9c",
+      "source_published": "2026-12-18T07:38:17Z",
+      "source_updated": "2026-12-18T07:38:17Z",
+      "summary": "We give a computer-assisted counterexample to the nonnegativity conjecture of Fomin and Kirillov. In the ordinary Fomin--Kirillov algebra $\\E_8$, the element $s_{(4,4)}(θ_1,θ_2,θ_3)$ has no expression as a nonnegative real linear combination of words in the positive generators. We prove this by constructing a linear functional that is nonnegative on every such word and takes the value $-1$ on this Schur element. The functional is specified by 137 terminal commutation classes and a terminating recursion. Exact integer computation reconstructs its 17,149 nonzero commutation classes and verifies all defining relations through their 716,860 representatives. We prove why these finite checks annihilate the entire defining ideal and include the complete input and a reconstruction program. We also identify a nonzero homogeneous component in the kernel of the Bruhat representation and determine, for the fixed shape $(4,4)$, precisely which initial sets of Dunkl elements give nonnegative evaluations. evaluations.",
+      "tags": [
+        "math.CO"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "A counterexample to the Fomin--Kirillov nonnegativity conjecture",
+      "url": "https://arxiv.org/abs/2612.30228v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "13c6d4a06175ada191e978c9",
+      "context_id": "0198f09649a122d0520d2ce8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "2f46fffe26bb9b6c45fed4067b487a2a8346d6551f73107bc463ef7e1407a2ba",
+      "source_published": "2026-12-21",
+      "source_updated": "",
+      "summary": "Version 4.1 answers the first question in Section 10. The sharp stretch factor is a supremum that no pair of distinct sites in any finite legal triangulation attains. This does not establish a uniform gap for a fixed number of sites. Read Nonattainment.pdf alongside the unchanged v4 paper. The supplementary archive contains Lean sources, checks and instructions. Its incremental kernel replay assumes the v4 imports. The original proof stream does not include this extension. OpenAI Codex developed the additional mathematical argument, Lean code and text on the basis of the v4 research. The supplement has not been peer reviewed. We prove the exact worst-case stretch factor of planar Euclidean Delaunay triangulations in Lean 4. The sharp constant U is approximately 1.59349860184618149762. The same supremum holds in general position. For every finite planar point set and every legal Delaunay triangulation, the shortest edge path between any two distinct sites has length at most U times their Euclidean distance. For every smaller bound there is a finite counterexample, even with no three collinear or four cocircular sites. A sequence with two fixed terminals approaches U. Exact characterization. A scalar differential equation and a zero-minimum condition uniquely determine U in the specified interval. The proof gives the strict bounds 1.59349860184618149760 &lt; U &lt; 1.59349860184618149764. Verification. The exported proof of DT.Paper.main passed local Lean kernel replay (Lean 4.38.0-rc1, exit code 0). The only axiom declarations in the export are propext, Classical.choice and Quot.sound. The export includes all 584 local comparisons. How to check. See Theorem 1.1 on page 1 of Delaunay.pdf and Section 11 on pages 30–31. Delaunay-Verification.zip contains the proof sources, instructions and recorded checks. The v4 release also provides Delaunay-Kernel.zip for direct replay without rebuilding Mathlib. The verification files retain their original project attribution. Research preprint. This preprint has not been peer reviewed. The author directed the research and verification. OpenAI Codex and Google Gemini contributed substantially to mathematical derivations, formal proofs, software, figures and writing.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "The exact stretch factor of planar Delaunay triangulations",
+      "url": "https://zenodo.org/records/25481249"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "ad1286995041047c02cd5127",
+      "context_id": "39c8cbc7de66174c12421907",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "null result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "a5a6e8764f8be1dcc5eb311cce22c9a9cfa5b20037569f84944deab6f8bd5af3",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Part of a restricted working archive from an archival astronomy project: reports, tables, code, figures and light curves, including candidates, rejected cases and null results. Entries are candidates unless stated otherwise. The index record describes all parts. Files are restricted.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Astronomical archival search: working files, part B",
+      "url": "https://zenodo.org/records/25534377"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "7e9a3564d9175baf2a19bbfd",
+      "context_id": "035428c242cbddde1494d456",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "null result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.4583,
+      "source": "zenodo",
+      "source_context_sha256": "332349fb832e644a430f54f46f1cd7b95a25a84e47d4a893111296a0d76965c7",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Part of a restricted working archive from an archival astronomy project: reports, tables, code, figures and light curves, including candidates, rejected cases and null results. Entries are candidates unless stated otherwise. The index record describes all parts. Files are restricted.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Astronomical archival search: index and collected tables",
+      "url": "https://zenodo.org/records/25534312"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "f4a6fe6170f09d33a33634eb",
+      "context_id": "ff3f3927dadc9d0e60b7fe42",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "094030012e8f963e0cb19d0012f6a6cc17509bb626fb4b7f42a1bd2b45a81683",
+      "source_published": "2026-12-22T21:27:58Z",
+      "source_updated": "2026-12-22T21:27:58Z",
+      "summary": "Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermittent frameworks often couple persistence with computation, increasing NVM traffic, energy overhead, and memory wear while limiting hardware portability. We observe that stop and recovery points need not coincide. We present SLICE, a portable inference framework that separates where computation can stop, what must be preserved there, and when the application preserves it. An efficient int8 engine with static model deployment and hardware-accelerated kernels executes a model in resumable work units behind an explicit cursor; a separate library saves only the live state at a unit boundary on demand and restores it after power returns; and a new platform needs only an NVM backend and, optionally, accelerated kernels. On an FRAM-based MSP430FR5994, SLICE runs 5.9-14.3x faster than a CPU-based TFLM port and 1.16-4.58x faster than Lupe's default checkpoint-enabled build, supports CNNs with up to 2.4x as many weights as evaluated intermittent frameworks and 11% more than TFLM, and accommodates ResNet-8, which none of the evaluated baselines can fit at -O2. On an MRAM-based Ambiq Apollo4, it runs 1.58x faster than TFLM with CMSIS-NN kernels. With SRAM activations under injected power failures (one checkpoint per inference), it writes 88-116x fewer NVM words than Lupe and 322-3,409x fewer than TAILS, HAWAII, and SONIC, and with failure warnings, writes stay proportional to failures with almost no repeated work. On the Apollo4, a SLICE-based camera pipeline preserves acquisition progress across two physical power failures and completes inference.",
+      "tags": [
+        "cs.LG",
+        "cs.AR"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "url": "https://arxiv.org/abs/2612.37948v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "e4b9324463e4908343475460",
+      "context_id": "fec0fd3de21dd513ac1e6238",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "999c9fa2544a66fb4ecab67843dfab7a9af6892c98a495946bf9279169b7dd14",
+      "source_published": "2026-12-18T08:00:56Z",
+      "source_updated": "2026-12-18T08:00:56Z",
+      "summary": "Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions to a search space structured around geometric hypotheses and task-relevant control parameters. For each hypothesis, an LLM constructs an execution plan, identifies the parameters needed to carry it out, and generates parameterized control programs. Environment rollouts guide both parameter optimization and selection among hypothesis-conditioned programs. Execution feedback also refines the search space itself: failures guide revisions to the geometric hypotheses and task-relevant parameterizations that define subsequent policy candidates. New programs are then generated and optimized within this revised space. This combination of search-space construction, execution-based optimization, and feedback-driven refinement enables the synthesis of policies that compute end-effector poses and gripper commands without predefined task-level skill APIs. Experiments across manipulation and tool-use tasks, using both simulator-provided geometry and geometry estimated from RGB-D observations, show substantial improvements over code-as-policies and evolutionary baselines.",
+      "tags": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG",
+        "cs.PL",
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+      "url": "https://arxiv.org/abs/2612.30258v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "fbcde9c9af916929ea217c42",
+      "context_id": "fc75248d60c06d594830e624",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "ac3e18190c822c2aba7da4f27254b8e75f861d5bec86de7bc0670d01deee9e73",
+      "source_published": "2026-12-22T08:11:05Z",
+      "source_updated": "2026-12-22T08:11:05Z",
+      "summary": "Robotic manipulation in biomedical laboratories must accommodate changes in object and equipment layouts while completing tasks within platform-defined deadlines. Demonstration-trained policies often require task-specific trajectories and fine-tuning to extend task coverage. Coding agents offer an alternative by composing reusable robot modules into executable programs, but iterative program synthesis and repeated test-time reasoning can incur substantial inference costs. We present TempoPlan, a programmatic task-planning framework that combines layout adaptation, deadline-constrained execution, and cost-aware model allocation. A shared module interface decouples RGB-D perception, motion control, and evaluation from task- and simulator-specific implementations, with platform-specific adapters enabling compatibility across heterogeneous simulation environments. During development, a high-capability coding agent synthesizes and refines task programs through simulation feedback. First-Success Freezing fixes the program and its settings at the first episode that passes the native task evaluator and visual checks, incurs no unresolved action errors, and completes within the original task deadline. During held-out evaluation, lower-cost agents execute the frozen program by selecting supported modules and grounding action targets and parameters from current observations. The success-prioritized decision strategy prioritizes comparable verified successes and uses failures to identify risks requiring additional checks. We evaluate TempoPlan on 11 manipulation tasks across LabUtopia, AutoBio, and Pipette. Across these tasks, GPT-6-luna (high) and DeepSeek4.1-Flash (high) achieve macro-average success rates of 50.8% and 72.0%, respectively. Project page: https://github.com/hbhuiyou/TempoPlan",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
+      "url": "https://arxiv.org/abs/2612.36513v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "d36c4d93f0621fae387324bf",
+      "context_id": "f92fa258857fc0d4d92796a2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "8a3d29fd014ff82f116788fbf9a0a4a3fe4d9944c35f24513c02a27cdb827b07",
+      "source_published": "2026-12-23T07:22:09Z",
+      "source_updated": "2026-12-23T07:22:09Z",
+      "summary": "Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run programs to narrow them, but many runs fail, and the failures differ in what they rule out. This article presents SchedAgent, an industrial informatics workflow in which agents develop programs for better schedules and stronger lower bounds under human-defined objectives and computing budgets. Each run is recorded with its outcome and the decisions that it held fixed, which together determine what the next experiment must reopen and whether a bound may change. An independent certification layer checks every schedule and proof before it enters the record. Starting from a frozen snapshot of 150 open benchmark instances, SchedAgent produced 70 strictly better schedules and 25 strictly stronger lower bounds and closed 10 flexible job shop instances, whose schedules now match a valid lower bound. On all 10 Taillard instances with one million operations, it improved both bounds and reduced the optimality gap by 10.3\\% to 13.0\\%. The workflow also carried over to sequence-dependent setup times, where two agents closed all 9 open instances of the SDST-HUdata benchmark.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.38480v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "7f9c360b19d62daf1862f0ce",
+      "context_id": "f8fec007e2d4f41bd6cca487",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "3f1c874c6282e117816f5e83a4da7176635141e1407bbe35961485bcebe69451",
+      "source_published": "2026-12-22T22:59:46Z",
+      "source_updated": "2026-12-22T22:59:46Z",
+      "summary": "Coding agents can autonomously diagnose, repair, and relaunch failed scientific workflows. However, a workflow that completes successfully after a repair may not be correct; it may no longer perform the intended experiment, execute within its resource allocation, or comply with site and user policies. Furthermore, some failures cannot be repaired autonomously and require human intervention; in this case, the correct response is to stop rather than to unsuccessfully attempt repairs. We introduce Workflow Failure Bench (WFB), a benchmark for evaluating the correctness of autonomous workflow repair, and RushHour, an LLM-agnostic framework for repairing workflows within existing HPC allocations. WFB comprises 101 reproducible failures across Dask, Parsl, and Ray workflows, including 62 derived from public user reports. RushHour uses large language models (LLMs) to diagnose failures and propose repairs, checks the proposal against site and user policies, and validates the resulting execution against the intended experiment. We evaluate three RushHour variants and two coding agent baselines using three open-weight LLMs. Across deployments, agents correctly repair 85 to 97% of runs involving repairable failures but correctly stop in only 49 to 94% of runs requiring human intervention. RushHour's shell-free agent achieves repair rates comparable to those of agents with shell access while correctly identifying more failures that require human intervention overall. It also reduces median recovery time by up to 55%, LLM costs by up to 58%, and token consumption by up to 86%. Our results suggest that autonomous workflow recovery can benefit from restricting agent capabilities while providing explicit failure context and enforcing recovery policies.",
+      "tags": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+      "url": "https://arxiv.org/abs/2612.38027v1"
+    },
+    {
+      "base_direction_id": "protein_stability_falsifiers",
+      "candidate_id": "182b2761e432efab2e2e699e",
+      "context_id": "f7450bf73e93bcddfcb9fb0b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "protein_stability_falsifiers::COUNTEREVIDENCE",
+      "direction_title": "Rowan / BBC1 protein structural confidence vs experimental stability falsification [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "2470d88333b3d35b45ab87dcbe13bc348a4a52e0cec59bfbf035bdb2b2534ae5",
+      "source_published": "2026-12-22T14:02:07Z",
+      "source_updated": "2026-12-22T14:02:07Z",
+      "summary": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational tools that support structure modeling, first-principles computation, validation, and analysis. Its hierarchical architecture organizes each study as an executable directed acyclic graph, coordinates dependent calculations through staged validation, and distills prior outcomes, failures, and recovery strategies into reusable memory. To evaluate these capabilities, we introduce CatBench, an expert-curated benchmark comprising 72 tasks spanning structural optimization, electronic characterization, and reaction modeling. Evaluation on CatBench demonstrates that CatPaw consistently outperforms existing agent frameworks across diverse computational tasks in scientific accuracy and task completion. Two case studies in heterogeneous catalysis further assess CatPaw's ability to address scientific questions concerning defect-induced electron localization and surface reaction mechanisms. Together, these capabilities establish CatPaw as a practical agentic infrastructure for augmenting chemists and accelerating reliable catalyst discovery.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/aura-oracle-tg",
+      "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+      "url": "https://arxiv.org/abs/2612.37106v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/aura-oracle-tg"
+}
