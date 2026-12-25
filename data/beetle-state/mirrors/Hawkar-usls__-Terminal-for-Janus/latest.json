@@ -1,17 +1,17 @@
 {
-  "batch_id": "169ba9886a81acdb6543",
+  "batch_id": "fe6cfb443bb65ffcfcf5",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b9b4f9b9f7c2886309bab979",
-      "context_id": "0172f60a09098f7f77544aa3",
+      "candidate_id": "4afc2bf0e5be724759689ca4",
+      "context_id": "8c1a258dda3eb024b196866b",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
       "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
       "firewall": [
         "ROUTED_NE_VERIFIED",
@@ -21,24 +21,417 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode",
+        "inverse",
+        "inversion",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.25,
+      "source": "arxiv",
+      "source_context_sha256": "72e750e847d9e12d33e5b961f4a7831fbd22dd8a9ccdff04d11b7602d8026316",
+      "source_published": "2026-12-24T06:13:04Z",
+      "source_updated": "2026-12-24T06:13:04Z",
+      "summary": "We study the data-driven selection of regularization parameters in variational methods for inverse problems, formulated as a finite-sum bilevel optimization problem. The upper-level loss is defined only implicitly through the reconstruction operator, and is in general neither smooth nor convex. We propose two variance-reduced zeroth-order proximal methods, BiLZOSVRG and BiLZOSPIDER, which use only function values, each requiring one possibly inexact lower-level reconstruction, and need neither hypergradients nor differentiability of the reconstruction operator. Assuming only Lipschitz continuity of the component losses, we derive explicit parameter choices and non-asymptotic complexity bounds, first for a smoothed surrogate and then, after a single proximal postprocessing step, for a composite Goldstein stationarity measure of the original problem. We show that these bounds are preserved up to constants under inexact, possibly biased, lower-level solutions of controlled accuracy, and give computable stopping criteria for strongly convex lower-level problems. Numerical experiments on a bilevel ridge problem and on source inversion for the Laplace equation show that, for a smooth upper-level loss, both methods reach substantially higher accuracy than tuned zeroth-order stochastic gradient descent within the same budget of lower-level solves. For a nonsmooth loss, the SVRG variant retains an advantage, whereas the recursive variant does not.",
+      "tags": [
+        "math.OC",
+        "cs.LG",
+        "eess.IV"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Stochastic variance reduction methods for bilevel learning in inverse problems",
+      "url": "https://arxiv.org/abs/2612.40397v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "1ef611689faf8a77c48d71d3",
+      "context_id": "d15a011a4b5cd1303a969aa0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion",
+        "recovery"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0,
+      "source": "arxiv",
+      "source_context_sha256": "5fe9435deda9b834effa688acebfcc58dbaea50b4d7efdb8eaaf3a402ab8be6a",
+      "source_published": "2026-12-24T17:36:52Z",
+      "source_updated": "2026-12-24T17:36:52Z",
+      "summary": "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models, motivating neural surrogates as efficient alternatives to accurate numerical solvers. However, even when a surrogate closely approximates a numerical solver in $L^2$, using it as the forward model can yield highly inaccurate parameter estimates. Here, we study gradient-based minimization of observation error for parameter inversion and propose training neural surrogates using the leading eigenvectors of an amortized Fisher information matrix. The resulting Fisher-informed Neural Operator (FINO) is a derivative-informed neural operator that learns the forward model Jacobian only along directions relevant to maximum likelihood optimization. For computational efficiency, FINO uses randomized SVD to obtain an amortized set of Fisher-information eigenvectors. Our theoretical analysis relates Fisher directions to maximum-likelihood estimate recovery and characterizes how the effective rank of the inverse problem Jacobian enters through spectral truncation and conditioning. We evaluate FINO across seven inverse problems spanning Darcy flow, Navier--Stokes at different Reynolds numbers, Burgers at multiple grid resolutions, and seismic imaging. The results highlight the value of derivative supervision at high effective Fisher rank, where inverse sensitivity spans many parameter directions. On Navier--Stokes at $Re=100$, FINO reduces mean parameter RMSE by $42.8\\%$ relative to FNO trained only with $L^2$ and achieves lower RMSE than all five baselines. Controlled spectral decay experiments support this mechanism, while training set sweeps show that informative supervision directions enable better recovery from fewer training examples. The additional offline cost can be spread across repeated inversions.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+      "url": "https://arxiv.org/abs/2612.41307v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "3e7a2dd64a74c39c675d17e9",
+      "context_id": "b2289d49b78f8c4dfbcd6772",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inversion",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "0de5d03736ec02a68802a20e87e902350433f02c79feb9cd846ee1e59cca57e9",
+      "source_published": "2026-12-24T05:51:33Z",
+      "source_updated": "2026-12-24T05:51:33Z",
+      "summary": "In organic light-emitting diodes (OLEDs), the emission zone (EZ)--the spatial distribution of radiatively recombining excitons--governs efficiency, emission spectrum, and operational stability, yet identifying it within the multilayer cavity structure remains challenging. The sensing-layer method is invasive, laborious, and demanding for top-emitting and tandem OLEDs--important display architectures. Spectral decomposition avoids sensing layers, but multi-angle implementations require complex measurements, and single-spectrum implementations, demonstrated for specific stacks, leave general validity conditions undefined. Here, we identify when such reconstruction remains valid and build on it to present Single-Shot Spectral Decomposition (S3D). S3D tunes only the thickness of a charge transport layer (CTL), keeping its material unchanged, to let cavity interference encode exciton position in the emission spectrum. This is enabled by the injection-limited EZ invariance principle: when interfacial injection barriers are > 0.2 eV, the EZ remains nearly unchanged even when the CTL is thickened beyond 200 nm. Tikhonov-regularized inversion then recovers the EZ from the single spectrum without assuming a predefined shape. We cross-validate S3D against the sensing-layer method in blue thermally activated delayed fluorescent OLEDs and demonstrate it in top-emitting, tandem, red phosphorescent, and narrowband OLEDs. S3D offers a non-invasive platform for mapping excited states in microcavity electroluminescent devices.",
+      "tags": [
+        "physics.optics",
+        "physics.app-ph"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes",
+      "url": "https://arxiv.org/abs/2612.40375v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "72bc4e621dc22156ed6db6d8",
+      "context_id": "33eff8f884440e1cb1baaedc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "5a2e1af0d1b22cadca836ff1b82a7fa27b4291ddca1052e74f944d5f3728642c",
+      "source_published": "2026-12-24T13:32:48Z",
+      "source_updated": "2026-12-24T13:32:48Z",
+      "summary": "We consider the inverse problem for a metric graph with Kirchhoff conditions at the interior vertices: to recover the edges, their lengths and the way they are connected from the response of the boundary to waves. For trees and for graphs with rationally independent edge lengths the problem is solved. Graphs with cycles and commensurable edge lengths are in general not covered by the known theorems, and for them the solution need not be unique. We present a finite procedure which works for every such graph. It yields all Kirchhoff graphs with the given response whose edge lengths are multiples of a given step, and thus decides whether the graph is determined by its response in this class. The procedure uses the amplitudes of the returning pulses and their arrival times, which are described by the eikonal algebra of the graph. The value of this algebra at the vertices gives a finite-dimensional space in which every vertex is represented by a vector, and the amplitudes give the operator of the random walk in this space. The graph is built from the boundary inwards, one time step after another, and every step is tested by the pulses which have had time to return from it. We describe two sources of non-uniqueness, which also occur for graphs without loops and parallel edges, show that an unknown potential on the edges does not prevent the graph from being found, and report computations with small and random graphs.",
+      "tags": [
+        "math-ph"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Reconstruction of Kirchhoff graphs with commensurable edge lengths from the boundary response and the eikonal algebra",
+      "url": "https://arxiv.org/abs/2612.40971v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "6df2feaf1596263930487117",
+      "context_id": "314536846ba7fb9a05ac7c17",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "arxiv",
+      "source_context_sha256": "1614bd945af19e073c67f59e3aa38bedd75e474a34c52d0746f4ec4eff7dfd61",
+      "source_published": "2026-12-24T01:34:22Z",
+      "source_updated": "2026-12-24T01:34:22Z",
+      "summary": "Pretrained diffusion models are powerful priors for inverse problems, but posterior sampling under nonlinear, and possibly non-differentiable, forward models remains challenging. We introduce diffusion waltz, an MCMC method that uses SDEdit-style noising-denoising as a proposal, corrected via Metropolis-Hastings to sample exactly from the posterior. We show that this sampling mechanism strictly generalizes preconditioned Crank-Nicolson (pCN) to learned prior settings, and, like pCN, can sample from the posterior without ever evaluating the prior density. To accelerate convergence of data misfit, we further introduce conditional noising, which injects observation information directly into the proposal while preserving exactness. Across a range of nonlinear inverse problems, with or without access to gradients, diffusion waltz matches or outperforms existing baselines in reconstruction accuracy and uncertainty calibration.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps",
+      "url": "https://arxiv.org/abs/2612.40150v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "309bb0502c411816a8c863f5",
+      "context_id": "5de1add845b8bc20050ce725",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "af3b941d34e395dead1d012d43370fbfe18c3ade8970aaf6ad6bdce4e57accdc",
+      "source_published": "2026-12-24T11:14:18Z",
+      "source_updated": "2026-12-24T11:14:18Z",
+      "summary": "One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. Here we report a fully autonomous, closed-loop AI scientist that solves this inverse problem using an experience database to optimize measurement conditions, optical models and inversion tools, guided by a four-dimensional oracle in digital-twin space. The oracle evaluates every option against ground truth, rarely available experimentally. A 186-dimensional vector derived from sample analysis retrieves analogous twins, from which a large language model (LLM) makes scientific decisions. Powered by one million twins with over 100 million oracle verdicts and a state-of-the-art LLM, the AI scientist achieved expert-level pass rates on 118 real samples without prior information, halving analysis time and outperforming less experienced human analysts. The ability to solve a forward problem can thus be transformed, through large-scale experience, into the ability to solve its inverse.",
+      "tags": [
+        "physics.optics"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
+      "url": "https://arxiv.org/abs/2612.40791v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "75a297092b1fa0d6cd006a05",
+      "context_id": "ca471fac4ed64efc6acf15bc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "decentralized",
         "multi-agent"
       ],
-      "mirror_lens": "COUNTEREVIDENCE",
+      "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.25,
+      "score": 6.0,
       "source": "arxiv",
-      "source_context_sha256": "e36e83e020a3168504f2ef8c8fee593acc28becf59b7092270db8f51f68dbb6c",
-      "source_published": "2026-12-24T02:43:14Z",
-      "source_updated": "2026-12-24T02:43:14Z",
-      "summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.",
+      "source_context_sha256": "ce9e9d802e938cd5ae9ceb4ce4efad8778b865b884f186301dca13e6057f0949",
+      "source_published": "2026-12-24T12:40:07Z",
+      "source_updated": "2026-12-24T12:40:07Z",
+      "summary": "Diffusion policies are promising for cooperative multi-agent reinforcement learning (MARL) because they can represent multimodal joint action distributions. However, existing methods supervise only the final executed action, leaving intermediate denoising steps unguided. This causes poor coordination when agents execute their denoising processes independently. We propose DiMAC, a novel diffusion-based offline MARL framework that injects centralized coordination supervision directly into the denoising process. The core component is a Denoising Process Critic (DPC) that evaluates intermediate denoising states according to their expected contribution to the eventual coordinated joint action. DiMAC further employs coalition value decomposition to translate centralized process values into decentralized agent-wise and pairwise guidance signals, along with reliability weighting to emphasize more stable denoising steps. This design preserves the Centralized Training with Decentralized Execution (CTDE) paradigm while optimizing coordination throughout the entire action generation process. Experiments on MPE and SMAC benchmarks show that DiMAC substantially outperforms prior offline MARL and diffusion-based methods.",
       "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.40912v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "2b85169668a742e6508ab9dc",
+      "context_id": "e9b32920b98fbff21394ea36",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "bed0d5b6d70cace2d8ebcf9bfbb92488a10a862eb3bb8960a6b7becdd7b8ed5b",
+      "source_published": "2026-12-24T13:45:31Z",
+      "source_updated": "2026-12-24T13:45:31Z",
+      "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+      "tags": [
+        "cs.AI",
         "cs.CL"
       ],
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-      "url": "https://arxiv.org/abs/2612.40208v1"
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "url": "https://arxiv.org/abs/2612.40984v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "9e768ce9e8b1b2800508c944",
+      "context_id": "d8ddb5398a800d0c3ac3ac92",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bidirectional",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "f8170553253fadc637f66aed083babff715fa610b919d4df89a15d8f0fc61079",
+      "source_published": "2026-12-24T18:44:24Z",
+      "source_updated": "2026-12-24T18:44:24Z",
+      "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned on the anchor, the unmasked source stream, and its own history. Task-specific 3D RoPE layouts support this decoupled design, allowing target identity editing and background preservation to be coordinated without masks or pose skeletons. To bridge short-clip training and long-horizon inference, we combine reverse-paired real supervision, history corruption, and periodic anchor refresh to improve supervision quality and alleviate exposure bias. Finally, we pair four-step DMD with stage-aligned history conditioning and wavefront scheduling to emit one chunk per concurrent forward round after pipeline fill, reaching real-time 768p generation.",
+      "tags": [
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "url": "https://arxiv.org/abs/2612.41409v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "46fa917b1d493edadca1ab51",
+      "context_id": "e4ed2d8d2ee4e21da86a1435",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "multi-agent",
+        "recovery"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "880038eafede5abcc06f1c55d47e131ed585042f4df90ed238cf56948b50a05d",
+      "source_published": "2026-12-24T03:11:46Z",
+      "source_updated": "2026-12-24T03:11:46Z",
+      "summary": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
+      "tags": [
+        "cs.AI",
+        "cs.LO",
+        "cs.MA"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+      "url": "https://arxiv.org/abs/2612.40230v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "04ee8cf2a14a01c783639277",
+      "context_id": "e38c968a8cbbf1e675d3d38d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "recovery"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "cc1fbe2c09feb3b2f9e7a24555973010e39ef86b14066fc25dca8c8aabce76ec",
+      "source_published": "2026-12-24T10:29:30Z",
+      "source_updated": "2026-12-24T10:29:30Z",
+      "summary": "Joint-Embedding Predictive Architecture (JEPA) offers a promising route to model-based control by predicting future latent dynamics. Current approaches mainly adopt one-step prediction objectives, which fail to capture the long-term latent transitions for action recovery. In this work, we introduce LS-JEPA, an end-to-end latent world model that jointly learns forward and inverse dynamics across Long Short-term temporal scales. Specifically, LS-JEPA combines one-step prediction with fixed-horizon autoregressive rollout, while an endpoint-conditioned action decoder reconstructs both individual actions and multi-step action sequences from latent displacements. These complementary objectives encourage predictive, action-relevant representations and directly connect latent transitions to control. Furthermore, the learned one-step and multi-step inverse mappings can be naturally used for fast latent planning during the inference time. We propose a Test-Time Replanning (TTR) strategy in which a goal-directed action sequence is decoded and then a one-step correction from a fresh observation is applied to refine the action. Extensive experiments are conducted to validate our proposed approach. The results show that LS-JEPA achieves the state-of-the-art results with 96.00%, 100.00%, 99.67%, and 100.00% on Push-T, OGBench-Cube, Reacher, and Two-Room, respectively, yielding a macro-average of 98.92% with only 11ms of planning time per decision. These results suggest that jointly learning Long Short-Term forward and inverse dynamics with our proposed TTR strategy enjoys both the accuracy and efficiency for latent planning.",
+      "tags": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
+      "url": "https://arxiv.org/abs/2612.40732v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "4ae0f8267b0a221aa20a52d8",
+      "context_id": "b6b9ec257548dcc81a669cd5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::REVERSE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "recovery"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "f23dc74ac80f4440b65c1b4a106db66ecaa50c78d4129d5cbc68b84f1d4f63b2",
+      "source_published": "2026-12-24T14:48:21Z",
+      "source_updated": "2026-12-24T14:48:21Z",
+      "summary": "Many real materials such as porous rocks, polymers, biological tissues, and layered composites do not conduct heat instantly as classical Fourier theory predicts. Instead, their temperature evolution depends on past history and is modeled by partial di erential equations (PDEs) with Caputo, mobile/immobile, tempered, or general convolution-type time derivatives. In experimental science and engineering, we frequently face the inverse problem: we know the form of the heat equation and record temperature or ux at a sensor, and we want to recover an unknown time-dependent reaction rate q(t) or an internal heat source f(t). While the mathematical theory of these inverse problems is rich and active, researchers have lacked a lightweight, general-purpose software library to solve them without writing custom code for every kernel and boundary condition. In this paper, we present invheat (v0.1.2), a pure-Python (NumPy/SciPy) package for direct and inverse 1D classical and nonlocal-in-time heat equations focused on time dependent coe cients and sources. The package handles ve memory-kernel families, arbi trary linear boundary conditions (Dirichlet, Neumann, Robin), and seven time-series sensor observation types (interior point, weighted spatial integral, boundary temperatures, bound ary uxes, and custom linear functionals). Exact gradients of the Tikhonov-regularized mis t functional are computed in just two O(Nx) tridiagonal PDE sweeps one forward in time and one backward discrete adjoint sweep avoiding slow nite-di erence sensitiv ity loops. We verify invheat against exact analytical benchmarks across multiple kernels, noisy measurements, and simultaneous two-sensor recovery of (q(t),f(t)). Source code, tu torials, and interactive notebooks are freely available at https://github.com/durdiev15/ inverse_pde_solver.",
+      "tags": [
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "invheat: An Open-Source Python Package for Direct and Inverse Problems in Classical and Fractional Heat Equations",
+      "url": "https://arxiv.org/abs/2612.41076v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -145,43 +538,6 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
       "url": "https://arxiv.org/abs/2612.40912v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "15045904b5e5d3d0ed96f42f",
-      "context_id": "a59d4bb8e1506d8c928a6aa9",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "failure mode"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "bb6d628f08b09e2222fe984ede038b30105cbf4ba44e359ecc1c48ee476b9a48",
-      "source_published": "2026-12-24T09:04:12Z",
-      "source_updated": "2026-12-24T09:04:12Z",
-      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-weight framework that generates synthetic EHR instructions and omission-focused rubrics from de-identified patient timelines (137 EHRs, 640 instructions; USD 2.81 per instruction). We compared how the resulting AI-written benchmark ranked 18 closed- and open-weight LLMs against a mirrored benchmark of 37 instructions whose rubrics three board-certified physicians independently curated through a clinician-in-the-loop AI workflow. Model rankings closely matched clinician rankings across all 137 records (Spearman correlation 0.95; 95% percentile interval, 0.82 to 0.96) and on the 37 shared charts (0.92; 0.80 to 0.95). Omissions were more frequent on instructions requiring synthesis across time points or facts (odds ratio [OR] 1.43; 95% CI, 1.24 to 1.65), with longer prompts (OR 1.59 per doubling; 1.43 to 1.76), and when required evidence started in the middle third of the prompt (OR 1.26; 1.10 to 1.44). In completed responses, 74.0% of omissions lacked the required fact in both prose and citations. Even the best-performing model (Claude Opus 5.5) committed 0.47 omissions per instruction (95% CI, 0.37 to 0.58). Cutting omissions per instruction from 1.40 to 0.47 required nearly 40-fold higher inference spend (USD 13.63 to USD 538.68 per 1,000 instructions). We release BlindSpot to scale EHR omission evaluation and expose persistent failure modes in LLM instruction following over longitudinal EHRs.",
-      "tags": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
-      "url": "https://arxiv.org/abs/2612.40628v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -325,8 +681,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "5d475e8c0f8217290359490c",
-      "context_id": "058b02644d63ed6ae801335d",
+      "candidate_id": "2a111781860e8bf843a02786",
+      "context_id": "feb5de349f54193c8f16cac7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -340,27 +696,138 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "counterexample"
+        "failure"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.5833,
+      "score": 4.2917,
       "source": "arxiv",
-      "source_context_sha256": "65b46884205088391d0ce839a7f750a651a824dc6ca0af9a20dd3299cd1b14af",
-      "source_published": "2026-12-24T07:33:17Z",
-      "source_updated": "2026-12-24T07:33:17Z",
-      "summary": "An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility. Four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction through submission. We use this observation to audit individual successes offline. We change one unqueried tool response, preserve every logged return, and recompute the verdict by enumerating the permitted solutions. This search recovers the four observed cases and identifies two more, both from pairs the agent solved on both sides. Each counterexample names a query that would distinguish the two worlds. Across all 15 successes, the six flagged cases comprise five refusals and one solution. For a data curator, the missing query offers a way to review a stopping decision while retaining useful examples of tool use.",
+      "source_context_sha256": "9d6cddf4b63fb55801adda9e4844eb91a83092c9ee09ad08f02ba0531ca9080b",
+      "source_published": "2026-12-24T13:23:04Z",
+      "source_updated": "2026-12-24T13:23:04Z",
+      "summary": "Land registry systems are critical e-government services for protecting property rights and ensuring transaction security. Traditional centralised, database-based systems have significant disadvantages, such as a single point of failure, the risk of data manipulation, and limited auditability. This study proposes a permissioned, blockchain-based, decentralised land registry system integrating Hyperledger Fabric and InterPlanetary File System (IPFS) technologies. Large land deed documents are stored on IPFS, while content identifiers (CIDs) and transaction metadata are kept in the Hyperledger Fabric ledger. A working, web-based prototype has been developed to demonstrate the feasibility of the proposed architecture. In addition, a formal security model has been created for the system; document integrity and record accuracy have been formally analysed and supported by functional validation tests. The results demonstrate that the proposed approach offers a secure and feasible digital land registry infrastructure.",
       "tags": [
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS",
+      "url": "https://arxiv.org/abs/2612.40962v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "3dc92ce6300a41944fba0810",
+      "context_id": "e55537916a08cf78ba649d39",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "a06e335c809c58f84d972e301ee0712f1a3cb6dbb76c1dbecb0fb6c4cd90a1cb",
+      "source_published": "2026-12-24T12:45:23Z",
+      "source_updated": "2026-12-24T12:45:23Z",
+      "summary": "Motivated by reports of tool-using agents acting without permission, we study why such failures can persist even when training rewards only compliant outcomes. In paired simulations where one record determines whether to act or seek approval, we prove that the violation rate on denied requests is at least the fraction of authorized requests completed successfully without checking. Yet a correct guess earns as much as a decision based on evidence, and rare denials give the agent few opportunities to learn when to stop. Replaying the same tool calls under both conditions identifies informative checks that we can reward or insert into other training episodes. On DojoGrant, 8/32 runs of tuned Group Relative Policy Optimization (GRPO) failed to check consistently, compared with none when we inserted checks from peer episodes. Reducing the share of denied training requests from half to 0.05 raised violation risk in all 5 settings across 4 model families, mainly because agents acted despite evidence of denial. Giving denied requests more weight in GRPO partially reversed this increase.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.40924v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "88ff5441506fece70da91deb",
+      "context_id": "da63cdf40c52efbf8b61de12",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "7d40e78c1e590a1c4ab5c2585ba42c6bd817c25178a27d64594d4b88a24ffc10",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Replication package (v2, JSEP major revision) for REMAP: Rule Enhanced Migration Agent for CI/CD Pipeline (instantiated as J2G for migrating Declarative Jenkins pipelines to GitHub Actions). Contents of reproduction_v2.zip : Full implementation of REMAP / J2G (tree-sitter Jenkinsfile parser, DAG-based deterministic transpiler, Milvus RAG retriever, LLM synthesizer, and containerized act execution-feedback loop) and verbatim prompt templates. Baseline implementations: B1 (Raw LLM), B2 (GitHub Actions Importer), and B3 ( LLM + actionlint static-linting loop). 87-repository multi-language benchmark dataset (403 unique stages) and the 47-repository zero-leakage split manifest. Blinded cross-family semantic auditor, human calibration protocols and results (M2 and RQ3), frozen RQ3 failure taxonomy ( REMAP-RQ3-Taxonomy-v1.1 ), and evaluation/plotting scripts.",
+      "tags": [
+        "CI/CD",
+        "Pipeline Migration",
+        "Jenkins",
+        "GitHub Actions",
+        "Large Language Models",
+        "Replication Package"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
+      "url": "https://zenodo.org/records/25622298"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f1df1e889b1b2b998c976a08",
+      "context_id": "c75434297f17d89c0e5cce3a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "6953f013fdb81b1528b7fcb80fe252bc307e3242444ea98dd65dce26e44e2983",
+      "source_published": "2026-12-24T17:11:27Z",
+      "source_updated": "2026-12-24T17:11:27Z",
+      "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+      "tags": [
+        "cs.CV",
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
-      "url": "https://arxiv.org/abs/2612.40487v1"
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "url": "https://arxiv.org/abs/2612.41273v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "df90135c341913c5b2d1c9aa",
-      "context_id": "bfc56b790d3b125f3346c63f",
+      "candidate_id": "1dd2f6d8228140e33f1cfe0e",
+      "context_id": "c4e7425735b6890bb03078fd",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -374,59 +841,26 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "multi-agent"
+        "failure"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "e4c39243d524986e0877712667d8b624f069f96f974bc8562fe54ad5ef87bc42",
-      "source_published": "2026-12-24T08:22:09Z",
-      "source_updated": "2026-12-24T08:22:09Z",
-      "summary": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\\% to 90.0\\% and reduces exploration overlap by 38.3\\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.",
+      "score": 4.2917,
+      "source": "zenodo",
+      "source_context_sha256": "f22a5550bd5a34220a3c8a815d7271547318f224044d959c6824d092e34c1639",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "A representation of an offset in a finite abelian group defines a route at every source by translation. For cyclotomic columns in the field with p⁶ elements we obtain a Poisson law for independent scalar choices in the covering window. We then give a deterministic online rule that represents nonzero requests by three fresh columns per request within each batch of size &lfloor;&gamma;(p&sup2; &minus; p + 1)&rfloor;, for fixed 0 &lt; &gamma; &lt; 1/3 and sufficiently large p. The rule tolerates temporary failures and controls every interval of s requests at energy cost O(sʳ + s^(2r)/p⁶) simultaneously for a fixed range of orders. Reserving recently used columns also bounds port loads across batch boundaries. On offsets requiring three hops, the online port load approaches the fractional offline optimum for long streams as the batch fraction tends to one third. For offline routing we obtain a group-valued obstruction to low congestion, a rounding bound and exact three-hop certificates. Lean 4 verifies the unused-capacity obstruction and checks six routing certificates in the cyclic group of order 211.",
       "tags": [
-        "cs.AI",
-        "cs.MA",
-        "cs.RO"
+        "Online selection",
+        "Cayley networks",
+        "Additive energy",
+        "Temporary failures",
+        "Congestion"
       ],
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-      "url": "https://arxiv.org/abs/2612.40565v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "dd72f0e2485dbe005d00847b",
-      "context_id": "ad8e3a1ad7ecdb94a87d791c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "d4853dfbc5f6a44d3b7dae0782ddb4041d78a9175f102e3ce32fa85d6ecf27b7",
-      "source_published": "2026-12-23T23:03:29Z",
-      "source_updated": "2026-12-23T23:03:29Z",
-      "summary": "In multi-agent reinforcement learning (MARL), behavioral diversity among agents is crucial when a task requires them to pursue distinct goals, cover different areas, or take on asymmetric roles. Existing methods induce this diversity by modifying the training objective or the policy architecture, often at the cost of extra structural and hyperparameter complexity. We instead induce diversity through training dynamics alone, via temporal parameter sharing: agents first pre-train a single shared, homogeneous policy, then split into independently trained, heterogeneous policies initialized from it. We formalize the choice of how long to pre-train homogeneously as a bilevel optimization problem. Since its non-convex lower level cannot be differentiated through, we solve it with Bayesian optimization over the switch point, an approach we call BOSS (Bayesian Optimization for Shared-to-Split training). Across three multi-agent tasks (dispersion, navigation, and predator-prey) with two MARL algorithms (IPPO and MADDPG), BOSS matches or even exceeds DiCo, a state-of-the-art diversity-control baseline evaluated at its own best published configuration, without any change to the policy architecture. The variation in the switch point found by BOSS tracks how symmetric each task's underlying coordination problem is, positioning the duration of homogeneous pre-training as an interpretable, previously underappreciated diagnostic of task structure rather than a hyperparameter to tune away.",
-      "tags": [
-        "cs.MA",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.40061v1"
+      "title": "Online Repair and Congestion in Cayley Networks",
+      "url": "https://zenodo.org/records/25606650"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -469,43 +903,6 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
       "url": "https://zenodo.org/records/25622298"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "dd72f0e2485dbe005d00847b",
-      "context_id": "96ab077862de5f6421df168b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.0833,
-      "source": "arxiv",
-      "source_context_sha256": "57a763a9d589fa3abbec263b4a8f5aa59f3de83b25db2582ac7ac3b8d9cf1dcd",
-      "source_published": "2026-12-23T23:03:29Z",
-      "source_updated": "2026-12-23T23:03:29Z",
-      "summary": "In multi-agent reinforcement learning (MARL), behavioral diversity among agents is crucial when a task requires them to pursue distinct goals, cover different areas, or take on asymmetric roles. Existing methods induce this diversity by modifying the training objective or the policy architecture, often at the cost of extra structural and hyperparameter complexity. We instead induce diversity through training dynamics alone, via temporal parameter sharing: agents first pre-train a single shared, homogeneous policy, then split into independently trained, heterogeneous policies initialized from it. We formalize the choice of how long to pre-train homogeneously as a bilevel optimization problem. Since its non-convex lower level cannot be differentiated through, we solve it with Bayesian optimization over the switch point, an approach we call BOSS (Bayesian Optimization for Shared-to-Split training). Across three multi-agent tasks (dispersion, navigation, and predator-prey) with two MARL algorithms (IPPO and MADDPG), BOSS matches or even exceeds DiCo, a state-of-the-art diversity-control baseline evaluated at its own best published configuration, without any change to the policy architecture. The variation in the switch point found by BOSS tracks how symmetric each task's underlying coordination problem is, positioning the duration of homogeneous pre-training as an interpretable, previously underappreciated diagnostic of task structure rather than a hyperparameter to tune away.",
-      "tags": [
-        "cs.MA",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Share First, Specialize Later: Temporal Parameter Sharing in Multi-Agent Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.40061v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -589,43 +986,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "46fa917b1d493edadca1ab51",
-      "context_id": "b535a88a3bb146cd007074e8",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
-      "source": "arxiv",
-      "source_context_sha256": "0e8791afc69031c29d9d8078d5793fd463d85972930072c6eab31711af5ad78c",
-      "source_published": "2026-12-24T03:11:46Z",
-      "source_updated": "2026-12-24T03:11:46Z",
-      "summary": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
-      "tags": [
-        "cs.AI",
-        "cs.LO",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-      "url": "https://arxiv.org/abs/2612.40230v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "5d85121f828f888b17b09fbc",
       "context_id": "924ed1f403d8795724a2e02b",
       "delivery_preview_only": true,
@@ -658,42 +1018,6 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "Financing Social Value: Private, Philanthropic, and State Capital",
       "url": "https://arxiv.org/abs/2612.40729v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b564076d1b144b62b457ae31",
-      "context_id": "f100ed0062e34d60b49756c4",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7917,
-      "source": "arxiv",
-      "source_context_sha256": "31528ff4712996adce8507f09c2e79c08609f4d5f419765de60c248d906255c7",
-      "source_published": "2026-12-24T03:52:53Z",
-      "source_updated": "2026-12-24T03:52:53Z",
-      "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
-      "tags": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
-      "url": "https://arxiv.org/abs/2612.40263v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -961,42 +1285,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "eee950116347e91c6396e0a0",
-      "context_id": "6cb68ecb3b857c1d5d97c30b",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "arxiv",
-      "source_context_sha256": "e79374617ecaaab25bedbe1090df2a2d77d285a08c02d2eee649e3c2a3cf116b",
-      "source_published": "2026-12-24T09:04:35Z",
-      "source_updated": "2026-12-24T09:04:35Z",
-      "summary": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure \"authorization amplification\" and construct a benchmark for evaluating it across common memory transformations. To prevent malicious memories from driving unauthorized tool calls, we present ATLAS-Scope, an authorization control plane that separates memory content from executable authority. It compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels spanning five models, two authorization benchmarks, and the AgentPoison, MINJA, and FragFuse attacks, ATLAS-Scope achieves an average unauthorized tool-call success rate (UTCS) of 0.84% and benign task success rate (BTS) of 95.56%, with 0% UTCS in eight panels.",
-      "tags": [
-        "cs.AI",
-        "cs.CR"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
-      "url": "https://arxiv.org/abs/2612.40629v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "6f1439cccd9cc3a6100439d5",
       "context_id": "4e39526a00c358cbedf06bd9",
       "delivery_preview_only": true,
@@ -1140,6 +1428,48 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "b2685eb3bc4c38ed4d0d434a",
+      "context_id": "bc462d0b35cf13bb87941f16",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "zenodo",
+      "source_context_sha256": "5d6127825dd591b013037599e4efee849a68db6849461771f4bbf862df854e29",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "FalsifyLab v0.2.0 adds nonlinear quadratic-basis support ( basis=poly2 ) and a complete 30-seed nonlinear physical simulation &amp; live DeepSeek LLM closed-loop benchmark suite. 30-Seed Nonlinear Physics Calibration (Chip CFD, Solid-State Battery Arrhenius, Wet-Lab Hill Kinetics) : 0.00% false rejection on true physics (alpha=0.01), 94.0%-100.0% zero-cost falsification power on unseen bad models, 100.0% linear misspecification red-light detection. 5-Generation Compounding Head-to-Head (5D Battery Arrhenius, 30 seeds) : .6k +/- .6k vs .2k (Greedy BO) vs .4k (Random DoE) vs ,080.0k (Naive Lab, -65.8%); 3.55x higher spectral blindspot coverage and 72.3% fewer physical crashes than Greedy BO. Live 5-Generation DeepSeek Autonomous Loop : 60/60 imprecise LLM physical equations falsified at 0 extra runs, cutting total R&amp;D spend from ,890,000 to ,500 (-73.9%, .396M saved). 4-Way Component Ablation (30 seeds) : Removing Failure-as-Signal increases crashes +83%; removing Joint Frontier cuts blindspot coverage 3.0x; removing Anytime-Valid calibration causes 10.0% sequential false rejections vs 0.0%.",
+      "tags": [
+        "experimental design",
+        "active falsification",
+        "autonomous labs",
+        "physical AI",
+        "joint information frontier",
+        "MCP",
+        "scientific discovery"
+      ],
+      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
+      "title": "FalsifyLab v0.2.0: The Incremental Falsification & Experiment Compounding Engine",
+      "url": "https://zenodo.org/records/25638751"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "f2a514f4ad0ac1d05319ff09",
       "context_id": "8e1f43cd320dab7fd291c002",
       "delivery_preview_only": true,
@@ -1249,85 +1579,6 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "Code and results for: Passing Guideline 14 does not make a saving defensible: Year-to-year variation in 850 metered buildings and a synthetic twin",
       "url": "https://zenodo.org/records/25628501"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "df90135c341913c5b2d1c9aa",
-      "context_id": "d8f6b824dcd047675fbacf39",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "ablation",
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "dc9c12279c4f08d4f6b4caf0fa234109fa24ea5f9d1ee8e3a340f42ceb1f00d6",
-      "source_published": "2026-12-24T08:22:09Z",
-      "source_updated": "2026-12-24T08:22:09Z",
-      "summary": "Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation framework that repurposes Chain-of-Thought (CoT) reasoning traces as an inter-agent communication channel, consisting of a negation-aware CoT Parser that extracts structured five-field messages (location, explored areas, observed objects, target status, and navigational intent) and a Coordinator that periodically injects these messages into the partner agent's prompt --- requiring no model retraining, shared maps, or centralized planning. Evaluation on 13 HM3D indoor scenes using Qwen2-VL-2B-Instruct with Habitat-Sim shows that adding a second agent improves success rate from 73.3\\% to 90.0\\% and reduces exploration overlap by 38.3\\%, though at the cost of lower path efficiency (SPL drops from 0.733 to 0.282) and increased steps to success (33.8 vs 19.0 for independent agents) due to communication overhead, with ablation studies identifying sync frequency $N{=}5$ as optimal and demonstrating that concise messages consistently outperform verbose ones. Our findings reveal that lightweight, structured communication protocols are preferable for VLM-based multi-agent coordination, as excessive communication frequency and message verbosity both degrade navigation performance.",
-      "tags": [
-        "cs.AI",
-        "cs.MA",
-        "cs.RO"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-      "url": "https://arxiv.org/abs/2612.40565v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f4d41d20ffb143bc3a6a94d9",
-      "context_id": "4175d385024fa7eac7235413",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.7917,
-      "source": "zenodo",
-      "source_context_sha256": "c61c86fe2e72524d9198ce221a069d28af290a742b502bffcd73d4790d5bf216",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "&nbsp; Executive Summary (20 Points) The atlas compiles 96 vertical 3:4 split-screen plates organized into six chapters spanning foundations, prime families, braids, skein brackets, surfaces/surgery, and referee synthesis. Classical knot embeddings K: S^1 -&gt; S^3 and crossing signs epsilon_c in {+1, -1} anchor the baseline geometric comparison on the left panel of each plate. Classical diagram writhe w = sum(epsilon_c) is explicitly contrasted against framed adjustments under Reidemeister moves RI, RII, and RIII. A 14-tier hierarchical sheath (k = 1..14) with directional alternation s_k = (-1)^(k-1) provides the physical-parametric calibration layer. Exponential dissipation weights w_k(alpha) = exp(-alpha*(k-1)) define an active core A_0.05(alpha) under the 5% dispersion cutoff. The effective tier count N_eff(alpha) tracks confinement erosion from 14 to 6 layers across increasing dissipation regimes. The non-probability calibration envelope Phi(alpha, theta) couples meeting angle theta to the weighted alternation ratio R_Lojjy(alpha). Normalized geometric writhe W_hat_Lojjy(K) eliminates false 4_1 resonance while preserving sign-reversal behavior on chiral knots. Balanced-sign knots (0_1, 4_1, 6_1) evaluate to zero under W_hat_Lojjy as a writhe-degeneracy limit rather than a theoretical failure. The parametric braid-trace discriminator J_Lojjy(K; alpha, theta) = Tr(rho_zeta(beta_K)) is designated as provisional pending Markov and Reidemeister invariance proofs. Dedicated audit tables track conjugation, stabilization, and parity gates on 0_1, 4_1, 6_1, and the chiral pair 3_1+ versus 3_1-. The adaptive skein bracket _hat_Lojjy incorporates W_skein with the dynamic dispersion threshold delta_eff(alpha) = delta_0*(1 - N_eff(alpha)/14). Classical recovery is respected in the zero-dissipation limit (delta_E_dissip -&gt; 0, alpha -&gt; alpha_0). Critical curves theta_c(alpha) and delta_c(alpha) map locked confinement regimes against permanent dispersion zones. Seifert surfaces, linking forms V, signatures sigma(K), and Dehn surgery p/q are cross-referenced against sheath slopes mu_tilde_Lojjy. The marginal diagnostic strip remains strictly outside the generation equations on every plate. C_Lojjy monitors phase-braid coupling, while Delta_mirror(K) = |J_Lojjy(K) - J_Lojjy(K_bar)| audits mirror-parity leakage. The energetic lock index eta_lock(alpha, theta) serves strictly as an atlas comparison metric, never as a topological invariant. All plate prompts use clean plain-text academic English formatting for direct copy-pasting into Microsoft Office without spacing corruption. Cover and title attribution is restricted exclusively to بروفيسور حميد عبد الرزاق حمادي الغانم with no institutional subtitles beneath the name.",
-      "tags": [
-        "mathematics",
-        "Lojjy Theory knot atlas braids Reidemeister moves writhe framing isotopy Seifert surfaces skein brac",
-        "normalized writhe chiral contrast trefoil figure-eight stevedore amphicheiral parity Markov invarian",
-        "dissipation sheaths exponential weights cutoff layers confinement erosion calibration envelope phase",
-        "Dehn surgery lens spaces linking forms signatures alternating matrices critical curves collapse thre",
-        "comparative plates split-screen geometry three-to-four aspect ratio visual atlas reference matrices ",
-        "mathematical modeling topological invariants parametric indices mirror diagnostics referee boundarie",
-        "Hamed Abdulrazzaq Hamade Alghanim theoretical mathematics interdisciplinary physics open science rep"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "THE LOJJY THEORY_ Mathematical Knot Theory in the Lojjy Framework_ A 96-Plate Comparative Visual Atlas",
-      "url": "https://zenodo.org/records/25617012"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1506,245 +1757,6 @@
       "target_repository": "Hawkar-usls/-Terminal-for-Janus",
       "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
       "url": "https://arxiv.org/abs/2612.41052v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b9b4f9b9f7c2886309bab979",
-      "context_id": "d86a6d9a55e2f9a458979413",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "ac319f4fce24da87dd40463903e421cfa71be35ceb8c3ad972a23eb0f73655ca",
-      "source_published": "2026-12-24T02:43:14Z",
-      "source_updated": "2026-12-24T02:43:14Z",
-      "summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.",
-      "tags": [
-        "cs.CL"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-      "url": "https://arxiv.org/abs/2612.40208v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "169a27e7df6e444f3102618d",
-      "context_id": "bc79a1c1ccfac417db3a1bfe",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "d9a3fe4894a14eb7698a62f8e5e30f3d1b326dd799f14516fa7bd0b4881d2038",
-      "source_published": "2026-12-24T01:00:24Z",
-      "source_updated": "2026-12-24T01:00:24Z",
-      "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.",
-      "tags": [
-        "cs.AI",
-        "cs.CY"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Agentic AI in Project Management",
-      "url": "https://arxiv.org/abs/2612.40131v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "08d1ab7c70eb666d9d4bb61e",
-      "context_id": "94b9fa85396107c62d714aba",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "a185a0677adbb9b0c821841e38576a9d3a9e976c740e7f80d4d5dbb813938a49",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "Overview. This is the public replication package for the manuscript &ldquo;Artificial Intelligence and Labor Market Power&rdquo; by Wei Liu, Eric Evans Osei Opoku, Kian Howe Ong, and Weili Liu. The paper studies how firms&rsquo; disclosure of artificial intelligence (AI) adoption relates to labor market power, measured by labor markdowns, using Chinese listed firms over the period 2009&ndash;2024. Contents. The package contains (i) the Stata do-files that reproduce all tables in the manuscript, with dofile/00_run.do as the master script; (ii) Python scripts that reproduce the two markdown figures; (iii) the final tables and figures reported in the paper (output/); (iv) a variable dictionary and two aggregate markdown summary files (data/); and (v) a README.md documenting the folder structure, data construction, software requirements, and an output-to-code map. Data availability. The firm-level data used in the analysis were obtained under academic licenses from CSMAR, CNRDS, the Wind Financial Terminal, and the National Bureau of Statistics of China, which do not permit redistribution. This public package therefore does not include the firm-level analysis dataset. Researchers with licensed access to the data can reconstruct the analysis dataset using the instructions and variable definitions provided in README.md and data/variable_dictionary.csv. Software and execution. Tables are produced in Stata 19 (tested with StataNow 19.5 SE) using ftools, reghdfe, ivreg2, ivreghdfe, estout, hdfe, and mmqreg. Figures are produced in Python 3 with pandas and matplotlib. From the package root, run do dofile/00_run.do in Stata, then python3 dofile/plot_cash_annual.py and python3 dofile/plot_cash_industries.py. Version. v1.0 (December 2026). License. Code: MIT License. Documentation and aggregate data files: Creative Commons Attribution 4.0 International (CC BY 4.0). Citation and contact. If you use this package, please cite the manuscript and this Zenodo record. Corresponding author contact details are given in the manuscript.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Replication package for \"Artificial Intelligence and Labor Market Power\"",
-      "url": "https://zenodo.org/records/25622890"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "169a27e7df6e444f3102618d",
-      "context_id": "2c5432732ef9f5b8e01afcf3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "07996608160788084e92a79b9252d0a0b59ce8bb0e3c2c962364026d916320a2",
-      "source_published": "2026-12-24T01:00:24Z",
-      "source_updated": "2026-12-24T01:00:24Z",
-      "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk. This study establishes a vendor-neutral conceptual taxonomy, formulates a reference architecture with four layers for multi-agent PM orchestration, and develops a risk-stratified governance framework grounded in Sociotechnical Systems (STS) theory. The study uses a hybrid methodology that combines conceptual theory-building with design science, in three phases: a literature synthesis, a typology based on cognitive and operational dimensions, and the construction of design artifacts. The resulting framework delineates discriminative, reactive generative, and stateful agentic AI paradigms, specifies the technical layers required for multi-agent coordination, and calibrates human oversight across three risk-stratified regimes to preserve human justificatory authorship. By bridging technical multi-agent engineering with organizational governance theory, this research provides a foundational theoretical apparatus, an architectural blueprint for Project Management Offices (PMOs), and three testable propositions to guide empirical inquiry.",
-      "tags": [
-        "cs.AI",
-        "cs.CY"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Agentic AI in Project Management",
-      "url": "https://arxiv.org/abs/2612.40131v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "c1735892aa9132e56164b643",
-      "context_id": "29191d83a4165c6dc13dde00",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "740742f662ec00d84519fdfd97e324f3fa993a969f7088d8f4d866e275ad410a",
-      "source_published": "2026-12-25",
-      "source_updated": "",
-      "summary": "This dataset contains all numerical results and analysis codes used to generate the figures in the study \"On the Physical Origin of Negative Cloud Water in the TKE-EDMF Boundary-Layer Scheme\".",
-      "tags": [],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Replication data: On the Physical Origin of Negative Cloud Water in the TKE-EDMF Boundary-Layer Scheme",
-      "url": "https://zenodo.org/records/25622677"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b564076d1b144b62b457ae31",
-      "context_id": "0b0806cf6b070ba17476b3b3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "4ea9f8700389511e41f90d1a1b9e2d11cdc6d980d72963243e44ab6362cfe99e",
-      "source_published": "2026-12-24T03:52:53Z",
-      "source_updated": "2026-12-24T03:52:53Z",
-      "summary": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
-      "tags": [
-        "cs.CR",
-        "cs.SE"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
-      "url": "https://arxiv.org/abs/2612.40263v1"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "46fa917b1d493edadca1ab51",
-      "context_id": "03e598ec70655dd8bc350334",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "multi-agent"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "arxiv",
-      "source_context_sha256": "5ce219ba9fa1e553cf35cf878577aeae367c901c7f0d72ea8eb7bc94fa81ab01",
-      "source_published": "2026-12-24T03:11:46Z",
-      "source_updated": "2026-12-24T03:11:46Z",
-      "summary": "A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Separated logs yield a rectangular envelope (Theorem 1), Level-0 Pareto antichains are exact for recovery (Theorem 2), and projected antichains $Quot_F$ form a strict $(r+1)$-level hierarchy (nonempty state domains) with one-step universal minimality on nonterminal beliefs ($r = |\\{i : K_i \\ge 1\\}|$; Theorem 3). For recovery plus singleton exact support $\\{E_{\\{i\\}}\\}$ or unique attribution $\\{Uniq_i\\}$, the exact quotients $Quot^{ex1}$ and $Quot^{uniq}$ (minimal on nonterminal beliefs; $G \\neq \\emptyset$) add $m$ bits or $m$ capped integers per state to Level 0 and are classified by $r$ (Theorem 4). A single fixed contract with $\\leq m+|S|$ actions, two observations, $\\{0,1\\}^m$-valued costs, and $O(|S|(|S|+m))$ transitions (exact $|S|(m+d)+d(r+1)$, $d = |S \\setminus (G \\cup F)|$) forces these quotients on nonterminal beliefs ($G \\neq \\emptyset$; Proposition 1). For unbounded-horizon strategy existence, $Rec_\\infty$ and $RecEx1_\\infty$ (progress) and $RecUniq_\\infty$ (aggregate enabling) are EXPTIME-complete for $m=1$ (binary $K_1$) and fixed $m$ (unary $K$), and 2EXPTIME-complete for $m=2$ (binary $K$, even with $\\{0,1\\}^2$-valued costs) and variable $m$ with $K = 1^m$ (Theorem 5, Corollary 1); under progress, $RecUniq_\\infty$ collapses to EXPTIME-complete even for variable $m$ and binary $K$ (Theorem 6). In synthetic benchmarks, $Quot^{uniq}$ and $Quot^{ex1}$ store fewer vector-equivalent entries than Level 1 and Full; uniform Level-0 recall gaps on $E_{\\{i\\}}$ are 5.2%--6.9% (below our 10% mark) and $Uniq_i$ episodes are rare (1.3%--1.7%).",
-      "tags": [
-        "cs.AI",
-        "cs.LO",
-        "cs.MA"
-      ],
-      "target_repository": "Hawkar-usls/-Terminal-for-Janus",
-      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-      "url": "https://arxiv.org/abs/2612.40230v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
