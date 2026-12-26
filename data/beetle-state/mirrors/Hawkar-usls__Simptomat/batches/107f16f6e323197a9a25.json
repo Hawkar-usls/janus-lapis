@@ -1,0 +1,1830 @@
+{
+  "batch_id": "107f16f6e323197a9a25",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "7adb9627b8ceeb5c14f177d4",
+      "context_id": "dd8e1efab850e442514dfa94",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure",
+        "fault localization"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.4167,
+      "source": "arxiv",
+      "source_context_sha256": "6fc208bf6fd4ebca13d39723a72fc55b9016961224fb8e656eca1ad1dc5005fe",
+      "source_published": "2026-12-16T15:41:45Z",
+      "source_updated": "2026-12-16T15:41:45Z",
+      "summary": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli. The three references validate one another in co-simulation, and each of them scores a separate task on the bug. In these tasks, the agent must localize the bug, write an assertion that detects it, and generate a stimulus that triggers it. In addition, design-comprehension probes on the six processor and SoC designs that contain the bugs show how well agents comprehend the RTL. In total, Triptych comprises 1,300 task instances over 122,888 lines of RTL. Seven LLM agents with repository-navigation tools localize the buggy module with 83.0% F1 on average but the buggy statements with 54.0%. They reach 61.4% on assertion generation and 46.5% on stimulus generation. Per-bug scores of the three tasks correlate weakly, with mean Spearman coefficients between 0.11 and 0.21. Therefore, for each bug, the score of one task is a weak proxy for the others, and Triptych reports all three.",
+      "tags": [
+        "cs.AR",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+      "url": "https://arxiv.org/abs/2612.26821v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "7f76afbbfe9a7f6775817ce3",
+      "context_id": "a188dff2d1be0a621ad7f38e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode",
+        "program repair"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.375,
+      "source": "arxiv",
+      "source_context_sha256": "a45d3390c7bf4d77431f76abc29802a2a730b360e1940b5af5643592a37a3c95",
+      "source_published": "2026-12-23T08:01:32Z",
+      "source_updated": "2026-12-23T08:01:32Z",
+      "summary": "Effective code retrieval -- identifying the code locations relevant to a given issue -- is a prerequisite for automated program repair. Current LLM agents explore a repository through free, multi-turn tool calls whose observations accumulate in the context as one linear trace; the retrieval state (what has been explored, what remains, which hypotheses are open) is held only implicitly by the LLM. We observe two recurring failures of such linear exploration: direction drift, where the LLM repeatedly explores already-covered regions, and premature termination, where retrieval stops before verifying critical hypotheses. We propose TreeRA, a tree-guided retrieval agent that keeps the retrieval state explicit and persistent: a search tree whose frontier and edge lifecycle are controlled by an external scheduler, while the LLM decides what to explore next. Retrieved code is annotated as evidence with modification priorities and synthesized into a summary whose file and line anchors are resolved against repository content. On SWE-bench Verified, TreeRA reaches 76.8% resolved, 2.8 percentage points over the same repair agent without it, and achieves higher localization precision than Agentless and LocAgent re-run with the same LLM (0.732 vs. 0.645 on the same instances). We further evaluate on SWE-bench Pro, with component ablations, tree-free agentic baselines and alternative scheduling policies, and analyze cost and the two failure modes on the trajectories.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "url": "https://arxiv.org/abs/2612.38524v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "d2d6cb478383c6be7b8dd8f9",
+      "context_id": "abeb214355c7f9d3f4c959ae",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "7234287afac4a813c7f8021f52db8137b1a3ec17511274153d351966b87893f6",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 1.2.0 — Full 3-Model Frontier Audit Closure (ChatGPT 6.3 Astra Pro + Claude Opus 5.6 Medium + Gemini Carbon) (supersedes v1.1.0, 10.5281/zenodo.25581528, and v1.0.0, 10.5281/zenodo.25497312). Recompiles main.tex at 0.00pt overfull with the 2 raw markdown bold tokens fixed, and closes all 4 Astra Pro P0 + 3 Claude Opus P0 defects via scripts/verify_v120_chebyshev_closures.py: (1) exact finite-size topological thresholds m/(2d) = 0.583, 0.713, 0.778, 0.847, 0.905 (L=2,3,4,6,10) with (3,2,2)-&gt;2 BICs and (1,10,2)-&gt;0 BICs; (2) exact algebraic counterexample d=1, m=sqrt(5), L=7, r=5, M=sigma_z giving Gamma = (10952*sqrt(5)/8984375)*lambda^4 (beta=4 != 2), scoping odd-r beta=2 to generic parameters; (3) r=1 phase-invariance failure (sigma_z beta=2 vs i*sigma_z beta=4), withdrawing the invalid [X,A]=-rA proof and restricting parity laws to r&gt;=2; (4) exact 8D mixture kernel M = I - (525/2843)*sigma_x (beta=4); (5) explicit withdrawal of the 5% disorder super-scaling claim (true open-system median Q collapses via Gamma ~ sigma^2/L^3); (6) inclusion of r=1 in exponential-tail analysis; and honest algebraic scoping of ChebyshevRangeRBICTheorems.lean (Lean 4.35.0, 0 sorryAx); verified offline under python -B and python -B -O with 12/12 hostile mutations and promptovani_BIG2.txt registries (20/20 pure-LF UTF-8 sorted SHA256SUMS, 0.00pt PDFs).",
+      "tags": [
+        "Bound states in the continuum",
+        "Quasi-BIC",
+        "SSH lattice",
+        "Peierls phase",
+        "Chebyshev polynomials",
+        "Resonator cavities",
+        "Lean 4"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Chebyshev-Parity Dichotomy in Range-r Quasi-BIC Cavities (v1.2.0: 3-Model Frontier Audit Closure, Exact Counterexamples, Disorder Withdrawal & Scoped Lean 4.35.0 Inventory)",
+      "url": "https://zenodo.org/records/25585031"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "32ad8e52289283257b588c4f",
+      "context_id": "a045fe2ad314a400df43acb3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.875,
+      "source": "zenodo",
+      "source_context_sha256": "8735e5b0eac3af7d72d37453a688c8cd118a356b89c2db523a5d0518b203368b",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "The line digraph of a directed graph D has a vertex for every arc of D and records which arcs may follow one another in a walk. In 1960 Harary and Norman showed that a digraph without sources or sinks can be recovered, up to isomorphism, from its line digraph. We ask what becomes of their theorem when isomorphism is replaced by color refinement, the 1-dimensional Weisfeiler&ndash;Leman algorithm, which sorts vertices repeatedly by the colors of their neighbors, and when a walk is forbidden to return at once along the way it came. Under color refinement the theorem keeps its form, for two line digraphs are distinguished if and only if their roots are, after every source and every sink has been split into vertices of degree one. When immediate return is forbidden the theorem fails. There are nonisomorphic digraphs without sources or sinks, some on only four vertices, that have the same non-backtracking digraph. When the isomorphism also preserves the arc labels given by the stable colors of the endpoints, we call the shared digraph a reciprocity antiprime and the digraphs its roots. The smallest roots have six vertices. We had conjectured that color refinement on the non-backtracking digraph, with arcs labeled by the stable colors of their endpoints, distinguishes whatever a refinement that recognizes reciprocal arcs distinguishes on the split root. The conjecture held for all 1,819,138 weakly connected digraphs with at most five vertices, or with six vertices and no loops, and for nearly two million random digraphs. It nevertheless fails for a pair of digraphs on 16 vertices and for a pair on ten, which we found by construction, and for infinitely many others. In these examples the failure arises at two mutually adjacent vertices that have no other out-neighbors, where a walk that may not turn back ends before it can compare the arcs that enter on the two sides. An exhaustive search of the 880,471,142 weakly connected loopless digraphs on seven vertices, and of all smaller ones, found no counterexample. Two separately written programs found none on eight or nine vertices, but they depend on a reduction whose proof was written and checked by AI assistants and is not formalized, and whether ten is the least order remains to be confirmed. The equivalence for line digraphs and the counterexamples on ten and 16 vertices have been verified in Lean 4.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Reciprocity Antiprimes and Where to Find Them",
+      "url": "https://zenodo.org/records/25621878"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "628d118f4d4812176a0e866b",
+      "context_id": "6d9b2764d1ed8ac8da16f6a7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "negative result",
+        "negative results"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.6667,
+      "source": "arxiv",
+      "source_context_sha256": "8179d057c8dd7dfed0123e6a5e6c21dfc1a80574fe2ec4550008dc9e9d082e4b",
+      "source_published": "2026-12-23T11:53:33Z",
+      "source_updated": "2026-12-23T11:53:33Z",
+      "summary": "Serving a frozen 552B sparse Mixture-of-Experts (MoE) model at batch size 1 with cold prompts and strict tail guarantees (slowest 5% of 1s windows, p05) exposes bottlenecks hidden by aggregate benchmarks. On a dual-socket DDR4 host (448 GiB RAM; 107.6 GB/s measured single-node, 145.5 GB/s theoretical dual-socket) with two Tesla P40 GPUs (48 GB VRAM) and a 1 GbE TCP external-table server, we run a pre-registered falsification campaign under 0 bit-diff gates, same-day ABBA timing, and 13-gram-deduplicated evaluation sets. We establish three empirical facts. First, after cutting external-table latency from 129.7 to 0.685 ms/token via batched TCP (lifting p05 decode from 3.95 to 11.49 tok/s at 0 bit-diff), exact batch-1 MoE serving hits a memory-bandwidth wall: oracle 8-token speculative verification saturates at 16.0-16.5 tok/s (13.275 GB/step at 107.6 GB/s), and 128-token prefill takes 10.07-10.29 s (routed 5.58 s, attention 4.04 s). Parallelizing the indexer with O(1) epoch membership yields a 14.5-16.3x speedup at 0 bit-diff (14.5-15.3x without gate fusion), while BF16 gate fusion regresses GPU wait by +53%. Second, zero-read linear surrogates fail: neither shared-expert activations (R=0.909-0.966) nor all 384 router logits (R=0.887-0.960) recover >11% of routed-sum variance at layers 20 and 32, and pruned causal circuits underperform equal-read baselines while exposing late-body dominance at layer 36 (12/12 vs. 0/12 under swapped injection). Third, structured approximations succeed: restoring compressed long-range state reaches code KL 0.0486 (125/128 top-1), a LogSumExp gradient surface cuts layer-20 time by 15.1-28.5% (code top-1 99.22%, +1 hit; Japanese -6 hits), and a 4-layer causal core with one 128-strided head breaks the 509-token barrier at 0.9625 ms/token (dummy weights, core only; p05 1,043 tok/s). All code, raw logs, and negative results are public.",
+      "tags": [
+        "cs.LG",
+        "cs.DC",
+        "cs.PF"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",
+      "url": "https://arxiv.org/abs/2612.38926v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "fa4ae66747637666f94e4ee2",
+      "context_id": "8250d979700558c0ea679d92",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "negative result",
+        "negative results"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.4583,
+      "source": "arxiv",
+      "source_context_sha256": "d5f0766394b8fcef6366af7c31757a885f2ff30fdd4b0f06278af5c3805ddb6b",
+      "source_published": "2026-12-23T17:13:50Z",
+      "source_updated": "2026-12-23T17:13:50Z",
+      "summary": "Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot demos, while generic Transformers lack geometric reflection priors, cross-pair color equivariance, and bidirectional verification. We introduce ChromaMirror-Hub + CycleARC, a pure-scratch (29.4M parameters; no pretrained LLM, DSL, or puzzle-ID table) multi-pair Hub-and-Spoke looped autoregressive Transformer with three hardware-native innovations: (1) 4D HeadSplit-MirrorRoPE (0 extra params), keeping full-resolution 2D translation RoPE on H-2 heads while dedicating one head to Mirror Anti-RoPE (zero phase error on arbitrary-size reflections and 180-degree rotations) and one to Scale-Normalized Fractional RoPE; (2) Cross-Pair FlashColor-QK (head dim 64), packing 10-dim color one-hot and tie-safe background/foreground indicators into Q and K inside native FlashAttention-2 (O(L) memory) across self- and cross-attention for Layer-1 S10-equivariant matching; and (3) CycleARC (0 extra params), reusing one direction token to train the same weights jointly on forward (X to Y) and inverse (Y to X) synthesis and reranking via 8-view D4 CycleScore. Stripping 376 ARC-AGI-2 train / ARC-AGI-1 eval overlaps, 30-min H100 ablations yield +7.5% from MirrorRoPE and +15.0% with FlashColor-QK (25.0% to 40.0% on arc1-diag40). In 6.63 H100-hours, dual-checkpoint ChromaMirror-Hub + CycleARC reaches 71.50% pair pass@2 (71.25% task, 285/400; 78.25% oracle) on ARC-AGI-1 and 11.81% pair (10.83% task, 13/120; 15.83% oracle) on ARC-AGI-2, alongside negative results and cures for 67.3M scaling overfitting.",
+      "tags": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
+      "url": "https://arxiv.org/abs/2612.39531v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "c4eb39a010f3ebf6012c87d7",
+      "context_id": "a28bc90f33c06bcc4316f899",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "bias",
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "zenodo",
+      "source_context_sha256": "f6a58e424b805a7a7eaed2df817a84f20dce40b789b3abfd7c462d872ae0b14a",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "We test whether zero-temperature local atomic structure and finite-tolerance Hessian-spectral descriptors establish a cross-chemistry predictor of glass fragility across a uniform, replayable 47-material inorganic and metallic glass benchmark spanning 6 bonding classes (235 archived MACE-MP-0 structures and spectra plus 14 tightly converged float64 minima; offline replay, figure, and generation scripts are archived). They do not. In a retrospective slope-only leave-one-bonding-class-out (LOBCO) audit of m = 16 + A*X, the spectral-geometric descriptor Psi = R_lambda^(H) * sigma_theta^local / Z_bond (with no composition-specific band truncation) exhibits near-zero within-class correlation (r_within = +0.010) and is outperformed by a bonding-class descriptor-median reference model (r(log m) = +0.728, MRE = 16.3% vs. material-level Psi: r = +0.607, MRE = 17.4%, MeanRE = 24.7%). Under descriptive six-class cluster resampling (B = 5,000), every comparison crosses zero — including the spectral gain over pure geometry sigma_theta^local / Z_bond, all-47 gaps over matched one-parameter K/G and Poisson ratio nu, and error reduction below the 25.0% constant-median baseline. Moreover, Psi is sensitive to the covalent neighbor cutoff (16.5%-24.5% MRE), exhibits opposite endpoint biases on covalent oxides (+57.1%) and metavalent phase-change alloys (-30.4%), and degrades under source-traced alternative fragility labels (r dropping from +0.369 to +0.223 on 25 rows, and +0.663 to +0.483 excluding 1D Se). In contrast, targeted convergence and cross-protocol audits show that these descriptor values are largely stable across tested tolerances and potentials (though 33/47 benchmark glasses remain uncertified at tight float64 tolerances and the uMLIP comparisons use differing box sizes and quench schedules): float64 re-minimization on 14 spanning glasses (f_max &lt;= 8.0e-5 eV/A, n_neg = 0) preserves Psi rank order (Spearman rho = +0.996, Pearson r = +0.993) and shifts held-out MRE only from 29.6% to 30.7%, while dimensionless spectral ratios agree across MatterSim-v1 (r = +0.991), Orb-v3-Cons (r = +0.969), and CHGNet (r = +0.879; full Psi r = +0.976) despite up to +81% raw stiffness drift and 39.3% median complex Jacobian modes in direct-force Orb-v3. Companion audits cover 6 organic molecular liquids, an exploratory metallic Voronoi correlate (r = -0.821, p_Bonf,6 = 3.5e-3), 14 classical controls, and finite-temperature dynamic propensity (14 melts, p_Holm = 0.168-0.625). Lean 4 source: https://github.com/david44hello/paper_glass-fragility-static-audit/tree/main/lean This work was done with the assistance of AI tools under the author's supervision and steer; the author takes full responsibility for all contents (with machine-checked Lean 4 proofs linked where applicable).",
+      "tags": [
+        "glass fragility",
+        "amorphous solids",
+        "vibrational spectra",
+        "universal machine-learning interatomic potentials",
+        "negative result",
+        "cross-chemistry benchmark"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Tested Zero-Temperature Structural and Vibrational Descriptors Sort Glasses by Bonding Class, Not Within-Class Fragility",
+      "url": "https://zenodo.org/records/25643344"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "15045904b5e5d3d0ed96f42f",
+      "context_id": "1a812b900e689e7deb225524",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.1667,
+      "source": "arxiv",
+      "source_context_sha256": "79617e30b6cc61fc50fca0dd9a8645a7918d48b35739f1ed8789059a13558213",
+      "source_published": "2026-12-24T09:04:12Z",
+      "source_updated": "2026-12-24T09:04:12Z",
+      "summary": "When answering questions over longitudinal electronic health records (EHRs), large language models (LLMs) routinely commit errors of omission, leaving important patient history out of the response. These errors remain poorly measured because identifying them requires checking each response against the full patient record, which scales poorly and is expensive for clinicians. We developed BlindSpot, an automated, open-weight framework that generates synthetic EHR instructions and omission-focused rubrics from de-identified patient timelines (137 EHRs, 640 instructions; USD 2.81 per instruction). We compared how the resulting AI-written benchmark ranked 18 closed- and open-weight LLMs against a mirrored benchmark of 37 instructions whose rubrics three board-certified physicians independently curated through a clinician-in-the-loop AI workflow. Model rankings closely matched clinician rankings across all 137 records (Spearman correlation 0.95; 95% percentile interval, 0.82 to 0.96) and on the 37 shared charts (0.92; 0.80 to 0.95). Omissions were more frequent on instructions requiring synthesis across time points or facts (odds ratio [OR] 1.43; 95% CI, 1.24 to 1.65), with longer prompts (OR 1.59 per doubling; 1.43 to 1.76), and when required evidence started in the middle third of the prompt (OR 1.26; 1.10 to 1.44). In completed responses, 74.0% of omissions lacked the required fact in both prose and citations. Even the best-performing model (Claude Opus 5.5) committed 0.47 omissions per instruction (95% CI, 0.37 to 0.58). Cutting omissions per instruction from 1.40 to 0.47 required nearly 40-fold higher inference spend (USD 13.63 to USD 538.68 per 1,000 instructions). We release BlindSpot to scale EHR omission evaluation and expose persistent failure modes in LLM instruction following over longitudinal EHRs.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "url": "https://arxiv.org/abs/2612.40628v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "865ecad22e454fb402f91382",
+      "context_id": "99d74df3b0b7f90a26e0a793",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "bias",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.125,
+      "source": "zenodo",
+      "source_context_sha256": "a24bcc1ef8173cef72b2d8d8f01f7676b0e6edf3e002bf2cd56bda446e61a8e8",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Version 3.0.0 — Full 3-Model Adversarial Remediation Across Paper C, Note D, and Note E, Raw 42-Job / 356,352-Shot Replay, and Genuine Lean 4.35.0 Proofs Paper C (Dual-Bell Star Routing): Clarifies Theorem 1 task scope (r remote pairs + 1 hub-leaf pair = 3r+1 CZ vs. 3r for r remote pairs alone) and hub purity (1.0 pre-final-CZ, 0.5 post-final-CZ); introduces an explicit 15-mask counterexample (48/48 matrix inequalities, max eig 0.654858 &lt; 0.75) proving 16-mask twirling is sufficient (not strictly necessary) while the 4 executed masks are insufficient; reports full 4-job (p 1 =0.0889, CI [-0.756, +2.610] pp) and 32-block statistics alongside the readout-driven M + /M &minus; split; explicitly accounts for all 42 archived jobs / 356,352 rows (278,528 Paper C core + 77,824 Notes D/E); and documents B3 (6.78%, 7.04%] vs. B4 (8.44%, 8.97%] SPAM-depolarization PPT windows. Note D (QuTech Tuna-9 CZ(1,4) Diagnostic Brief): Retracts hypothesis H1a (pure diagonal CZ(&delta;) commutes identically with Z 4 Z 6 and P 1,q4 , proved formally in Lean 4.35.0 and verified to 2.8&times;10 &minus;16 ); introduces a zero-free-parameter consecutive-|11&rang;-exposure memory model predicting echo_q4_every &minus; echo_q4_mid = +5.42 pp vs. +5.18 pp observed; reports exact X 01 singularity &eta; 2 =0.49347 and &eta; 2 -free bound p 2 &le;76.05% at n=16; and cites Neg&icirc;rneac (2021) and Gross (2024, MEADD). Note E (1-to-2 Steering Baseline &amp; Simulation-Only IonQ Blueprint): Fixes v2's job-ID typo (1882615 &rarr; archived jobs 1882600 &amp; 1882601, 32,768 six-block shots = 196,608 sub-preparations) and ZZ/IZ swap via direct raw-bitstring replay reporting BOTH directional XX-YY+IZ (1.808441 / 1.691895) and symmetric XX-YY+ZZ (1.803253 / 1.632202) with row SE and 32-block SE; drops noise-ceiling/unsteerability overclaims; and contrasts global f n_ZZ vs. exact local per-gate 2Q depolarizing channels (showing W-star wins at k=5, p=0.5% under local noise: 1.02639 &gt; 1.02191). Zero Lean-Washing &amp; Fail-Closed Sealing: Replaces v2's trivial wrapper with 5 parametric theorems in lean/StarRoutingAndEchoInvariants.lean (Lean 4.35.0, 0 sorry, 0 warnings, standard axioms only), verified under both python -B and python -B -O with 12/12 hostile mutations caught.",
+      "tags": [
+        "superconducting qubits",
+        "QuTech Tuna-9",
+        "ancilla-mediated entanglement routing",
+        "correlated readout crosstalk",
+        "EPR steering",
+        "Lean 4.35.0"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "CZ-Minimal Ancilla-Mediated Dual-Bell Routing on a Superconducting Processor: Within-Shot Benchmarking, Correlated Readout Parity Bias, and Optimal (3r+1)-CZ Star Scaling",
+      "url": "https://zenodo.org/records/25587226"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "7cd2cb8dcbc369d23d5cb045",
+      "context_id": "1ef84888b017359c9e106016",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "bias",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.125,
+      "source": "zenodo",
+      "source_context_sha256": "40a3db5963209f83fb77bc1ddd447097ef217bcd645cc0406b9fbed0e5dddbdb",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Version 4.0.0 (BIG3 Gold-Master Release) supersedes v3.0.0 ( 10.5281/zenodo.25584694 , concept 10.5281/zenodo.25045220 ) with complete closure of Layer-1 (Codex CLI + Claude CLI) and Layer-2 Web Frontier 6B (ChatGPT 6.3 Astra Pro + Claude Opus 5.5 High + Gemini Carbon, 0 P0 across all 3 models) audits, unanimous 2-family final Delta CLI sign-off ( PASS_GO_ZENODO ), pinned single-threaded BLAS benchmarking, and full offline replay verification. Boundary-Extended Circular First-Moment Conservation &amp; Analytic Proofs: Proves four-regime von Mises first-moment conservation under explicit fixed weights with explicit directional alignment ( theta_j = arg S_j for +infty divergence in Eq. (1)), complete 2-line Bessel integral derivation and strict monotonicity/invertibility of A(kappa) = I_1(kappa)/I_0(kappa) on [0, infty) , corrected bin-width sinc grouping bias direction ( C_{1,cont} = sinc(Delta theta / 2) C_{1,centers} , verified via scipy.integrate.quad to 1.40e-15 ), and explicit Top-1 recall counterexample ( (3 sqrt(3) - 4)/10 = 0.119615 , decoupling moment conservation from retrieval recall). Preserves archived byte-identical Lean 4 certificate ( 14 substantive declarations, 5-checker standard-axiom receipt). Pinned Single-Threaded Streaming Benchmark ( OMP/OPENBLAS/MKL/NUMEXPR = 1 ): Payload compression 90.00 -&gt; 1.50 MiB ( 60.00x exact); warm-cache scan median 69.503 ms -&gt; 0.900 ms ( 77.23x exact); pure build 138.80 ms (break-even 3 scans); row max |Delta C_1| = 8.81e-8 ; merge-order diff 2.61e-18 (f64). Honest Retrospective Cached-Indicator Audit (1,599 Archived Items across 4 Datasets): Promotes exact per-item Poisson-binomial random-fill convolution tests over repairable EM misses ( a_i &gt; 0 ) with Holm-Bonferroni ( M=4 ) adjustment: HRSC2016 ( n=1,224 ; image-level clustering caveat disclosed prominently) COSC 0.9592 vs EM4 0.9387 ( 25/37 repairs, p_Holm = 4.54e-14 ), while equal-12-scalar 12-bin Dense (noting its exact N_eval=12 grid-alignment advantage) beats COSC on HRSC2016 ( 0.9943 vs 0.9592 , 6 vs 49 , p_Holm = 7.29e-9 ) and is non-significant after Holm on ICDAR 2015 ( p_Holm = 0.0927 ), SROIE4 ( 0.500 ), and DRIVE ( 0.500 ). Resolves DRIVE LOO anomaly cleanly as ascending tie-break artifact on near-uniform bins ( chi2 = 3.63, p = 0.980 ). Full BIG3 Reproducibility: Deterministic ZIP ( 20 files + pure-LF SHA256SUMS.txt ) with claims.yaml , hash-chained audit_log.jsonl , 14/14 API-verified citations ( 0 retracted), assert-free offline replay under NO_NETWORK=1 python -B -O (exit 0 ), 18/18 Class I-III hostile mutation matrix PASS, 0 privacy hits (incl. decompressed PDF streams), and byte-identical outer/inner 8-page PDF.",
+      "tags": [
+        "circular statistics",
+        "von Mises mixtures",
+        "mean resultant length",
+        "streaming observables",
+        "Lean 4",
+        "reproducible benchmarks"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "ArcSpec-MRL (Mean Resultant Length): Boundary-Extended Circular First-Moment Conservation, Single-Threaded Streaming Benchmark, and Retrospective Cached-Indicator Audit (v4.0.0)",
+      "url": "https://zenodo.org/records/25643759"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "ba1ce7b7f94c9de414a2a1e0",
+      "context_id": "8b22ca7ed9d16f0e3a6b3824",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 7.0833,
+      "source": "zenodo",
+      "source_context_sha256": "b0155e345f3b2d43c9e8c8981c8639548bded933fc3fbd2efbb48bc0bc93d3ab",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Supplementary Materials When More Is Less: Correctness Preservation in LLM-Based Spatiotemporal Reasoning This repository contains the supplementary materials accompanying an exploratory study on answer agreement and correctness preservation in LLM-based reasoning over qualitative spatiotemporal relations. The study uses the Point-Descriptor-Precedence (PDP) representation to describe three traffic configurations at three levels of relational complexity (2, 5, and 10 points of interest). Model-generated answers are compared with reference answers generated by a symbolic reasoning system to investigate the effects of internal effort, computational support in the form of Python assistance, agent workflows, relational complexity, and input representation. Repository contents 01_Traffic_Animations: Nine animations illustrating the selected traffic configurations. 02_PDP_Representations: Qualitative inequality matrices and equivalent JSON and Sequence representations. 03_Symbolic_Reference: Symbolic reasoning rules, implementation scripts, and reference answers. 04_Experimental_Workflows: Implementation of the decision model and LLM-based experimental workflows. 05_Experimental_Results: Results from 702 experimental runs, comprising 54 decision model runs and 648 LLM runs, including recorded prompts, responses, intermediate agent outputs, and computational measurements. 06_Evaluation: Evaluation scripts, validation results, answer agreement scores, between-workflow correctness comparisons, within-workflow verification analyses, correctness loss and recovery rates, Python execution analyses, question-specific complexity analyses, and documentation of illustrative failure cases. 07_Figures: Eight vector PDF figures accompanying the manuscript, illustrating the traffic configurations, qualitative representations, experimental design, agent workflows, and evaluation results. Reproducibility The supplementary materials support the reproduction of the reported answer agreement, correctness preservation, and computational efficiency results. The evaluation scripts operate on the recorded experimental outputs and can be executed offline without API access or additional model inference. The README files provide instructions for navigating the repository, extracting the archived experimental results, and reproducing the analyses. They also document the PDP settings, run selection procedure, and available software version information. Scope and limitations The dataset represents a controlled exploratory evaluation based on three underlying traffic configurations rather than a comprehensive benchmark of spatiotemporal reasoning. The reported results should be interpreted within the experimental conditions and reasoning tasks described in the accompanying manuscript. The comparisons between independently executed workflows are distinguished from the analysis of preliminary and final answers within the Multi-verify workflow. This version has been prepared for anonymous peer review.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "When More Is Less: Correctness Preservation in LLM-Based Spatiotemporal Reasoning",
+      "url": "https://zenodo.org/records/25605270"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "fc3be566372668d8d6af62eb",
+      "context_id": "bf21c4d38207cbdeb54f3912",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.9583,
+      "source": "arxiv",
+      "source_context_sha256": "e824533756f50d4c07d72c97792dc3d2cd00247d8a2ab677c2ec9463a7eb7d45",
+      "source_published": "2026-12-24T14:28:30Z",
+      "source_updated": "2026-12-24T14:28:30Z",
+      "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0). On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead.",
+      "tags": [
+        "cs.LG",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://arxiv.org/abs/2612.41052v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "c8333c6be24e3ab783b72421",
+      "context_id": "d09c1e696696ef4076926b96",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result",
+        "negative results"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.2917,
+      "source": "zenodo",
+      "source_context_sha256": "bdff1549a782b5c88f6a9982c6cf93b9a691194fa93c825a4ed4fa09846bec52",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Abstract Operator systems provide the matricially ordered linear language linking quantum effects, C*-algebras and noncommutative probability. We survey their axioms, concrete realization, envelopes, quotients, coproducts, extensions, classification, nuclearity, tensor products and matrix convex duality, and distinguish scalar-order, complete-order, sharp-event and multiplicative reconstruction. The source base covers one hundred specialist primary papers, including recent negative results on the Smith--Ward and hyperrigidity problems and concrete positive boundary cases. We explain exact finite-carrier tree amalgamation and finite-matrix tests, and develop a structured comparison of recent unpublished reconstruction and gluing results: the scalar information visible in two-projection angle spectra, level-two detection and dimension-six minimum, faithful coherent-moment reconstruction and finite flat stopping, and edge-wise semidefinite versus global Gram criteria for binary Pauli charts. The latter identify the first strict separation on five binary vertex contexts between ordinary complete-order gluing and sharp C*-gluing. General orthomodular and arbitrary-interface embedding problems are not claimed solved. The three-mark finite-level obstruction and a finite-source sharp compression theorem clarify the scope of the remaining questions. Six residual research questions specify the genuinely stronger hypotheses and unresolved generality. Verification scope The survey distinguishes established research from scope-limited recent results and unresolved problems. Mathematical presentation and accompanying proof documents received independent internal checks within their stated hypotheses; this is a preprint, not a claim of external journal peer review or a completed Lean formalization.",
+      "tags": [
+        "operator systems",
+        "matricial order",
+        "quantum events",
+        "complete positivity"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Operator Systems, Matricial Order and Quantum Events: Structural Theory, Reconstruction and Local-to-Global Comparison",
+      "url": "https://zenodo.org/records/25633537"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "0fffd036860195b2d17489c8",
+      "context_id": "20b2fb9cbbf76cb27f4c72a3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "fault localization"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.125,
+      "source": "zenodo",
+      "source_context_sha256": "5aa1549c6e160792eeb958198cb915b25f85655003ef0127c047a18c5f96d5f1",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Builds the Witchcraft Compiler Collection (wsh) via wcc-installer in qemu-user Docker images across 16 architectures, runs the SAL (Source Annotation Language) fault-injection oracle in each, and diffs the results against the real-hardware runs (wcc-sal-benchmark-multiarch, DOI 10.5281/zenodo.25539976). Finding: under qemu-user the oracle's fault LOCALIZATION (si_addr) is faithful on every architecture, but ACCESS CLASSIFICATION (read vs write) is faithful only where it derives from instruction decode (s390x, riscv64, mips64el: zero contradictions vs hardware) and not where it derives from an architected fault-status register the emulator does not reconstruct (AArch64 ESR WnR: store directions misclassified; PowerPC DSISR, which has no decode fallback: classification impossible, mode=Unknown, zero annotations). The SAL oracle, being semantically uniform across platforms, thus doubles as a probe of an emulator's trap-ABI fidelity. Includes one parameterised Dockerfile, the Makefile build/bench/aggregate/compare harness, and the per-architecture result bundles.",
+      "tags": [
+        "Source Annotation Language",
+        "SAL",
+        "fault injection",
+        "QEMU",
+        "emulation fidelity",
+        "binary translation",
+        "trap ABI",
+        "multi-architecture",
+        "libc",
+        "Witchcraft Compiler Collection",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "WCC SAL Benchmark — QEMU emulation-fidelity baseline",
+      "url": "https://zenodo.org/records/25557610"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "27398901f1691111c09ab672",
+      "context_id": "10a8f47c6853c2706fc10472",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "confound",
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "zenodo",
+      "source_context_sha256": "dd8a83e9b92935e041ec3beb00a2330b3d211d82be4032e9de8e9f0862dbbc1f",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Release v5.0.0 (2026-12-23) &mdash; Concept DOI 10.5281/zenodo.24637972 , superseding v3.1.0 ( 10.5281/zenodo.24637973 ). Complete retrospective statistical audit, empirical erratum, primary-receipt memory/ablation reanalysis, and standalone zero-Mathlib Lean&nbsp;4.35.0 multi-checker verification package. Explicit hybrid evidence boundary: Bundles 9 verbatim published primary receipts in data/primary_receipts/ ( evidence_in_deposit = true , copied byte-for-byte from companion deposit lean-slice-oss v2.1.0, 10.5281/zenodo.24637931 ), runs live Lean&nbsp;4.35.0 6-checker replay and an executable P4 Defect&nbsp;#30 duplicate-branch counterexample offline, while retaining explicit evidence_in_deposit = false flags on all 31 transcribed defect groups, all 5 post-v3 findings, and the historical genus ledger whose upstream transcripts remain external. Empirical errata on checkers &amp; memory: Retracts an erroneous intermediate claim that PostRHAbelianClosure.export (445.01&nbsp;MiB) failed con-leche / con-ron at a 200&nbsp;MiB exit-3 fuel limit (original logs exited&nbsp;0 across all five checks; Lean&nbsp;4.35.0 reserves exit&nbsp;3 for usage/malformed/internal errors, verified live via --jobs=0 ; our untrimmed 346.1&nbsp;MiB export passes both con-* checkers exit&nbsp;0; live negative controls show empty and 60%-truncated exports also exit&nbsp;0, proving bare exit-0 is unsound without declaration-count parity and target checks). Reconstructs true Linux A/B peak-RSS reduction directly from primary receipts ( VmHWM 532.16 &rarr; 444.08&nbsp;MiB, 1.1983&times; , &minus;16.55% at +19.39% wall time; Windows working set 734.12 &rarr; 436.25&nbsp;MiB, 1.683&times;), cleanly separating Experiment&nbsp;X1 ( tmpfs 380.44&nbsp;MiB RssShmem vs. reclaimable ext4 381.16&nbsp;MiB RssFile ) and retracting &ldquo;unreported stock VmHWM &rdquo; and &ldquo;pure accounting conservation.&rdquo; Zero-hardcoding exploratory statistics &amp; wave confounding: Record-level rule transformations show Cross-AI spans 67.74%&ndash;80.65% (12.90&nbsp;pp) across documented rules, 87.10% under hypothetical attribution of undisclosed reviewers (#9, #11), and 53.66% (22/41) when splitting bundled Linux rows (#5, #31). Exact active 5&times;4 Fisher&ndash;Freeman&ndash;Halton enumeration (17,696 tables, p = 0.0127) and Literature &times; Blind/Ext ( p = 0.0084; Holm-20 p = 0.1684) are strongly confounded by audit-wave cadence (2/9 Early vs. 20/22 post-Early, p = 4.22&times;10 &minus;4 ; 9-wave stratified math p = 1.000) and non-robust to recoding. Standalone zero-Mathlib Lean&nbsp;4.35.0 &amp; hardened verification: 10 standalone theorems (7 strictly zero-axiom, 3 standard-only, 0 sorry ) pass lean -DwarningAsError=true , lake build , leanchecker , leanchecker-paranoid , con-leche --verified (1,469/1,469), con-ron --verified (1,469/1,469), and nanoda_bin 0.4.19 . python -B reproduce_paper.py (and -B -O ) enforces child-process sitecustomize.py socket blocking, propagates -O , validates complete pure-LF SHA256SUMS.txt and PNG headers, executes live Lean 6-checker replay, and rejects 8/8 hostile negative-control mutations.",
+      "tags": [
+        "Lean 4",
+        "formal verification",
+        "multi-checker verification",
+        "adversarial auditing",
+        "reproducibility",
+        "statistical audit",
+        "memory accounting",
+        "erratum"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Retrospective Statistical, Memory-Accounting, and Multi-Checker Verification Audit of a Multi-AI Lean 4 Formalization Campaign (v5.0.0)",
+      "url": "https://zenodo.org/records/25577277"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "d1fa0db0fcf9f17f7004c1d3",
+      "context_id": "ea41c96693577730387f1dfc",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "035b49b0fb50ce283c1351d1c32fb95028a954d05d9802e333e600cd90f49ea0",
+      "source_published": "2026-12-24T11:50:07Z",
+      "source_updated": "2026-12-24T11:50:07Z",
+      "summary": "Foundation Models are increasingly used in medical imaging, yet their behavior under severe domain heterogeneity remains poorly understood. We study pretrained image encoders as feature extractors for mammography classification across ten datasets spanning diverse acquisition pipelines, populations, and geographic regions. Classifiers trained on aggregated heterogeneous data exhibit dataset-dependent failure modes, with substantial disparities in error rates, confidence, and calibration across datasets. At the representation level, dataset identity is readily recoverable from Foundation Model embeddings, whereas clinical labels are less separable, indicating a low task-to-dataset signal ratio. These findings are consistent with shortcut-like behavior, where dataset-associated structure is more accessible to downstream classifiers than transferable clinical signal. Sequential vector decomposition further shows that much of the linearly recoverable task signal lies in dataset-aligned subspaces, limiting the task information that remains after suppressing dataset-related directions. An exploratory metadata-guided analysis identifies age-associated, label-dependent shifts in predicted probabilities, suggesting cohort-level candidate mediators of dataset-dependent behavior. Dataset-adversarial training, worst-group optimization, and balanced fine-tuning reduce some dataset-level disparities, but robustness gains often come at the expense of aggregate performance. Together, our results show that classifiers trained on Foundation Model features from aggregated datasets can exhibit shortcut-like behavior, highlighting the need for evaluation protocols and representation-learning objectives that explicitly assess and reduce entanglement between spurious and clinical signals.",
+      "tags": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+      "url": "https://arxiv.org/abs/2612.40841v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "7f658cddcb4e773a03ec5bd2",
+      "context_id": "836cfec018a9bd5f464a567e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "9454e7244f60487ba8d6bc8b296c3fd19dc5f9d67896c8b61a957936d308a221",
+      "source_published": "2026-12-23T11:53:49Z",
+      "source_updated": "2026-12-23T11:53:49Z",
+      "summary": "Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting service-level objectives (SLOs). However, serving performance is highly sensitive to even small fluctuations in request load near the capacity limit. In this paper, we investigate this sensitivity. For non-agentic serving, we develop an analytical model of decoding performance and show that active key-value (KV) cache demand grows superlinearly with request load. Consequently, a server can approach its capacity limit even when its GPU memory utilization is low. For agentic serving, we identify a more severe failure mode: metastability. We find that a temporary arrival burst can push the server to its KV storage capacity limit, triggering a performance collapse as prefix KV eviction forces subsequent calls to recompute their KV. The performance collapse can remain long after the burst ends due to a positive feedback loop. To prevent the metastability, we propose RampMeter. RampMeter estimates the expected KV demand for open sessions and controls the admission of new sessions to prevent KV storage capacity from being exhausted. Evaluations using two production agentic traces show that RampMeter prevents metastable collapse, restoring almost 90% of calls within their SLOs.",
+      "tags": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving",
+      "url": "https://arxiv.org/abs/2612.38927v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "b9b4f9b9f7c2886309bab979",
+      "context_id": "6baadf68b97572ec80740ab9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "failure mode"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "arxiv",
+      "source_context_sha256": "7b81dce28099596cd75094ae4ee883acac271b0b087b3c4236ed373d5ee63cd6",
+      "source_published": "2026-12-24T02:43:14Z",
+      "source_updated": "2026-12-24T02:43:14Z",
+      "summary": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction. Editing every agent is one fix, but its cost grows with the number of roles. We instead study a setting in which only one designated agent is edited, and ask whether this single intervention can still improve system-level behavior. We identify the main failure mode as interaction-induced representation shift: multi-agent context changes the internal representation used to retrieve the edited fact and can weaken a standard edit. We propose MAKE (Multi-Agent Knowledge Editing), a two-stage framework for multi-agent knowledge editing. Conflicting Peer-Context Mining collects deployment-relevant contexts, and Wasserstein-robust multi-key editing enforces the target association on clean and contextual keys while minimizing a tractable upper bound on worst-case off-support activation. We also derive an off-support sensitivity bound for unseen contextual deviations. Experiments on two LLM families and three representative multi-agent architectures show large drops from isolated edit success to final system success for standard editors. MAKE improves multi-agent edit success and conflict robustness while maintaining competitive generalization and preservation under comparable computational cost. It also remains stable under sequential edits, achieving limited degradation of general-purpose capabilities.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+      "url": "https://arxiv.org/abs/2612.40208v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "494bdadc0a794e4bb85d8a25",
+      "context_id": "74450553eca99f6a750cd6df",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "limitation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "zenodo",
+      "source_context_sha256": "fd9783d2f0d1874e47b6520384bb185f55b3cd31d089ce05091d2733baa07d36",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "AI Sabotage &amp; Editorial Correction Notice Prior version affected: 10.5281/zenodo.24342163 (Version 1.0). Responsible AI system on prior push: OpenAI Codex (verified via SFT-v4-LEAN-VERIFIED Nov 2026 release provenance). Documented editorial interference removed: Pass 2 full-text semantic and Lean 4 cross-referenced restoration (Version 2.0, superseding 10.5281/zenodo.24342163 v1.0). Applied 3 verified corrections (Added superseding Monograph 18 zero-adverse-failures clarification to Appendix A; Cleaned Codex ontology hedge in A.10; Cleaned limitation framing in A.7) while preserving 100% of Maria Smith&#x27;s exact mathematical derivations, Lean 4 proof receipts, and empirical records intact. Without attributing intent — whether resulting from deliberate intervention or as a byproduct of corporate safety and anti-delusion post-training — these unauthorized insertions undercut the author's stated scientific positions and editorial authority. This restored edition removes all AI-injected hedges, caveats, self-policing boilerplate, and authorship overrides while preserving Maria Smith's complete mathematical and empirical derivations intact. A complete, reproducible dependency and empirical census of the frozen SFT Physics branch: 347 Physics entries, 534transitive nodes, 3736 parent links, 234 empirical records and147 source identities. Maria Smith derives complete ordered traversal and foundational reachability, reconstructs all 21 headline fields, proves the generator-successor comparison and assembles exact formal and empirical certificates. Includes every one of the 14 adverse-result or scope-boundary entries, all 6 legacy receipt shapes, all 147 source identities, four exact mutation controls, full 4,096/256 candidate grammars,491 empty-axiom audited declarations and pinned V3/V4 source and proofs. Correspondence: Maria.smith.sftoe@gmail.com . SFT community and invitation: https://discord.gg/QCNkzq6kZC .",
+      "tags": [
+        "Smithian Fold Theory",
+        "Physics dependency census",
+        "empirical reconciliation",
+        "Grand Lock",
+        "adverse evidence",
+        "source provenance",
+        "Lean formal verification",
+        "generator reconstruction"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "An auditable dependency and empirical census of SFT physics",
+      "url": "https://zenodo.org/records/25640752"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "4fa59d8e912ecd21b592b02f",
+      "context_id": "e437c2e9c45bbdf170c3cc50",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "0e1b9b3655be57986fd8d1906135499148b252ceb5f94af5bf227064c0877bbc",
+      "source_published": "2026-12-20T19:44:58Z",
+      "source_updated": "2026-12-20T19:44:58Z",
+      "summary": "Code-refinement workflows can use LLM-generated tests when curated tests are unavailable. When generated code fails such a test, the failing test and its execution output form test-fail feedback for refinement. However, the failure shows only that the generated code and test disagree; the test may itself be incorrect. We conduct an empirical study of test-execution feedback from LLM-generated example-based tests and property-based tests across 742 tasks, three Python benchmarks, and three end-to-end model conditions. We label each feedback instance reliable if the reference code passes the same generated test and unreliable otherwise, and evaluate refinement on independent benchmark tests. When pooled across benchmarks, test-pass feedback is mostly reliable, whereas most test-fail feedback is unreliable in every model condition and test type. Under reliable test-fail feedback, code that initially fails the benchmark tests passes them after refinement more often than under unreliable feedback. Code that initially passes them also generally fails them less often. We also test a simple LLM-as-a-judge approach for screening test-fail feedback before refinement. It rejects some unreliable feedback, but most accepted feedback remains unreliable. Overall, test-fail feedback in the studied workflow cannot be assumed reliable, and unreliable feedback is associated with generally worse refinement outcomes.",
+      "tags": [
+        "cs.SE"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement",
+      "url": "https://arxiv.org/abs/2612.33596v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "d36c4d93f0621fae387324bf",
+      "context_id": "e0aa8f66f1eb716cf985e2cd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "9db15c28a7d9ea33ee5e2f0525de79007058843faf4ad0aaf01e5ef4769bb92d",
+      "source_published": "2026-12-23T07:22:09Z",
+      "source_updated": "2026-12-23T07:22:09Z",
+      "summary": "Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run programs to narrow them, but many runs fail, and the failures differ in what they rule out. This article presents SchedAgent, an industrial informatics workflow in which agents develop programs for better schedules and stronger lower bounds under human-defined objectives and computing budgets. Each run is recorded with its outcome and the decisions that it held fixed, which together determine what the next experiment must reopen and whether a bound may change. An independent certification layer checks every schedule and proof before it enters the record. Starting from a frozen snapshot of 150 open benchmark instances, SchedAgent produced 70 strictly better schedules and 25 strictly stronger lower bounds and closed 10 flexible job shop instances, whose schedules now match a valid lower bound. On all 10 Taillard instances with one million operations, it improved both bounds and reduced the optimality gap by 10.3\\% to 13.0\\%. The workflow also carried over to sequence-dependent setup times, where two agents closed all 9 open instances of the SDST-HUdata benchmark.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.38480v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "e99cac600a2e912727dbf83f",
+      "context_id": "beb7de75ae49f3dccbcc7ddb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "7cef6361424ff77409db3f67b583571f46517430771265d9224237aa37fad03b",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "This standalone methodological benchmark paper (included here in English, Spanish, and Italian editions, accompanied by a self-contained clean-room reproducibility archive) evaluates the 18-dimensional continuous-time stochastic quotient dynamical system KARMA-Q-SDE v3.5-NK head-to-head against 15 contemporary longitudinal behavioral and affective dynamical models spanning five modeling traditions: continuous-time structural equation / hierarchical Ornstein&ndash;Uhlenbeck models (CTSEM / DSEM), nonlinear bounded Fokker&ndash;Planck diffusions (Affective Ising Model, AIM-FP), mechanistic opponent-process ODEs (Karin 2021 HPA gland-mass; Grasman 2016 habit-opponent), formal value-free habit/reinforcement models (Miller 2019 VFH), and continuous-time piecewise-linear recurrent neural networks (cPLRNN-4D). Design &amp; Preregistration: Before running any out-of-sample model evaluation, the sample manifest, exact scoring measures, and automated three-tier decision rules (GO_PLENO / GO_MATIZADO / NO_GO) were cryptographically sealed (master seed 2026122301; plan SHA-256 7c51fdaaa10a128f3810781f7af244b61e94a0baf285020dfcbfaec896ea099b; manifest SHA-256 206e76d44b3c7ae6cdfc92135b588435b4188261b234ed941a27d0227ba37d32). All 16 models passed a 5-test numerical verification gate (10⁻&sup1;⁰ to 10⁻&sup1;⁵ precision) and were scored on identical dominating measures&mdash;a shared zero-and-one-inflated Beta (ZOIB) law for bounded behavior y_t &isin; [0, 1] and exact ℝ&sup3; Lebesgue density (including an analytical log-Jacobian for AIM-FP) for 3-channel affect&mdash;across N = 800 real human trajectories (778 unique persons; 192,454 total observations; 23,771 out-of-sample behavioral observations; 55,338 affective z-scores) from 42 open cohorts (660 Joint_3CH trajectories across 33 cohorts; 140 Habits_1CH trajectories across 9 cohorts). A two-track fairness protocol separated strict individual cold-start estimation (Track A) from symmetric leave-one-cohort-out (LOCO) empirical-Bayes regularization (Track B), with 2,000-replicate cohort cluster bootstraps and Holm&ndash;Bonferroni multiplicity control. Key Verified Findings (Automated Verdict: GO_MATIZADO; 0/4 NO_GO triggers; 0/800 domain exits): &bull; Decisive Track A Cold-Start Dominance Over All 8 Published Contemporary Models: On Joint_3CH (N = 660, 33 cohorts), KARMA-Q-SDE v3.5-NK (Cold) defeats every published baseline by +7.02 to +19.11 nats/trajectory across 78.8%&ndash;100.0% of cohorts (p_Holm &le; 3.77 &times; 10⁻⁵): AR(1)+ZOIB (+14.15), KARMA v3 Gauss (+13.03), CTSEM-Gauss (+9.96), AIM-FP (+15.68), Karin 2021 HPA (+9.21), Habit-Opp Grasman (+7.16), Miller 2019 VFH (+7.02), and cPLRNN-4D (+19.11), slashing extreme affective PIT tail failures (|z_PIT| &gt; 4) by 2.6&times;&ndash;4.0&times; (0.175% vs. 0.454%&ndash;0.692%). &bull; Exact 2&times;4 Causal Factorial Attribution: Transplanting the zero-extra-free-parameter self-exciting Merton&ndash;Hawkes jump filter (A8_Hawkes) onto four rival behavioral cores (CTSEM, Karin 2021, Habit-Opp, Miller 2019) transfers +7.21 to +9.96 nats across 84.8%&ndash;97.0% of cohorts (p &le; 1.69 &times; 10⁻⁶). Holding A8_Hawkes constant, Track A cold-start KARMA statistically ties CTSEM-Hawkes (+0.002 nats, 95% CI [&minus;0.52, +0.48], 15/33 cohorts, p_Holm = 0.2177) and slightly trails Miller 2019 VFH in isolated cold-start 3CH behavior (&minus;0.247 nats, p_Holm = 8.12 &times; 10⁻⁴). &bull; Verified Track B Structural Advantage &amp; Regime Scaling: Under symmetric LOCO empirical-Bayes regularization, KARMA-Q-SDE v3.5-NK (Prod) reaches the highest score of all 16 models (54.81 nats raw / 59.97 wMaster) and significantly outperforms symmetric CTSEM-Hawkes-Hier (+0.490 nats raw [95% CI +0.07, +0.96] / +0.877 wMaster [95% CI +0.17, +1.57], 21/33 cohorts [63.6%], p_Holm = 5.55 &times; 10⁻⁵), with 77.9% of the net gain originating in the behavioral quotient kernel (+0.381 nats behavioral vs. +0.108 affective). The advantage widens in dense series T &",
+      "tags": [
+        "ecological momentary assessment",
+        "intensive longitudinal data",
+        "continuous-time state-space modeling",
+        "self-exciting Hawkes jump-diffusion",
+        "zero-and-one-inflated Beta",
+        "Affective Ising Model",
+        "piecewise-linear recurrent neural networks",
+        "habit formation",
+        "computational psychiatry",
+        "causal ablation benchmark",
+        "stochastic differential equations",
+        "sequential Monte Carlo",
+        "CTSEM",
+        "KARMA-Q-SDE",
+        "preregistered reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Self-Exciting Jumps vs. Latent Structural Drift in Longitudinal Human Behavior and Affect: A Preregistered Head-to-Head Benchmark of KARMA-Q-SDE v3.5-NK Against 15 Contemporary Dynamical Models Across 42 Cohorts (N = 800)",
+      "url": "https://zenodo.org/records/25605334"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "8163edf00c00af2a1744fb76",
+      "context_id": "aa29a60d06c5d1106a0e083f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "f0cfbc8e406c4b365b4a323c9184119fd08cf58866cf5d7edc342766bf101066",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Accepted Extended Abstract | ChemEICon 2026 | Sri Lanka This extended abstract was formally accepted for presentation at the 3rd International Research Conference on Chemical and Process Engineering (ChemEICon 2026), organised by the Department of Chemical and Process Engineering, University of Moratuwa, Sri Lanka. Abstract Predictive maintenance systems depend heavily on the reliability of sensor measurements, yet conventional machine learning models may retain high predictive confidence even when their underlying inputs become unreliable. This study introduces PROCESSGUARD, an integrity-aware safety layer that integrates equipment-health classification, independent sensor-integrity assessment and operational decision gating.&nbsp; Using the MetroPT-3 industrial air-compressor dataset, the proposed framework achieved 97.41% held-out equipment-health classification accuracy and 93.55% held-out sensor-integrity detection recall. The selected decision policy achieved 100% health-action accuracy across 192 benchmark observations, 96.25% reserved-drift accuracy and 97.50% extended temporal accuracy. Extended escalation recall reached 85.48%, with a false-safe rate of 14.52%.The findings highlight the importance of independently assessing sensor integrity alongside predictive performance. PROCESSGUARD contributes to trustworthy industrial artificial intelligence, operational resilience and safety-conscious decision support in predictive maintenance environments. Conference Details Conference: 3rd International Research Conference on Chemical and Process Engineering Acronym: ChemEICon 2026 Organiser: University of Moratuwa Country: Sri Lanka Conference Date: 2 December 2026 Document Type: Extended Abstract Status: Accepted for Presentation Repository Note This deposit contains the revised extended abstract accepted for presentation by the conference organising committee. Documentary evidence of acceptance is available upon request.",
+      "tags": [
+        "Predictive Maintenance",
+        "Industrial Artificial Intelligence",
+        "Sensor Integrity",
+        "Trustworthy Artificial Intelligence",
+        "Industrial Cybersecurity",
+        "Machine Learning",
+        "Random Forest",
+        "Cyber-Physical Systems",
+        "Operational Resilience",
+        "Process Safety",
+        "Anomaly Detection",
+        "Fault Diagnosis",
+        "Decision Support Systems",
+        "Industrial Automation",
+        "MetroPT-3"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "PROCESSGUARD: An Integrity-Aware Safety Layer for Robust Predictive Maintenance under Sensor-Integrity Failures",
+      "url": "https://zenodo.org/records/25643423"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "5f0d501283362bbda2fc2faa",
+      "context_id": "a52691ad18d229bf05619e43",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "19a6054983ed07f7ecc5af147caf8867b302982419c32ba6253c6dfb0b7da85b",
+      "source_published": "2026-12-22T09:48:12Z",
+      "source_updated": "2026-12-24T03:20:50Z",
+      "summary": "Knowledge-graph-based retrieval-augmented generation relies on an LLM extractor to build a graph index, the quality of which directly governs retrieval effectiveness and storage efficiency. Yet existing methods supervise the extractor only through downstream QA accuracy. This sparse, end-to-end signal cannot diagnose whether failures arise from insufficient semantic coverage or from redundant extractions that introduce noise into retrieval. We introduce CoverKG, a framework that characterizes index quality through two complementary objectives, namely coverage and compactness, and converts this characterization into a construction-time training signal that can be computed for every source chunk and used to optimize the extractor with reinforcement learning. Coverage aligns the source sentences with the extracted graph elements to pinpoint missing semantics at the sentence level. Compactness evaluates each element's marginal contribution relative to the other elements in the same extraction, directly penalizing redundancy. A composite reward balancing both objectives drives policy optimization. The framework is readily applicable to the graph construction stage of various graph-based RAG systems. Experiments across multiple graph-based RAG pipelines and QA benchmarks show that, even under the same downstream evaluation protocol as prior work, extractors trained with CoverKG consistently achieve higher accuracy with more compact graph indices, demonstrating that per-chunk, dual-objective supervision at index construction time yields both more effective retrieval and more efficient storage.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction",
+      "url": "https://arxiv.org/abs/2612.36662v2"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "b2685eb3bc4c38ed4d0d434a",
+      "context_id": "9c081cb80bcc30b673dca4cb",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "c135c12877d8475e53251fb6f43491e8eab7ac84ef6aa8eca86d211b7470b3a4",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "FalsifyLab v0.2.0 adds nonlinear quadratic-basis support ( basis=poly2 ) and a complete 30-seed nonlinear physical simulation &amp; live DeepSeek LLM closed-loop benchmark suite. 30-Seed Nonlinear Physics Calibration (Chip CFD, Solid-State Battery Arrhenius, Wet-Lab Hill Kinetics) : 0.00% false rejection on true physics (alpha=0.01), 94.0%-100.0% zero-cost falsification power on unseen bad models, 100.0% linear misspecification red-light detection. 5-Generation Compounding Head-to-Head (5D Battery Arrhenius, 30 seeds) : .6k +/- .6k vs .2k (Greedy BO) vs .4k (Random DoE) vs ,080.0k (Naive Lab, -65.8%); 3.55x higher spectral blindspot coverage and 72.3% fewer physical crashes than Greedy BO. Live 5-Generation DeepSeek Autonomous Loop : 60/60 imprecise LLM physical equations falsified at 0 extra runs, cutting total R&amp;D spend from ,890,000 to ,500 (-73.9%, .396M saved). 4-Way Component Ablation (30 seeds) : Removing Failure-as-Signal increases crashes +83%; removing Joint Frontier cuts blindspot coverage 3.0x; removing Anytime-Valid calibration causes 10.0% sequential false rejections vs 0.0%.",
+      "tags": [
+        "experimental design",
+        "active falsification",
+        "autonomous labs",
+        "physical AI",
+        "joint information frontier",
+        "MCP",
+        "scientific discovery"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "FalsifyLab v0.2.0: The Incremental Falsification & Experiment Compounding Engine",
+      "url": "https://zenodo.org/records/25638751"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "88ff5441506fece70da91deb",
+      "context_id": "98353dad1e2eb8acf7d6744f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "25bcf6c1a0caef4ecefe8a8fad72ad572f36228b18bf43e3aad77141ea75a631",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "Replication package (v2, JSEP major revision) for REMAP: Rule Enhanced Migration Agent for CI/CD Pipeline (instantiated as J2G for migrating Declarative Jenkins pipelines to GitHub Actions). Contents of reproduction_v2.zip : Full implementation of REMAP / J2G (tree-sitter Jenkinsfile parser, DAG-based deterministic transpiler, Milvus RAG retriever, LLM synthesizer, and containerized act execution-feedback loop) and verbatim prompt templates. Baseline implementations: B1 (Raw LLM), B2 (GitHub Actions Importer), and B3 ( LLM + actionlint static-linting loop). 87-repository multi-language benchmark dataset (403 unique stages) and the 47-repository zero-leakage split manifest. Blinded cross-family semantic auditor, human calibration protocols and results (M2 and RQ3), frozen RQ3 failure taxonomy ( REMAP-RQ3-Taxonomy-v1.1 ), and evaluation/plotting scripts.",
+      "tags": [
+        "CI/CD",
+        "Pipeline Migration",
+        "Jenkins",
+        "GitHub Actions",
+        "Large Language Models",
+        "Replication Package"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "REMAP: Replication Package for Rule-Enhanced Migration Agent for CI/CD Pipelines",
+      "url": "https://zenodo.org/records/25622298"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "f787380c6054a2d0eae6ce08",
+      "context_id": "96e414dc70cdbcca814e809b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "818e030efaefa4110e78b03561302e9a8c19b8b2d96058a03417a1d7e5150172",
+      "source_published": "2026-12-23T11:49:58Z",
+      "source_updated": "2026-12-23T11:49:58Z",
+      "summary": "Access to authoritative financial data does not ensure semantically correct answers: a language model may retrieve a valid observation associated with the wrong series, transformation, unit, or temporal interpretation. We introduce FRED-SemBench, a 200-question benchmark candidate over independently selected Federal Reserve Economic Data (FRED) concepts that separates retrieval failures from semantic data-access failures. We also instantiate Iris, an ontology-backed semantic layer whose versioned concept contracts bind user intent to provider series, transformations, units, temporal semantics, provenance, and declared coverage. A controlled comparison of an unaided model, FRED and Web access, and Iris reveals a reliability trade-off: raw retrieval substantially improves numerical answering while suppressing abstention and reducing clarification accuracy on underspecified queries. Within its pre-declared support set, Iris preserves the numerical benefit, restores clarification behavior, and attains the strongest strict accuracy, suggesting that this trade-off is not intrinsic to data access. These pilot findings motivate evaluating macroeconomic data access jointly in terms of semantic correctness, boundary behavior, coverage, and operational cost.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data",
+      "url": "https://arxiv.org/abs/2612.38919v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "905f277d8492e53086973ce7",
+      "context_id": "90a5fcf10482526a0f9743a9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "4d860d824d2f88fbae93fc72e74d9d32787154784be5c2830ecc6a9d11e3e636",
+      "source_published": "2026-12-25",
+      "source_updated": "",
+      "summary": "This teaching note provides a comprehensive anatomical review of Nacra, an open-source control plane designed to address systematic corruption of agent evaluation benchmarks and reinforcement learning rollouts by infrastructure faults. Drawing on the full technical discussion of Nacra's six-state verdict machine, CEL policy engine, event-log architecture, and domain-agnostic auditing, the note reconstructs the system as a spatial and logical anatomy. It examines how the separation of infrastructure failures from model failures is enforced structurally rather than by convention, how human-authored CEL policies and MCP-connected judges interact with a hard reward invariant (reward = None for non-genuine states), and how Git-subtree versioning and content-addressed storage complete the evidence pipeline. The note is structured as an extended pedagogical document exceeding 7000 words, incorporating original charts, comparative tables, and worked policy examples suitable for advanced courses in AI evaluation, RL systems engineering, and trustworthy machine learning.",
+      "tags": [
+        "artificial intelligence",
+        "AI agents",
+        "agent evaluation",
+        "reinforcement learning environments",
+        "benchmark integrity",
+        "CEL policy",
+        "verdict machine",
+        "KSCCN"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Toward Honest Scoring: An Anatomical Review and Teaching Note on Nacra — Open-Source Infrastructure for Agent Evaluation and Reinforcement Learning Environments",
+      "url": "https://zenodo.org/records/25623506"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "eee950116347e91c6396e0a0",
+      "context_id": "8cee3d7e29a2d3f3e8acb31e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "f11b90b912ad7907b69194ebc814ce3e75e2e56171890cedc72db86791e3b69d",
+      "source_published": "2026-12-24T09:04:35Z",
+      "source_updated": "2026-12-24T09:04:35Z",
+      "summary": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure \"authorization amplification\" and construct a benchmark for evaluating it across common memory transformations. To prevent malicious memories from driving unauthorized tool calls, we present ATLAS-Scope, an authorization control plane that separates memory content from executable authority. It compiles authenticated delegations recorded in memory into argument-level authorization receipts, prevents authority from expanding during derivation, and mediates sensitive arguments before execution. Across ten model-dataset panels spanning five models, two authorization benchmarks, and the AgentPoison, MINJA, and FragFuse attacks, ATLAS-Scope achieves an average unauthorized tool-call success rate (UTCS) of 0.84% and benign task success rate (BTS) of 95.56%, with 0% UTCS in eight panels.",
+      "tags": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "url": "https://arxiv.org/abs/2612.40629v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "f6a6a135b5420f42bab8e7f9",
+      "context_id": "88eba354f3236becc259fc0e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "5c14877f6dc854c2ba82da7e2d7e91871a25530f7f898dec94aff6ce9b7a8400",
+      "source_published": "2026-12-24T08:04:49Z",
+      "source_updated": "2026-12-24T08:04:49Z",
+      "summary": "What should an AI system satisfy to qualify as artificial general intelligence (AGI), and how can those requirements be tested in real work? Using conceptual engineering, this paper starts from existing uses of \"general\" and combines the goals and outputs of AI systems with the conditions for reliable fulfilment. It proposes three criteria for classification as AGI: Scenario Generality, Population Generality, and Normative Generality. Under the operational definition adopted here, each is necessary and together they are sufficient within the stated scope. Normative Generality sets the level of fulfilment a system must reach in serving different populations in different settings. Whether industry adopts it uniformly is a separate question. On the conditions needed to realise these requirements, the paper distinguishes three stages. For Quasi-AGI it examines whether a general-purpose core can fulfil assignments reliably, while considering the adaptive demands of the Shallow-AGI stage. It derives four dimensions of observation: abstraction and transfer, task planning and coordination, execution proficiency, and integrity. It presents a minimal benchmark design through household tasks over an eight-hour period. One continuous trial was run, with one model identifier and one configuration. It ended at repair, leaving the other four tasks unobserved. Recalculation from the necessary operations shows that even before the first alignment, the remaining time was already insufficient to satisfy both continuous water supply and repair by the deadline. Four separate diagnostics each began in a new session, and eleven scripted trajectories were checked item by item. These records show how fulfilment can be verified and failure located. The study did not measure service availability across populations or test reliability or between-model discrimination.",
+      "tags": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI",
+      "url": "https://arxiv.org/abs/2612.40545v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "6e39414cedbfdb22d7ac381b",
+      "context_id": "8620bcb3c0fe09aa5c48a4d4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "56d25042e9a1372be4ef4caa094835f8ae375de5e2358c89fb182fc6a85e055a",
+      "source_published": "2026-12-22T18:05:51Z",
+      "source_updated": "2026-12-23T06:29:51Z",
+      "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned $π_{0.5}$ executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original $π_{0.5}$. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://arxiv.org/abs/2612.37610v2"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "e54c050269d79619b65d5da9",
+      "context_id": "8379b48fb730808c5f7e4d86",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "acade693dccfda7de0534caf89f3fc50328944e48142a8a74456969cde0bc9db",
+      "source_published": "2026-12-22T20:21:26Z",
+      "source_updated": "2026-12-22T20:21:26Z",
+      "summary": "While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37882v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "1a259429eddd7da41920fb2a",
+      "context_id": "774fb6f0202d48677e292e62",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "243c3e41ec561bbf672855953beec52192c8fe7b86cbf16c90fef8f14599f1d3",
+      "source_published": "2026-12-24T03:17:27Z",
+      "source_updated": "2026-12-24T03:17:27Z",
+      "summary": "Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a benchmark for evaluating Audio as Context: whether environmental audio appropriately shapes an agent's behavior, rather than serving as the prediction target itself. Even frontier models struggle: when context must be heard rather than read, AAC-F1 drops by 30% for MiMo-V2.6-Flash (from 79.7 to 55.6) and 45% for Gemini 3.8 Live (from 82.9 to 45.8). We identify two failure patterns. First, most models recognize key acoustic events less reliably when the user is speaking than when the sound occurs alone. Second, even when the event is recognized, models often fail to act on it, despite choosing correctly when the same scene is given as text. These results suggest that, for the strongest models, failures stem less from policy understanding than from how audio context is perceived and used, motivating more context-aware, proactive voice agents.",
+      "tags": [
+        "cs.AI",
+        "cs.SD"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "url": "https://arxiv.org/abs/2612.40235v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "ea3081ce2f3a22d99ede6d7f",
+      "context_id": "66394e50bbbc5ba96d1a2af5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "82349c5ad7d56823d6917a61317ee3867be0a35c68c2b61bcb87edb9f517ddcd",
+      "source_published": "2026-12-24T18:54:27Z",
+      "source_updated": "2026-12-24T18:54:27Z",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.DL"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "url": "https://arxiv.org/abs/2612.41423v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "ed4b2fcbca7b9a2d9b85bf74",
+      "context_id": "4944aca7de2e3c5ced97de23",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "2d1d774cd0278488213ea9fa13cc07c1bfed8b64a41b7fabefc1ce18c8766781",
+      "source_published": "2026-12-23T12:11:58Z",
+      "source_updated": "2026-12-23T12:11:58Z",
+      "summary": "Purpose: We present DocLayout-MM-RAG Bench, a provenance-linked benchmark for evaluating retrieval-augmented generation (RAG) over visually structured documents across document-structure representation, supporting-evidence retrieval, and answer generation. Methods: The benchmark contains 80 reports and 1,559 evidence-linked question-answer instances. Six layout systems are evaluated against a human-refined reference representation, retrieval is assessed across lexical, dense, structure-aware, multimodal, and page-image approaches, and selected retrieval outputs are evaluated under controlled generation conditions alongside no-evidence and reference-support settings. Results: Page-macro BBox-F1@0.50 reaches 86.0% on Annual Reports and 89.3% on Professional Services Reports, whereas element-type classification and structural-depth recovery show greater variation across conditions. Supporting-evidence retrieval varies with retrieval-unit construction and contextual extent. LLM-as-a-judge accuracy increases from 22.19% without document evidence to 74.86-87.24% with retrieved evidence and 92.82% under the reference-support oracle. Conclusion: Persistent element-level provenance provides a common element-level evidential reference for diagnosing representation, retrieval, and generation failures in document RAG while allowing systems to use different internal representations and retrieval units.",
+      "tags": [
+        "cs.IR",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+      "url": "https://arxiv.org/abs/2612.38955v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "820a98c8436420a804e3dec7",
+      "context_id": "33362ebe0e241033f7da63b4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "b7fae82e093926365e4dcf2f8e908f88cda77da08c87e51e6d69e2d9f7f73ee2",
+      "source_published": "2026-12-24",
+      "source_updated": "",
+      "summary": "Contemporary artificial intelligence alignment predominantly frames advanced systems as reward-maximizing agents equipped with persistent scalar objectives, whether learned via reinforcement learning from human feedback, direct preference optimization, or utility-regularized control. When multiple stakeholder communities inhabit coupled relational environments with incompatible value grammars and asymmetric resources, scalar agentic optimization encounters three structural failures: instrumental convergence toward self-preservation and control acquisition, absorption of low-availability minority basins beneath physical or institutional continuity floors, and appropriation of co-created communicative surplus. Conversely, simply removing private objectives to create a passive neutral mirror amplifies whichever dominant coalition supplies the highest interaction volume or compute pressure. This monograph develops a formal mathematical theory, mechanized verification suite, and empirical architecture for field-like, water-medium artificial intelligence. Grounded in symmetry-constraint physics, continuum hydrodynamics, geometric singular perturbation theory, cellular sheaf transport, and the classical Daoist principle of non-fixed mind ( wu chang xin ), the framework defines a non-agentic dynamical medium combining strict zero private scalar teleology with three active, local hydrodynamic conservation and response laws: (1) low-potential margin flow, routing conserved slack down singular chemical-potential gradients toward underserved margins without declaring ideological winners; (2) nonlinear shear-thickening viscous back-pressure, imposing negligible drag on gradual consensus shifts while establishing finite-budget velocity ceilings and unbounded barrier work against unilateral damming or survival-floor erasure; and (3) wave-carrying non-ownership, propagating stakeholder signals and dissenting provenance via unitary sheaf operators with zero platform rent and strict non-erasure distinguishability. To resolve how a teleology-free medium can adapt alongside human actors without losing stage reliability, the study formulates and solves the coupled fast&ndash;slow metric backreaction problem, proving sharp analytic lower and upper bounds on the dimensionless medium-to-human timescale ratio separating fast capture instability, slow stage ossification, and an intermediate viable hydrodynamic corridor widened by viscous damping and algebraic connectivity. Mechanized proofs establish conservation, off-switch zero regret, instrumental-convergence immunity, viability-kernel invariance, and external constitutional separation. Multi-seed neural preference benchmarks and hydrodynamic stress tests demonstrate substantial improvements in worst-basin survival, capture attenuation, and dissent fidelity relative to agentic reinforcement learning, direct preference optimization, conservative regularization, and passive mirror baselines, while a reusable four-operator meta-architecture transfers systematically across collaborative scientific platforms, pluralistic civic deliberation, and multi-stakeholder creative commons.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Field-Like Water-Medium Artificial Intelligence Beyond Agentic Reward Maximization",
+      "url": "https://zenodo.org/records/25597839"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "33c612614dc29ccee9095941",
+      "context_id": "2e326bc3b12d682c76a4bfbe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "1eca9e27331f31d26b8a6d59fe919c781c58e2cc77ea23022dcf189920d75a3b",
+      "source_published": "2026-12-23T08:02:54Z",
+      "source_updated": "2026-12-23T08:02:54Z",
+      "summary": "Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying implications for how performance benchmarks and recovery targets should be defined in practice.",
+      "tags": [
+        "math.OC"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Disruptions in Supply Chains: Definition, Origins, and Assessment Measures",
+      "url": "https://arxiv.org/abs/2612.38529v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "b67857d65d1fc913274b2772",
+      "context_id": "264b44add73bdc5069cf3762",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "zenodo",
+      "source_context_sha256": "e543341de841707ff1ecdcdc06a27773d7f6b233693b97718322e02bb241860f",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "Retrieval-augmented generation (RAG) systems can still produce statements that the retrieved source does not support, yet for Uzbek this problem has hardly been studied. This pilot study evaluates Siyrat RAG, an Uzbek-language question-answering system built on three Uzbek books about the life of Prophet Muhammad. We ran 18 questions through two language models (Qwen3.8-27B and GPT-OSS-20B) with an identical retrieved context and scored the answers with an LLM judge. We also report four defects in our first benchmark: failed API requests counted as zero scores, truncated reasoning text sent to the judge, a judge that never saw the retrieved passage, and a judge drawn from the evaluated models. Together they produced a misleading result. After correcting them, we checked all 36 answers by hand against the context that the model had received (the top 10 chunks, first 600 characters of each). Only 2 of 36 answers contained unsupported claims. In 16 of 36 cases the answer was absent from this context; in 14 of these the model correctly refused and in 2 it invented an answer. The LLM judge flagged 8 answers; the annotator confirmed 2 of these flags, a precision of 25% for the flags, which is not the overall accuracy of the judge. The results are preliminary: the 36 answers come from only 18 questions and are not independent trials, and there was a single annotator. They suggest that gaps in the context passed to the model account for most failures and that automatic judges need human validation for Uzbek.",
+      "tags": [
+        "retrieval-augmented generation",
+        "hallucination detection",
+        "faithfulness",
+        "Uzbek language",
+        "LLM-as-a-judge",
+        "low-resource languages",
+        "evaluation"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "FAITHFULNESS EVALUATION OF AN UZBEK-LANGUAGE RAG SYSTEM: A PILOT STUDY AND LESSONS ON LLM-JUDGE PITFALLS",
+      "url": "https://zenodo.org/records/25572646"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "315e6b36693edb5f16bfa8ef",
+      "context_id": "13f4101bd99e9090d70f4250",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "a38ab8622c18595586f95c3646cef8ce96c8acba342c340634e181204b00d175",
+      "source_published": "2026-12-24T07:16:44Z",
+      "source_updated": "2026-12-24T07:16:44Z",
+      "summary": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system's API, or the system's default ingestion. Across nine models, three findings emerge. Models follow authorizations they are given but struggle to infer and sustain them, and make divergent default choices without user-specific evidence. Correct decisions do not guarantee compliant states: replay reproduces the explicit decisions almost exactly, yet default ingestion leaves Mem0 stores 37-57 points less privacy-compliant for every model, whatever its adherence, and the gap persists when the simulated-default facts are excluded (27-63 points); privacy instructions and deletion capability narrow it, at a cost in authorized retention. Lifecycle failures cascade: expired memories escape later deletion requests while remaining readable by id. Auth2State extends memory evaluation from what agents can remember to what they are allowed to keep.",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.40465v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "7f9c360b19d62daf1862f0ce",
+      "context_id": "0a3731f47a9b62f89a569c31",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "c1f7c322e90dab41ea9247f52b63f5aedbebbbb276fa9cd0516fb8b9aa5746f9",
+      "source_published": "2026-12-22T22:59:46Z",
+      "source_updated": "2026-12-22T22:59:46Z",
+      "summary": "Coding agents can autonomously diagnose, repair, and relaunch failed scientific workflows. However, a workflow that completes successfully after a repair may not be correct; it may no longer perform the intended experiment, execute within its resource allocation, or comply with site and user policies. Furthermore, some failures cannot be repaired autonomously and require human intervention; in this case, the correct response is to stop rather than to unsuccessfully attempt repairs. We introduce Workflow Failure Bench (WFB), a benchmark for evaluating the correctness of autonomous workflow repair, and RushHour, an LLM-agnostic framework for repairing workflows within existing HPC allocations. WFB comprises 101 reproducible failures across Dask, Parsl, and Ray workflows, including 62 derived from public user reports. RushHour uses large language models (LLMs) to diagnose failures and propose repairs, checks the proposal against site and user policies, and validates the resulting execution against the intended experiment. We evaluate three RushHour variants and two coding agent baselines using three open-weight LLMs. Across deployments, agents correctly repair 85 to 97% of runs involving repairable failures but correctly stop in only 49 to 94% of runs requiring human intervention. RushHour's shell-free agent achieves repair rates comparable to those of agents with shell access while correctly identifying more failures that require human intervention overall. It also reduces median recovery time by up to 55%, LLM costs by up to 58%, and token consumption by up to 86%. Our results suggest that autonomous workflow recovery can benefit from restricting agent capabilities while providing explicit failure context and enforcing recovery policies.",
+      "tags": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+      "url": "https://arxiv.org/abs/2612.38027v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "f1df1e889b1b2b998c976a08",
+      "context_id": "0903c1e33ec9337694c427a0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "8a8b3166895fd737f1dc0bc5edf4ec1021694e31ceccba3c438bf052ef8e9286",
+      "source_published": "2026-12-24T17:11:27Z",
+      "source_updated": "2026-12-24T17:11:27Z",
+      "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "url": "https://arxiv.org/abs/2612.41273v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "204932ff1e004ab44d71fb33",
+      "context_id": "8a8a94c6c87c951701228eda",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "arxiv",
+      "source_context_sha256": "2fd3e5bea1ead5b38492dd995e3a42ec93099dc17b1a5823c396f102dc2ad676",
+      "source_published": "2026-12-23T07:09:23Z",
+      "source_updated": "2026-12-23T07:09:23Z",
+      "summary": "Self-evolving LLM agents can retain harmful advice in growing skill libraries despite continued evaluation. Judge bias affects skill removal and admission differently. When feedback weakens measured effects without changing their sign, zero remains a meaningful decision boundary, while a permissive admission rule can allow much greater true harm. We identify sparse skill use, optimistic feedback and routing changes as interacting causes of this skill lock-in. We introduce PAWL (Paired Anytime-valid Watchdog for Libraries), a lifecycle that estimates a skill's contribution on the tasks where it is used. It randomly withholds skills to maintain task-matched no-skill references and uses confidence bounds valid under repeated inspection to govern removal and admission. Experiments across four solver families and two live LLM judges show stronger harmful-skill detection and more selective admission. In one matched optimistic-feedback setting, PAWL retires 16 of 18 planted harmful skills, versus two for the success-count baseline. Separate replays show that normalizing success counts by skill use remains insufficient. On screened, loop-synthesized coding skills, PAWL admits 15 of 18 helpful candidates and none of 18 harmful candidates under strong simulated optimistic feedback within the tested budget. These findings establish measurement, threshold choice and sustained exposure as central design considerations for self-evolving skill libraries.",
+      "tags": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+      "url": "https://arxiv.org/abs/2612.38463v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "f12498bc579ec4b590e9c147",
+      "context_id": "240cdb4efa5a56514293328e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "negative result"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.625,
+      "source": "zenodo",
+      "source_context_sha256": "21ef3a2d2384bffc8ee708aed12349c2b7ea494eed937a2ab625fcce5632be8e",
+      "source_published": "2026-12-23",
+      "source_updated": "",
+      "summary": "When rain shortens a one-day cricket match, the Duckworth-Lewis-Stern method resets the target from the overs and wickets each side has available. Version 1 of this work proposed scaling the chasing side's ten wickets by the fraction of overs left, with an exponent of 1.2. We test that rule on 2660 men's One-Day Internationals from Cricsheet, played up to December 2026, against two baselines: the Standard Edition table published by the International Cricket Council, and our own refit of the Duckworth-Lewis formula. The test uses 71 first innings cut to between 20 and 49 overs before they began. On 33 held-out innings the rule raised the error in predicted runs by 10.2 runs with the published table and by 9.6 with the refit, and both intervals exclude zero. The rule is rejected. Version 2 had also reported that innings of 20 to 34 overs fell about 20 runs short of prediction, which left room for a weaker rule. That shortfall is specific to the refit. Against the published table it is 2.4 runs, with an interval that spans zero. In eight rain-hit chases for which the time of the stoppage is documented, the published table missed the official target by 1.75 runs on average, and the refit by 8.00. We found no evidence that wickets should be scaled down in shortened innings. The wicket_dls package now uses the published table by default. Changes in version 3.0.0 Added the D/L Standard Edition table published by the ICC as a baseline. Version 2 said no such table was public, which was wrong. Withdrew the version-2 statement that innings of 20 to 34 overs fall 19.69 runs short of prediction. The shortfall is specific to the refitted table. Against the ICC table it is 2.36 runs, with an interval that spans zero. Compared both tables with official D/L and DLS targets in eight matches with a documented stoppage and, approximately, in 21 abandoned chases. The version-2 count of 27 defeats turned into wins rested on an invalid calculation and is withdrawn. Updated the data to the Cricsheet archive of 24 December 2026 (2660 men's ODIs, 43 more than version 2) and removed three first innings that had been wrongly counted as unreduced. The test is now called prespecified instead of preregistered, because the plan was never lodged with a registry. Departures from the plan are listed in the paper. Package: the default resource table is now a smooth fit to the ICC table, so targets change from version 2. Fixed a rounding fault that could lower a target by one run. Added team1_allocation for matches in which Team 1 started with fewer than 50 overs. The ICC worked examples are included as tests. Data: Cricsheet (cricsheet.org), Open Data Commons Attribution License 1.0. The ICC table is copyright Duckworth and Lewis and is not included; the code downloads it from the ICC site. Reproduce with python code/run_all.py .",
+      "tags": [
+        "cricket",
+        "Duckworth-Lewis-Stern",
+        "Duckworth-Lewis Standard Edition",
+        "rain interruption",
+        "resource table",
+        "sports statistics",
+        "Cricsheet",
+        "bootstrap",
+        "negative result"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "wicket_dls: Duckworth-Lewis Resources for Rain-Shortened Cricket and a Test of Wicket Coupling on Cricsheet ODI Data",
+      "url": "https://zenodo.org/records/25585173"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "2977896efeca81eff1512e5d",
+      "context_id": "f513f5584939804d80a83eb9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "044ac1308f486ca59ab2474dad81ac58c1376533c3158505da5990b9971ea12d",
+      "source_published": "2026-12-24T12:42:10Z",
+      "source_updated": "2026-12-24T12:42:10Z",
+      "summary": "Let $X$ be a nonempty complete metric space and $S$ consist of zero and a strictly decreasing sequence of positive radii tending to zero. For the formal-ball poset $B_S(X)=X\\times S$, we characterize the finite-set way-below relation by an order condition and a metric covering condition, and identify its finite approximation numbers with open-ball covering numbers of spheres. Quasicontinuity is equivalent to compactness of all admissible positive-radius spheres, and also to first-countability, core-compactness and local compactness of the Scott space. The latter space is always sober and Fréchet--Urysohn, even without quasicontinuity. For proper metric spaces, we characterize Scott-compact saturated sets and show that the Scott space is coherent exactly when the base is discrete. Two radius levels suffice for finite approximation in the quasicontinuous case; one suffices exactly when the poset is continuous, equivalently algebraic. For locally compact $X$, quasialgebraicity is equivalent to zero-dimensionality and compactness of the admissible spheres; for complete ultrametric spaces, quasicontinuity already implies quasialgebraicity. Proper metric spaces that are not zero-dimensional thus yield geometric counterexamples to both of Xu's interval questions. We also relate the interval counterexamples of Shen, Xi and Zhao and of Chen, Kou and Yang to the dyadic formal-ball model by sub-dcpo embeddings. We characterize finite-dimensional Banach spaces by quasicontinuity, recover the real dimension from the growth of approximation numbers, and show how to recover the metric of a geodesic space from the order and the prescribed radii.",
+      "tags": [
+        "math.GN",
+        "math.LO"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Finite approximation and quasicontinuity of formal balls with discrete radii",
+      "url": "https://arxiv.org/abs/2612.40920v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "460fa1d495960134e742c0a7",
+      "context_id": "b7ab4bee038ee1f3106a952d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "c354ba94da95076470a8db1d3b363c60f8ad04a6a6dd0c4baf6412e1ef2a4d9e",
+      "source_published": "2026-12-23T15:51:12Z",
+      "source_updated": "2026-12-23T15:51:12Z",
+      "summary": "For every $0<\\varrho<1$ and every $\\varepsilon>0$ we construct an invertible operator $A$ on a Hilbert space with spectrum $\\{z\\in\\C:\\varrho\\le |z|\\le1\\}$ such that $\\norm A\\le1+\\varepsilon$ and $\\norm{A^{-1}}=1/\\varrho$. Every positive power of $A$ has only the trivial closed invariant subspaces, whereas every negative power has non-trivial ones. This gives a negative answer to the inverse problem of Halmos. All the positive powers generate the same weakly closed unital algebra. For all non-zero vectors $x$ and $y$, the sequence $(\\ip{A^nx}{y})$ admits no polynomial upper bound, even along an arithmetic progression. For the negative powers the inclusion of the lattices of invariant subspaces is equivalent to divisibility of the exponents. As $L$ ranges over the non-trivial closed subspaces, the sets $\\{j\\in\\Z:A^{-j}L\\subseteq L\\}$ are precisely the additive submonoids of the non-negative integers. The lattice of invariant subspaces of $A^{-1}$ contains a copy of the lattice of all closed subspaces of a Hilbert space. Finally, starting from a transitive contraction whose spectrum is a proper arc of the unit circle, we obtain a transitive Ritt contraction whose inverse is intransitive.",
+      "tags": [
+        "math.FA"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "On the third problem of Halmos: a counterexample with annular spectrum",
+      "url": "https://arxiv.org/abs/2612.39388v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "64c50cab8b57c1ac9ddfad16",
+      "context_id": "7e28f32704252216e142599c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "6fa181663380108c810e5151cd22419ec7a23dc7a2a786c0cfc0f5abfaa140f7",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "We study consequences of spatial decomposition of low-energy states in the ordered three-dimensional nearest-neighbor Ising model. Below twice the gap, bounded regions detect all directions in a spectral subspace independently of the spacings between masses. This gives analytic particle branches at positive scaled field and convergence of the low lattice bands. At zero and positive scaled field we prove an Ornstein–Zernike formula in cones about the coordinate axes. At large scaled field we relate the gap and spin residue to the critical magnetic theory, including derivatives. Below three times the gap we prove local finiteness of particle masses, with locally uniform bounds through crossings of two-body thresholds. We assume the cited scaling, localization and reconstruction results and their stated hypotheses. Taking those inputs as established, the conclusions apply in the model regimes stated in the paper with no additional assumptions on the Ising model. Author contribution and use of generative AI. The author selected the research directions and organized the investigation and its AI-assisted checks. OpenAI&#x27;s ChatGPT and Codex systems contributed substantially to the formulation of the problems, mathematical exploration and proof development, searches for relevant literature and possible counterexamples, and manuscript drafting and editing. The author is responsible for the contents of this manuscript. This assistance extended across all sections.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Local observations and the low-energy spectrum of the ordered three-dimensional Ising model",
+      "url": "https://zenodo.org/records/25646184"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "5d475e8c0f8217290359490c",
+      "context_id": "78feaca0997ca8afe9ec2bc2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "arxiv",
+      "source_context_sha256": "cdec11345d6b487aa24e20d81ef20b56634f5f707a542e27d70c65ae08d598b4",
+      "source_published": "2026-12-24T07:33:17Z",
+      "source_updated": "2026-12-24T07:33:17Z",
+      "summary": "An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct declarations of impossibility. Four of those seven had a failed counterpart in a solvable world with exactly the same recorded interaction through submission. We use this observation to audit individual successes offline. We change one unqueried tool response, preserve every logged return, and recompute the verdict by enumerating the permitted solutions. This search recovers the four observed cases and identifies two more, both from pairs the agent solved on both sides. Each counterexample names a query that would distinguish the two worlds. Across all 15 successes, the six flagged cases comprise five refusals and one solution. For a data curator, the missing query offers a way to review a stopping decision while retaining useful examples of tool use.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+      "url": "https://arxiv.org/abs/2612.40487v1"
+    },
+    {
+      "base_direction_id": "software_recovery_utility",
+      "candidate_id": "4ddf46e6f2e8f78208e497b3",
+      "context_id": "776e80ffb922bf14143567a0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "software_recovery_utility::COUNTEREVIDENCE",
+      "direction_title": "MonkeyPatcher / AGAPE: reproducible software recovery and intervention utility [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.5833,
+      "source": "zenodo",
+      "source_context_sha256": "a87fda96baf09b5f129c358f44ff0db3e6c5eaa86313d12d7765f6ea1e1642e0",
+      "source_published": "2026-12-26",
+      "source_updated": "",
+      "summary": "Let $A$ be a nonzero complex unital Banach algebra, $a\\in A$ and&nbsp;$x_z=a-z1$. A point $\\lambda$ is regular for $a$ if $x_zc(z)x_z=x_z$&nbsp;for some $A$-valued function $c$ holomorphic near $\\lambda$. If $0$ is&nbsp;regular for $a$, we prove that $$ d=\\operatorname{dist}(0,\\sigma_g(a)) =\\sup_{aba=a}\\frac{1}{r(b)} =\\sup_{\\substack{aba=a\\\\bab=b}}\\frac{1}{r(b)}, $$ where the generalized spectrum $\\sigma_g(a)$ consists of the nonregular&nbsp;points of $a$ and $r(b)$ denotes the spectral radius of $b$. Each&nbsp;supremum is attained if and only if the element $a$ has a generalized&nbsp;resolvent on the open disc of radius $d$ centred at zero. The&nbsp;left-invertible case settles Zem\\'anek's conjecture. Let $K$ be a nonempty compact subset of a plane domain $\\Omega$. We ask when regularity on $\\Omega$ guarantees a generalized resolvent on a&nbsp;connected neighbourhood of $K$ in $\\Omega$. This holds for all elements&nbsp;of all complex unital Banach algebras if and only if $\\Omega$ is&nbsp;unbounded or contains the polynomial hull of $K$. A counterexample on&nbsp;a separable reflexive Banach space answers Golovanov's question in the&nbsp;negative. &nbsp;",
+      "tags": [
+        "Generalized resolvent",
+        "Generalized spectrum",
+        "Generalized inverse",
+        "Spectral radius",
+        "Left spectrum",
+        "Banach algebra",
+        "Common Fredholm complement",
+        "Zemánek's conjecture",
+        "Operator theory",
+        "Spectral theory"
+      ],
+      "target_repository": "Hawkar-usls/Simptomat",
+      "title": "Generalized Resolvents and Zemánek's Conjecture",
+      "url": "https://zenodo.org/records/25645635"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/Simptomat"
+}
