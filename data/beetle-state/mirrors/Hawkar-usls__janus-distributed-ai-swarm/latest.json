@@ -1,9 +1,89 @@
 {
-  "batch_id": "6ff3aefff4f644ccd8fc",
+  "batch_id": "168661319fa391b3ed28",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
   "items": [
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c47083772e101c5f3c140e98",
+      "context_id": "33726203f48a6df21f3a9db4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "multi-agent"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.75,
+      "source": "arxiv",
+      "source_context_sha256": "56a197d44cffec16847a0e6afd9fe260f53ff0159498ee3f78633a48633ca2cf",
+      "source_published": "2026-12-25T08:13:37Z",
+      "source_updated": "2026-12-25T08:13:37Z",
+      "summary": "Multi-agent systems tackle complex tasks by dividing work among agents that rely on one another's intermediate results. In such systems, errors can propagate across agents, obscuring their origins, and different mistakes can lead to similar outcomes while requiring different corrections. Accurate failure attribution is therefore essential for targeted debugging and system improvement. Moreover, pinpointing the decisive step is often challenging, and inferring the responsible agent from this step can lead to errors in both predictions. We find that reversing this order by identifying the agent first improves failure localization on Who&When Pro. Motivated by this finding, we propose AFALens, a training-free framework that decouples agent identification from the subsequent diagnosis of when and how the error occurred. Using a single large language model (LLM) judge, AFALens examines an execution trace from two complementary perspectives. Reading forward, the judge identifies the responsible agent (Who) based on how predictable each action was given the information available at the time. Diagnosing backward, it revisits the agent's actions in light of the completed execution to locate the decisive step (When) and identify the error mode (What). Experiments with five LLM judges on Who&When Pro and AEGIS demonstrate improvements in all three tasks and their joint accuracy, while shared-prefix execution reduces the number of input tokens processed by approximately 85%.",
+      "tags": [
+        "cs.MA"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Read Forward, Diagnose Backward: Decoupling Decisions in Multi-Agent Failure Attribution",
+      "url": "https://arxiv.org/abs/2612.41921v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "0ec1520ea28860095036e3f2",
+      "context_id": "53977248aee3051520cd496b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "agent orchestration",
+        "multi-agent"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.25,
+      "source": "github_repository_search",
+      "source_context_sha256": "7b7b8e17caf4dc353640c1baea75a0e1d99fb90ba961f87ad09db6d4e6a49923",
+      "source_published": "",
+      "source_updated": "2026-12-28T17:33:12Z",
+      "summary": "Multi-agent orchestration control plane: durable checkpoints, policy and LLM gateways, hash-bound human approvals, memory and trace store. MVP built; no distributed worker yet.",
+      "tags": [
+        "adr",
+        "architecture",
+        "design-document",
+        "durable-execution",
+        "fastapi",
+        "human-in-the-loop",
+        "llm",
+        "multi-agent",
+        "orchestration",
+        "python",
+        "workflow"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Tuhin-SnapD/conductor",
+      "url": "https://github.com/Tuhin-SnapD/conductor"
+    },
     {
       "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "d981055210eed932ae5a17d6",
@@ -94,8 +174,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "e1ea3a228a44748099cafc31",
-      "context_id": "326e65506293de4521ccee39",
+      "candidate_id": "4afb3e4cb8303ab378b1ed2a",
+      "context_id": "d6e5db68f952c440c08a3149",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -109,41 +189,28 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "null result"
+        "multi-agent"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "7954a048d66d58954803a135c5779e381aeb4dff96e37536d9a2bc6d19551994",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "V.I.D.A. Open Science Series · Vol. 19 · Revised preprint 1.0.2 / Preprint revisado 1.0.2 English and Spanish editions of the same study. Ediciones en español e inglés del mismo estudio. Previous version / Versión anterior 1.0.1 · All versions / Todas las versiones Changes to the analysis Version 1.0.2 corrects a sample-selection error in the spin analysis, identifies the O4 catalogs and expands the bibliography to 67 sources. In version 1.0.1 the mass filter retained four simulated controls in a correlation of 330 rows. The new calculation uses only the 326 observed systems with effective spin and redshift. The updated Spearman correlation is 0.224192. The effect-size criteria remain unmet. The 339 mass comparisons were already restricted to observations. Of 127 gamma-ray bursts, none met the sustained joint cutoff rule. There were no bilateral echo candidates in 16 distinct mergers. Ten were measurable in at least one search. The study tests exploratory criteria and does not establish the existence or absence of white holes. Búsqueda de cortes abruptos en ráfagas de rayos gamma y ecos en ondas gravitacionales La versión 1.0.2 corrige la selección de la muestra de espín, incorpora las fuentes de O4 y amplía la bibliografía a 67 referencias. En la versión 1.0.1 cuatro controles sintéticos habían pasado el filtro de masas usado para calcular la correlación de 330 filas. El recálculo usa solo las 326 observaciones con espín efectivo y corrimiento al rojo. El coeficiente de Spearman es 0,224192. No se alcanzan los dos umbrales de magnitud del efecto. Las 339 comparaciones de masas ya se limitaban a observaciones. Ninguna de las 127 ráfagas cumplió la regla conjunta de corte sostenido. No se encontraron candidatos a eco bilateral en 16 fusiones distintas. Diez tuvieron señal suficiente en al menos una búsqueda. El trabajo contrasta criterios exploratorios y deja abierta la cuestión de la existencia de agujeros blancos. Files and scope / Archivos y alcance The two PDF files are complete language editions. The ZIP contains the source snapshot, reduced data, offline calculation, 19 Lean modules and 19 archived logs for 168 declarations and three examples. The earlier videos and legacy reports remain in 1.0.1. Their spin estimate is superseded by Table 3. The event-level checks do not reprocess the raw detector signals. Los dos PDF contienen el artículo completo. El ZIP incluye la instantánea del catálogo, tablas reducidas, recálculo sin conexión, 19 módulos Lean y 19 registros archivados de 168 declaraciones y tres ejemplos. Los vídeos e informes históricos permanecen en la 1.0.1. La tabla 3 sustituye su cálculo de espín. No se reprocesaron las señales crudas. Use of AI / Uso de IA The author directed the research. Earlier automated evaluations included Claude, Gemini and Codex. For this revision OpenAI Codex assisted with the new selection and statistical code, source comparison, figures, bilingual writing and checks. Google Citation Checker in Antigravity was used to compare statements with available sources. A new Devin Cloud session received only the GWOSC source, snapshot fingerprint and analysis protocol, without the manuscript, code or expected results. Its separate implementation reproduced the mass and spin calculations with the same data. This computational cross-check does not supply independent observations. Automated citation checks are partial. They are not peer review. The author is responsible for the interpretation. El autor dirigió la investigación. En las evaluaciones anteriores intervinieron Claude, Gemini y Codex. En esta revisión se utilizó Codex de OpenAI para la selección, el código estadístico, el cotejo, las figuras, la redacción bilingüe y las pruebas. Se usó Citation Checker de Google en Antigravity para contrastar afirmaciones con las fuentes disponibles. Una sesión nueva de Devin Cloud recibió solo el protocolo con la fuente, la huella y las reglas, sin manuscrito, código ni resultados esperados. Reprodu",
+      "source": "arxiv",
+      "source_context_sha256": "ee0d24f7c119a53b30bed587b94de92b379f826068bdc8b103cbe4cda8d01b52",
+      "source_published": "2026-12-25T05:16:18Z",
+      "source_updated": "2026-12-25T05:16:18Z",
+      "summary": "The limited capabilities of individual embodied artificial intelligence (AI) agents make multi-agent cooperation essential for complex missions. When conventional terrestrial infrastructure is unavailable, an edge information hub (EIH) mounted on an autonomous aerial vehicle (AAV) can be deployed on site to command these agents. Integrating sensing, computing, and communication capabilities, the EIH serves as the global eyes and brain, coordinating heterogeneous agents that act as distributed hands and feet. In the resulting Internet of embodied AI agents (IoA), the EIH generates public commands intended for all agents and private commands intended for individual agents, thereby forming sensing-communication-computing-control (SC3) closed loops. We model the EIH-to-agent command system using orthogonal public and private channels, with each private channel also delivering public commands not received over the public channel. We then optimize the power allocation among these channels to minimize the sum of the linear quadratic regulator (LQR) costs across all SC3 closed loops. The original problem is reformulated as a tractable convex problem. Under the assure-to-be-stable assumption, we derive expressions for the optimal transmit powers and reveal their dependence on the command content, channel parameters, and mission-target instability. Simulation results show that the proposed design consistently outperforms baseline schemes. These results highlight the importance of tailoring communication systems to both command content and control requirements in future IoAs.",
       "tags": [
-        "VIDA-Open-Science-Series",
-        "gamma-ray bursts",
-        "gravitational waves",
-        "Lean 4",
-        "formal verification",
-        "reproducible research",
-        "null results",
-        "GWOSC",
-        "atFunctions",
-        "GWTC-4.1",
-        "GWTC-5.0",
-        "GWTC-6.0",
-        "O4",
-        "spin correlation",
-        "preprint in English and Spanish"
+        "cs.IT",
+        "eess.SY"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Searching for Abrupt Cutoffs in Gamma-Ray Bursts and Echoes in Gravitational Waves — Observational Tests and Formal Verification in Lean 4",
-      "url": "https://zenodo.org/records/25689262"
+      "title": "Content-Aware Command System Optimization for the Internet of Embodied AI Agents",
+      "url": "https://arxiv.org/abs/2612.41780v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "d2793d84e4807b638c6b7629",
-      "context_id": "9be71787a8e6420493bfb83a",
+      "candidate_id": "6b9f9cd318ab00b6f3123c2f",
+      "context_id": "d481d2fbd4fdca2418be8f14",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -162,15 +229,17 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "21481b61b3bf1983a93e5d42912be034409349137fa81301edb752cecacaa730",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "This package accompanies the article \"A T-shirt&ndash;Story-Point Benchmark for Cross-Project Agile Effort Estimation\" by Issa Atoum and Nour Ali (manuscript JSSOFTWARE-D-26-00735R1, Journal of Systems and Software, under review). Contents Final labels of 913 requirements from 47 projects: consensus story points and T-shirt sizes ( data/custom_final.csv ) Original size and released size of each requirement ( data/source_sizes.csv ) Cross-tabulation of T-shirt size and story points ( outputs/r2/crosstab_size_by_story_points.csv ) Test items of the five holdouts, the 100 holdouts, and leave-one-project-out validation ( outputs/r2/splits_*.csv ) Predictions for each requirement, and project-level and fold-level results for TAWOS Scripts, the protocols of the added experiments, and a workbook that links each result to its table About the labels The article and README.md describe the labels. Results that use the T-shirt size are conditional on it. Limits The text of TAWOS issues is not redistributed; it is available from the authors of TAWOS 1.1. The proxy size of each TAWOS issue was not preserved, so these models can be checked only by fold and project. How to use Start with README.md . It lists the command and output file for each table. The checks from stored predictions need no training and run in seconds. License Data and workbook: CC BY 4.0. Scripts: MIT License.",
-      "tags": [],
+      "source": "arxiv",
+      "source_context_sha256": "dad36073cbbad78c43d56b77870275617d402648c0d3d924eb439a545bb373b3",
+      "source_published": "2026-12-25T04:23:28Z",
+      "source_updated": "2026-12-25T04:23:28Z",
+      "summary": "Aligning LLMs with diverse cultural values is essential for their global deployment. Human cultures exhibit structured relationships that capture value similarities and differences, shaping cultural-sphere structure. However, existing methods primarily treat cultures as isolated targets, leaving these relationships largely underused. To bridge this gap, we investigate whether cultural-sphere structure can serve as a relational prior for cultural alignment. Across 10 models and 3 complementary benchmarks, sphere-aware prompting consistently outperforms culture-only baselines, with particularly large gains for low-resource cultures. It recovers more human-like cultural structure. To identify the source of improvement, we ablate the prompt and find agreement among same-sphere cultures as the strongest effective signal, with larger gains on questions exhibiting greater within-sphere consensus. We further study its effectiveness on target cultures where data is unavailable. Using within-sphere consensus as proxy supervision, sphere-aware fine-tuning substantially improves alignment on held-out cultures and generalizes to an unseen benchmark. Overall, the results support cultural-sphere relations as a useful prior for alignment across both prompting and fine-tuning.",
+      "tags": [
+        "cs.CY"
+      ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Replication package: A T-shirt–Story-Point Benchmark for Cross-Project Agile Effort Estimation",
-      "url": "https://zenodo.org/records/25696130"
+      "title": "Beyond Isolated Cultures: Cultural-Sphere Priors Improve Cultural Characterization and Narrow Low-Resource Alignment Gaps",
+      "url": "https://arxiv.org/abs/2612.41749v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -208,8 +277,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b4b2f7fe116f7df57322f50a",
-      "context_id": "e7afe241266985babb3c0705",
+      "candidate_id": "7445c969cb389517931ec2a4",
+      "context_id": "c5d2e7e5aa9b232a59e56a0c",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -228,23 +297,17 @@
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "ebb485f56fe79eadd85c389275f79ca632161b135fa551f61f6fe4540d8cdc9e",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Cross-Silo Bridge: Mouse hypothalamic studies link C2CD5 loss to mitochondrial trafficking defects (PMID 34034255) and altered MC4R endocytosis (PMID 31666192); SEA-AD L4IT_1 decline motivates testing cortical neuritic motility under Aβ42, while the oligodendrocyte eQTL and PD brain TMT reduction (-0.275, P = 0.0216) add regulatory and cross-disease context. Abstract Neuritic mitochondrial transport failure accompanies Alzheimer&#x27;s disease (AD), yet canonical amyloid- and tau-centric models miss upstream lipid-binding regulators of organelle trafficking. Outside neurodegeneration, mouse hypothalamic studies linked loss of the C2-domain phosphoprotein C2CD5 to impaired mitochondrial trafficking, structure, and function (PMID 34034255) and altered MC4R endocytosis (PMID 31666192). Whether C2CD5 depletion similarly sensitizes human cortical neurons to amyloid-induced transport failure remains untested. In SEA-AD cohorts, C2CD5 declines with pathology in excitatory L4IT_1 neurons (pathology slope -0.0991, adjusted P = 0.0125; PMI adjusted P = 1.0), Sst_25 (-0.1426), VLMC_1 (-0.2158), and Astro_1 (-0.2288), whereas nearby ST8SIA1 rises in VLMC_1 (+0.3622) and Astro_1 (+0.2265), and overlapping C2CD5-AS1 plus an unnamed overlapping non-coding locus lack pathology trajectories. Causality remains unresolved: oligodendrocytes were the only assayed cell type with a statistically significant rs73080481 eQTL (beta +0.3227, Bonferroni P = 3.22e-4), leaving regulation in L4IT_1 unresolved, while the rs73080481 AD GWAS association P value is 0.2799 (beta -0.0149), leaving AD locus attribution unresolved. Because intracellular C2CD5 has unassessed structural confidence and pocket geometry, modulation favors intracellular nucleic-acid or physiological restoration approaches such as intrathecal antisense strategies, with dosage control given gnomAD LOEUF 0.981 and a 0.4024 proliferation-boost fraction. To distinguish injurious loss from adaptive compensation, three-donor human iPSC-derived cortical excitatory neurons will undergo strand-selective C2CD5 knockdown during oligomeric Aβ42 exposure with physiological wild-type or lipid-binding-deficient C2-domain mutant rescue, using blinded neuritic mitochondrial tracking as the primary readout. Pre-Registered Gating Card Assay System: Mature human iPSC-derived cortical excitatory neurons (3 donors) under vehicle or oligomeric Aβ42 (1 µM monomer equivalent, 24 h), comparing scrambled vs 2 strand-selective C2CD5 siRNAs outside C2CD5-AS1/ENSG00000256973 exonic overlap, crossed with empty vector, siRNA-resistant wild-type C2CD5, or lipid-binding-deficient C2-domain mutant. Blinded primary endpoint: fraction of neuritic mitochondria with &gt;= 2 µm directional run in 5 min (secondary: neuritic ATP); donors as inference unit. Primary Go Gates Assay eligibility: &gt;= 20% Aβ42-induced motile-fraction loss in scrambled-siRNA empty-vector controls, &gt;= 30% endogenous C2CD5 protein depletion per siRNA, and &gt;= 90% viability vs matched vehicle. Locus specificity and rescue titration: &lt; 20% change in each detectable neighboring transcript (C2CD5-AS1, ENSG00000256973, ST8SIA1) by strand-specific RNA assays vs scrambled controls; rescue protein titrated to 80-120% of untreated endogenous C2CD5 with verified mutant lipid-binding loss and matched folding/stability. Primary Efficacy Go: donor-level 95% CI lower bound L &gt;= +20% (Δ_go = +20%) for excess Aβ42-induced motile-fraction decline (averaged across 2 siRNAs, normalized to scrambled-siRNA vehicle), with directional agreement between both siRNAs. Rescue confirmation: physiological wild-type C2CD5 (80-120% endogenous) recovers &gt;= 20% of excess motility loss and outperforms both empty vector and the lipid-binding-deficient C2-domain mutant. Kill &amp; Safety Stops Compensation / Harm Stop: donor-level 95% CI upper bound U &lt;= 0% (Δ_comp = 0%), confirmed by physiological wild-type C2CD5 rescue reversing the depletion-induced motility improvemen",
+      "source": "arxiv",
+      "source_context_sha256": "120afd68156a471611c1c2c7f4050ccfee14772e391123bc6f08b12b5961777f",
+      "source_published": "2026-12-25T03:57:26Z",
+      "source_updated": "2026-12-25T03:57:26Z",
+      "summary": "An explanation attached to an IoT intrusion alert can disclose which device produced the traffic, and shrinking the payload does not prevent it. With random forest recipients on N-BaIoT, a 16-byte release of the attribution vector identifies the originating device with a balanced accuracy of 0.771-0.834, against 0.856-0.927 for the 462-byte full reference and 0.217-0.218 for the attack class alone. Payload minimization is therefore not a disclosure control for alert streams crossing a trust boundary. The study measures what alert-attached attributions give away under three recipient access conditions, using serialized payloads, disjoint acquisition and evaluation cohorts, matched information-access controls and paired uncertainty estimates. CICIoT2023 fails the unchanged detector-quality gate after one bounded redesign, leaving N-BaIoT and TON_IoT for primary disclosure assessment. A reduced, single-seed secondary experiment pairs a multilayer perceptron with KernelSHAP and reproduces the known-device result. Full-payload membership area under the receiver operating characteristic (ROC) curve (AUC) ranges from 0.490 to 0.511 across primary corpora and recipients, and paired increment intervals do not establish practical equivalence. Reconstruction and surrogate outcomes require interpretation alongside scale instability, numerical failures and matched baselines. No tested policy meets the joint utility and known-device increment criteria across primary seeds for the logistic or random forest recipient. A release assessment must name the protected information and the recipient's access. Short payloads and weak observed membership inference do not establish confidentiality, while agreement with a triage proxy does not establish operational usefulness.",
       "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "C2CD5",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
+        "cs.CR"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Multi-compartment C2CD5 depletion in Alzheimer's disease implicates C2-domain-dependent neuritic mitochondrial transport [Hypothesis #057 · C2CD5]",
-      "url": "https://zenodo.org/records/25688848"
+      "title": "What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection",
+      "url": "https://arxiv.org/abs/2612.41728v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -284,8 +347,43 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "33c493298fb1dfae9b0cf839",
-      "context_id": "3c875fe7d516c959f931b290",
+      "candidate_id": "da08d0f0f87c3e17c32b24b9",
+      "context_id": "48b92528bfb9cb2a5de4bf25",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
+      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.2917,
+      "source": "arxiv",
+      "source_context_sha256": "1a7d295700f631141a548d37d0a70f85b1ad024d03792715b0f0aed17b05c558",
+      "source_published": "2026-12-25T04:14:35Z",
+      "source_updated": "2026-12-25T04:14:35Z",
+      "summary": "Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect argument values. We present an argument-level diagnostic study that separates these sources of failure and examines what improvements in accuracy actually repair. Across 25 models, schema enforcement removes nearly all structural failures, yet substantial argument errors remain. Our parameter-level attribution across eight models shows that 83% of diagnosable schema-valid failures contain incorrect values. To further investigate these failures, we conduct a case study on Llama-3.1-8B-Instruct, examining whether upcoming value errors are predictable and whether activation steering repairs them. Value correctness is predictable before generation, but this signal generalizes poorly across argument structures. Steering improves aggregate argument accuracy, but type repairs account for the net gain, with no improvement in value failures. These findings identify incorrect values as the dominant residual failure and demonstrate why argument-level attribution is needed to distinguish structural improvements from semantic repair. Together, this analysis contributes an argument-level diagnostic framework that localizes dominant argument error types and guides methods toward reliable tool use.",
+      "tags": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "url": "https://arxiv.org/abs/2612.41743v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c4ce31e8c1b4cfc7be2ff89a",
+      "context_id": "3a827495f5bfdfda726ef7c0",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
@@ -305,22 +403,14 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.2917,
       "source": "zenodo",
-      "source_context_sha256": "d88092056cc0c03d9c192512e00ba2ac2479d10f55bf44678ea06f2b91275aba",
-      "source_published": "2026-12-26",
+      "source_context_sha256": "70a64f81dde949cae3fd92fb2283d162b1208a05faf41d558a4519a1e178b39e",
+      "source_published": "2026-12-29",
       "source_updated": "",
-      "summary": "Cross-Silo Bridge: Human ciliopathy genetics establish a physiological requirement for SDCCAG8, while mechanistic studies outside AD show centriolar SDCCAG8 binds OFD1 and recruits RABEP2 for Hedgehog signaling (PMID 20835237; PMID 27224062), motivating tests of whether amyloid-induced astrocytic SDCCAG8 preserves basal-body RABEP2 and GLI1 induction. Abstract Bulk Alzheimer&#x27;s disease transcriptomics obscures cell-type-divergent stress responses, leaving upstream ciliary scaffolds such as SDCCAG8 unexamined despite prominent glial remodeling. Whether amyloid-associated astrocytic SDCCAG8 elevation preserves homeostasis or marks injury remains unresolved. Human retinal–renal ciliopathy genetics establish SDCCAG8&#x27;s physiological requirement, with 100% kidney-failure penetrance in the Bardet–Biedl subgroup (PMID 20835237; PMID 35112343). Mechanistic studies outside AD show centriolar SDCCAG8 binds OFD1 and recruits centrosomal RABEP2 for Hedgehog signaling (PMID 20835237; PMID 27224062). In SEA-AD, SDCCAG8 shows opposing pathology trajectories—rising in Astro_1 (pathology slope +0.2131, adjusted P = 3.57e-8) while declining in Oligo_1 (-0.1393, adjusted P = 3.08e-4) and VLMC_1 (-0.1333, adjusted P = 4.16e-4; PMI adjusted P = 1.0 across compartments). Its CNS cis-eQTL rs3897821 has AD GWAS single-variant association P = 0.8899, and the locus overlaps AKT3, FCF1P7, MIR4677, and centrosomal candidate CEP170 (PMID 21934713; Astro_1 slope +0.1964, Oligo_1 +0.2242), leaving colocalization and inherited attribution unresolved pending conditional fine-mapping and cell-type cis-eQTL comparisons. Because structural prediction indicates an ordered, pocketless intracellular scaffold (pLDDT 77.94) leaving direct small-molecule activation unsupported, and recessive ciliopathy and proliferation liabilities oppose systemic depletion, confirmed protection favors astrocyte-restricted genetic or mRNA support within endogenous stress-induced levels. A month-1 falsification assay in ciliated human iPSC-derived astrocytes challenged with noncytotoxic oligomeric amyloid-β will titrate SDCCAG8-unique siRNAs back to vehicle protein levels with abundance-matched wild-type rescue and neighbor-equivalence controls. Rescued basal-body RABEP2 and Smoothened-agonist GLI1 loss will distinguish adaptive ciliary compensation from noncausal or harmful induction. Pre-Registered Gating Card Assay System: Banked, ciliated human iPSC-derived astrocytes (&gt;=3 donors, independent differentiations, donor-blocked) treated with vehicle vs noncytotoxic oligomeric amyloid-beta. Two SDCCAG8-unique siRNAs outside CEP170/AKT3 overlaps test nontargeting control, 30-50% depletion (titrated to vehicle protein range if induced), and &gt;=80% deep depletion, with abundance-matched siRNA-resistant WT rescue. Endpoints: blinded basal-body RABEP2 (primary), SAG-induced GLI1, and glutamate uptake/viable cell. Primary Go Gates Pre-CI verification: confirm oligomeric amyloid-beta induces SDCCAG8 protein, titration restores matched vehicle protein range, assay dynamic range/viability/ciliation/total RABEP2 pass QC, and exposure-matched neighbor readouts (CEP170 nascent/steady-state RNA &amp; protein, AKT3 RNA/total protein/p-AKT:AKT3, quantifiable FCF1P7 &amp; MIR4677 RNA) are equivalent across depletion and rescue arms. Primary Efficacy Go: 95% CI lower bound L &gt;= +15% for percent difference in basal-body RABEP2 between amyloid-exposed nontargeting controls and vehicle-range SDCCAG8-depleted cells (nontargeting control denominator; positive values favor retaining stress-induced SDCCAG8). Specificity &amp; Rescue Go: concordant deficits across both SDCCAG8-unique siRNAs with &gt;=50% recovery upon abundance-matched siRNA-resistant wild-type SDCCAG8 addback. Secondary Mechanistic Go: SAG-induced GLI1 shows the same &gt;= +15% L threshold with &gt;=50% recovery upon abundance-matched wild-type SDCCAG8 addback, alongside donor-blocked stress-by-depletion interaction and glutama",
-      "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "SDCCAG8",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
-      ],
+      "summary": "Abstract Sheaf-theoretic gluing asks whether mostly truthful local data assemble into a global section. This paper studies the reverse problem. A decision maker faces many coherent explanations of observed outcomes, most of them tailored by advisors, and a small true part that is offered early and easily set aside. As evidence chosen by the decision maker arrives, explanations are trimmed, glued, set aside and revived. Explanations are models of out- comes grouped into lines of thinking, which are groupoids of models and symmetries. Their evolution is a zigzag of categories, a diagram and not a chain complex, whose persistent part is the information subspace. The results work at three levels: sets and orders, categories, and complexes. There are six main contributions. (1) Truth-preserving trimming and certi- fied decisions. Under honest evidence the truth is never refuted. A wrong certified decision requires the truth to have been set aside, with a regret bound. Claims split canonically into necessary, contingent and impossible. Decision classes that no further evidence separates leave a choice that is exactly a strictly positive private prior, which we call instinct. (2) Information subspaces and transport. Gluing is safe exactly along Fisher-invisible directions, the degree-zero cohomology of a deformation complex. Links between lines carry content only from invisible directions to obstructions, and decoys hide for times of order &epsilon;&minus;2, &epsilon;&minus;4 or forever. The transport theorem of Paper II makes the zigzag well defined. (3) Witness- indexed shattering. A record of claims, relations and compatibility conditions is coloured sound, suspected or false by the admissible explanations of how it may have been altered. Arrivals freeze or unfreeze the colours, and decisions are certified over pairs of explanations and interpretations. Whenever a witness exists, a categorical twist realised by the record is certified rather than merely suspected. Information that arrives but is not assimilated can make a certificate wrong only through an unassimilated reopening. (4) dg descent on records. Four-fold overlaps carry a linear differential that needs continuous symmetries, and an independent categorical twist in degree three. On an alpha complex, a dg-category built from the sources&rsquo; homotopies has a four-fold descent failure that the homotopy category cannot see. Each admissible reading of the record glues on its own, and the readings glue over their union because their algebra is descendable. Whether readings agree on the sound core is a question the dg layer answers and the homotopy category cannot. (5) Probabilis- tic descent and its interface with the categorical one. Refining a credal model by a latent variable descends exactly on rectangular models. A chosen kernel splits the unit of a sep- arable algebra and invents certificates. The decisions a coupled model supports need only the lower values of the payoffs that rebuilding lowers. Any realization of categorical descent data in credal models keeps only isomorphism classes, and positivity is an obstruction the categorical side cannot see. Along a cover of contexts, descent data have no higher coherence, signed descent is always effective, and failure on overlaps and contextuality have separate 1 certificates. Gluing never removes a certificate for a payoff on one context. One test, the matching map at a cell, organises these results: evidence at a cell is redundant, strengthen- ing, obstructed, or leaves room, and evidence that changes nothing on a cell&rsquo;s faces can act at a distance only on cyclic complexes. (6) From evidence to decision: chambers, causes and reasons. For 3 &times; 3 tables, Paper II&rsquo;s crepant chambers are the regions of the nine odds-ratio hyperplanes. Laws reach them through their interaction part, which the margins never see, so an unforeseen interaction is a wall crossing invisible to the margins. A causal reading foliate",
+      "tags": [],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Opposing astrocytic and oligodendrocytic SDCCAG8 trajectories in Alzheimer's disease implicate a testable ciliary RABEP2 axis [Hypothesis #046 · SDCCAG8]",
-      "url": "https://zenodo.org/records/25689099"
+      "title": "Trimming Explanations Paper III: information subspaces under evolving and adversarial evidence",
+      "url": "https://zenodo.org/records/25735827"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -364,122 +454,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "49645d9b226e6c694f7ae486",
-      "context_id": "2328437f52468b8b8da0a04c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "b32544e48c741912bac31d766628ce3ee668d2a1225b7700660c5ee7e88f584d",
-      "source_published": "2026-12-28",
-      "source_updated": "",
-      "summary": "John Nash&rsquo;s 2008 three-player agencies model has no local pure-strategy equilibrium. With finite demands, positive termination probabilities and pair values in [0, 1], every feasible profile admits arbitrarily small, strictly profitable unilateral deviations. At the allocations in Nash&rsquo;s Figures 5 and 6, each player can gain in any one contest while holding the elector&rsquo;s receipt fixed. Interior stationary points are saddles. The largest gains we found numerically at the two reconstructed profiles were below 10⁻⁷ of the deviator&rsquo;s payoff. With closed interval constraints on demands, any local equilibrium must have a binding constraint. The unconstrained result extends to heterogeneous voting responses and unequal failure payments. Lean 4 verifies both nonexistence theorems, the single-contest result and the constraint corollary.",
-      "tags": [
-        "John Nash",
-        "Nash equilibrium",
-        "Pure strategies",
-        "Local equilibrium",
-        "Nonexistence",
-        "Agencies method",
-        "Coalition formation",
-        "Bargaining",
-        "Game theory",
-        "Lean 4",
-        "Formal verification"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "A Disproof of John Nash's Equilibrium Claim in the Three-Player Agencies Model",
-      "url": "https://zenodo.org/records/25700489"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "4c280bee5efb3546468c6d33",
-      "context_id": "1db0f666ebe2637d519458f3",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "52b3ddb1e266b71f6668be16d66cf0f37e1d5e6a4c73468791387767dc661343",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Cross-Silo Bridge: Cancer studies show PONY-dependent cullin neddylation by DCUN1D5 (PMID 24192928), while biochemistry links CUL2 neddylation to VHL-mediated HIF-1α turnover (PMID 17132228; PMID 17439941) and DCUN1D1 regulation in renal cancer (PMID 26743088); predicted DCUN1D5–CUL2 binding (ipSAE 0.63, pDockQ2 0.74) motivates macrophage testing. Abstract Impaired amyloid-β degradation by brain perivascular macrophages could contribute to Alzheimer's pathology, and DCUN1D5-dependent hypoxia signaling is a candidate upstream mechanism to test, yet bulk-cortex transcriptomics and tissue-scale proteomics obscure opposing myeloid and vascular trajectories. Outside neurodegeneration, cancer biochemistry shows that DCUN1D5 drives PONY-dependent cullin neddylation without nuclear localization, whereas transformation requires both functions (PMID 24192928). Independent studies link CUL2 neddylation to oxygen-dependent HIF-1α turnover by VHL (PMID 17132228; PMID 17439941), with paralog DCUN1D1 regulating this complex in renal cancer (PMID 26743088) and DCUN1D5 undergoing exon-skipping and nonsense-mediated decay in breast cancer (PMID 33918758). In SEA-AD, cross-sectional DCUN1D5 RNA declines in Micro-PVM_1 cells (pathology slope -0.4183, adjusted P = 6.94e-6; PMI adjusted P = 0.938) alongside higher DCUN1D1 (slope 0.3947), but rises in Endo_1 endothelium (slope 0.5744, adjusted P = 0.0403; PMI adjusted P = 1.0). DCUN1D5 lacks fine-mapped AD GWAS colocalization and significant CNS cell-type eQTLs; neighboring MMP13, RPL21P96, and four unnamed proximal loci lack pathology trajectories, and gene-level counts miss isoform-specific decay. Because intracellular DCUN1D5 lacks an available small-molecule pocket prediction, shows loss-of-function constraint (LOEUF 0.442), and carries oncogenic and endothelial risks, restoration favors transient, myeloid-targeted mRNA delivery within unstressed bounds, potentially via a nuclear-excluded, PONY-intact construct. In month one, paired hypoxia-reoxygenation and amyloid-β pulse-chase assays in six-donor iPSC-derived macrophages—combining mature-RNA knockdown, wild-type versus inactive PONY rescue, and gated VHL depletion—will distinguish CUL2–VHL-dependent HIF-1α and amyloid-β clearance failure from an adaptive, DCUN1D1-compensated response. Pre-Registered Gating Card Assay System: Six sex-balanced donors of human iPSC-derived macrophages (within-donor paired), benchmarked to SEA-AD Micro-PVM_1 (MRC1, CD163, P2RY12, TMEM119). During amyloid-β pulse-chase, apply 1% O2 for 4 h then 5% O2 reoxygenation vs continuous 5% O2. Compare non-targeting control, two DCUN1D5 mature-RNA knockdowns, RNA-resistant WT or inactive PONY trans rescue, and gated partial VHL depletion; assay VHL-IP CUL2 neddylation, CHX-chase HIF-1α decay, amyloid-β degradation, DCUN1D1, viability, proliferation, and all 6 neighbors. Primary Go Gates Perturbation and expression bounds: each of two independent DCUN1D5 mature-RNA knockdowns reduces DCUN1D5 protein by &gt;=50% (lower 95% CI bound &gt;= +50% reduction), and RNA-resistant wild-type rescue restores DCUN1D5 within 20% of each donor&#x27;s unstressed level while remaining within the unstressed range. Co-primary and mechanistic rescue efficacy (n = 6 paired donors): wild-type rescue improves VHL-associated CUL2 neddylation (validated NEDD8–CUL2 reference and acute NAE-inhibition controls), amyloid-β degradation (at matched initial uptake), and CHX-chase HIF-1α decay rate by &gt;=20% with lower 95% CI bound &gt;= +20% versus both inactive PONY mutant rescue and knockdown alone (reporting paired donor-level relative effects and 95% CIs, second arm as denominator; point estimates &gt;= +20% with lower 95% CI bound &lt; +20% are inconclusive rather than Go). Knockdown directionality: both independent DCUN1D5 knockdowns worsen VHL-associated CUL2 neddylation, amyloid-β degradation, and HIF-1α decay rate versus stressed non-targeting control (point-estimate evaluation at n = 6 donors).",
-      "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "DCUN1D5",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Divergent perivascular macrophage loss and endothelial gain of DCUN1D5 implicate CUL2–VHL neddylation in Alzheimer's amyloid-β clearance [Hypothesis #072 · DCUN1D5]",
-      "url": "https://zenodo.org/records/25696731"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "9a832c27146ad52a72011e8a",
-      "context_id": "1173c53b506888e19717cddf",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::COUNTEREVIDENCE",
-      "direction_title": "Distributed agents / swarm / resilient coordination [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.2917,
-      "source": "zenodo",
-      "source_context_sha256": "4ccfd564327da01cfad9f329e09bb14b186b40b69674dfc57b6e47a0acc995cc",
-      "source_published": "2026-12-28",
-      "source_updated": "",
-      "summary": "Abstract Sheaf-theoretic gluing asks whether mostly truthful local data assemble into a global section. This paper studies the reverse problem. A decision maker faces many coherent explanations of observed outcomes, most of them tailored by advisors, and a small true part that is offered early and easily set aside. As evidence chosen by the decision maker arrives, explanations are trimmed, glued, set aside and revived. Explanations are models of out- comes grouped into lines of thinking, which are groupoids of models and symmetries. Their evolution is a zigzag of categories, a diagram and not a chain complex, whose persistent part is the information subspace. The results work at three levels: sets and orders, categories, and complexes. There are six main contributions. (1) Truth-preserving trimming and certi- fied decisions. Under honest evidence the truth is never refuted. A wrong certified decision requires the truth to have been set aside, with a regret bound. Claims split canonically into necessary, contingent and impossible. Decision classes that no further evidence separates leave a choice that is exactly a strictly positive private prior, which we call instinct. (2) Information subspaces and transport. Gluing is safe exactly along Fisher-invisible directions, the degree-zero cohomology of a deformation complex. Links between lines carry content only from invisible directions to obstructions, and decoys hide for times of order &epsilon;&minus;2, &epsilon;&minus;4 or forever. The transport theorem of Paper II makes the zigzag well defined. (3) Witness- indexed shattering. A record of claims, relations and compatibility conditions is coloured sound, suspected or false by the admissible explanations of how it may have been altered. Arrivals freeze or unfreeze the colours, and decisions are certified over pairs of explanations and interpretations. Whenever a witness exists, a categorical twist realised by the record is certified rather than merely suspected. Information that arrives but is not assimilated can make a certificate wrong only through an unassimilated reopening. (4) dg descent on records. Four-fold overlaps carry a linear differential that needs continuous symmetries, and an independent categorical twist in degree three. On an alpha complex, a dg-category built from the sources&rsquo; homotopies has a four-fold descent failure that the homotopy category cannot see. Each admissible reading of the record glues on its own, and the readings glue over their union because their algebra is descendable. Whether readings agree on the sound core is a question the dg layer answers and the homotopy category cannot. (5) Probabilis- tic descent and its interface with the categorical one. Refining a credal model by a latent variable descends exactly on rectangular models. A chosen kernel splits the unit of a sep- arable algebra and invents certificates. The decisions a coupled model supports need only the lower values of the payoffs that rebuilding lowers. Any realization of categorical descent data in credal models keeps only isomorphism classes, and positivity is an obstruction the categorical side cannot see. Along a cover of contexts, descent data have no higher coherence, signed descent is always effective, and failure on overlaps and contextuality have separate 1 certificates. Gluing never removes a certificate for a payoff on one context. One test, the matching map at a cell, organises these results: evidence at a cell is redundant, strengthen- ing, obstructed, or leaves room, and evidence that changes nothing on a cell&rsquo;s faces can act at a distance only on cyclic complexes. (6) From evidence to decision: chambers, causes and reasons. For 3 &times; 3 tables, Paper II&rsquo;s crepant chambers are the regions of the nine odds-ratio hyperplanes. Laws reach them through their interaction part, which the margins never see, so an unforeseen interaction is a wall crossing invisible to the margins. A causal reading foliate",
-      "tags": [],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Trimming Explanations Paper III: information subspaces under evolving and adversarial evidence",
-      "url": "https://zenodo.org/records/25727031"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "26515df66ad2ac5e1be5a21c",
       "context_id": "8440570fae21fe40c07bb26a",
       "delivery_preview_only": true,
@@ -515,8 +489,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "d2793d84e4807b638c6b7629",
-      "context_id": "11b745d0d437cd8d21100688",
+      "candidate_id": "4afb3e4cb8303ab378b1ed2a",
+      "context_id": "e6c007dbd5da64534a78934f",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -530,23 +504,61 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "benchmark",
-        "consensus",
-        "holdout",
-        "replication"
+        "baseline",
+        "control",
+        "multi-agent"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 14.5,
-      "source": "zenodo",
-      "source_context_sha256": "db78511cda31f169ad5e7ff125dd3fef8e0f9d73c82d59ec483d63d01e6eddd8",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "This package accompanies the article \"A T-shirt&ndash;Story-Point Benchmark for Cross-Project Agile Effort Estimation\" by Issa Atoum and Nour Ali (manuscript JSSOFTWARE-D-26-00735R1, Journal of Systems and Software, under review). Contents Final labels of 913 requirements from 47 projects: consensus story points and T-shirt sizes ( data/custom_final.csv ) Original size and released size of each requirement ( data/source_sizes.csv ) Cross-tabulation of T-shirt size and story points ( outputs/r2/crosstab_size_by_story_points.csv ) Test items of the five holdouts, the 100 holdouts, and leave-one-project-out validation ( outputs/r2/splits_*.csv ) Predictions for each requirement, and project-level and fold-level results for TAWOS Scripts, the protocols of the added experiments, and a workbook that links each result to its table About the labels The article and README.md describe the labels. Results that use the T-shirt size are conditional on it. Limits The text of TAWOS issues is not redistributed; it is available from the authors of TAWOS 1.1. The proxy size of each TAWOS issue was not preserved, so these models can be checked only by fold and project. How to use Start with README.md . It lists the command and output file for each table. The checks from stored predictions need no training and run in seconds. License Data and workbook: CC BY 4.0. Scripts: MIT License.",
-      "tags": [],
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "fa446c42c8d68093d5ae4ea0995c4487071d48142e2273c5a6502622f3c634c8",
+      "source_published": "2026-12-25T05:16:18Z",
+      "source_updated": "2026-12-25T05:16:18Z",
+      "summary": "The limited capabilities of individual embodied artificial intelligence (AI) agents make multi-agent cooperation essential for complex missions. When conventional terrestrial infrastructure is unavailable, an edge information hub (EIH) mounted on an autonomous aerial vehicle (AAV) can be deployed on site to command these agents. Integrating sensing, computing, and communication capabilities, the EIH serves as the global eyes and brain, coordinating heterogeneous agents that act as distributed hands and feet. In the resulting Internet of embodied AI agents (IoA), the EIH generates public commands intended for all agents and private commands intended for individual agents, thereby forming sensing-communication-computing-control (SC3) closed loops. We model the EIH-to-agent command system using orthogonal public and private channels, with each private channel also delivering public commands not received over the public channel. We then optimize the power allocation among these channels to minimize the sum of the linear quadratic regulator (LQR) costs across all SC3 closed loops. The original problem is reformulated as a tractable convex problem. Under the assure-to-be-stable assumption, we derive expressions for the optimal transmit powers and reveal their dependence on the command content, channel parameters, and mission-target instability. Simulation results show that the proposed design consistently outperforms baseline schemes. These results highlight the importance of tailoring communication systems to both command content and control requirements in future IoAs.",
+      "tags": [
+        "cs.IT",
+        "eess.SY"
+      ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Replication package: A T-shirt–Story-Point Benchmark for Cross-Project Agile Effort Estimation",
-      "url": "https://zenodo.org/records/25696130"
+      "title": "Content-Aware Command System Optimization for the Internet of Embodied AI Agents",
+      "url": "https://arxiv.org/abs/2612.41780v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "6b9f9cd318ab00b6f3123c2f",
+      "context_id": "b5c0afdb78e62ee00798d424",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "consensus"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "f1d78d644c15ac3ac06072291306f9d71899e290e8eb0f6b64d5b734054ccd64",
+      "source_published": "2026-12-25T04:23:28Z",
+      "source_updated": "2026-12-25T04:23:28Z",
+      "summary": "Aligning LLMs with diverse cultural values is essential for their global deployment. Human cultures exhibit structured relationships that capture value similarities and differences, shaping cultural-sphere structure. However, existing methods primarily treat cultures as isolated targets, leaving these relationships largely underused. To bridge this gap, we investigate whether cultural-sphere structure can serve as a relational prior for cultural alignment. Across 10 models and 3 complementary benchmarks, sphere-aware prompting consistently outperforms culture-only baselines, with particularly large gains for low-resource cultures. It recovers more human-like cultural structure. To identify the source of improvement, we ablate the prompt and find agreement among same-sphere cultures as the strongest effective signal, with larger gains on questions exhibiting greater within-sphere consensus. We further study its effectiveness on target cultures where data is unavailable. Using within-sphere consensus as proxy supervision, sphere-aware fine-tuning substantially improves alignment on held-out cultures and generalizes to an unseen benchmark. Overall, the results support cultural-sphere relations as a useful prior for alignment across both prompting and fine-tuning.",
+      "tags": [
+        "cs.CY"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Beyond Isolated Cultures: Cultural-Sphere Priors Improve Cultural Characterization and Narrow Low-Resource Alignment Gaps",
+      "url": "https://arxiv.org/abs/2612.41749v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -590,8 +602,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "0c55e3f5e3ddacc88d933a98",
-      "context_id": "d976810083b785a0edd83ada",
+      "candidate_id": "0ec1520ea28860095036e3f2",
+      "context_id": "8e3b6f2dfdcd3246c957f0b1",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -605,36 +617,39 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "ablation",
-        "baseline",
-        "benchmark"
+        "agent orchestration",
+        "control",
+        "multi-agent"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.0417,
-      "source": "zenodo",
-      "source_context_sha256": "3c0ea4706050f112c9e72213c651f8202ee08bc1b8791002d3544fc5323c795d",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "This dataset accompanies the manuscript entitled Heterogeneous Stacking Meta-Regression for Quantitative Prediction of Antimicrobial Peptide Activity and Hemolytic Potential . PepMetaStack is a heterogeneous stacking-regression framework for quantitative prediction of minimum inhibitory concentration (MIC) and half-maximal hemolytic concentration (HC50). Release contents GRAMPA-derived antimicrobial activity datasets. HemoPI2 hemolytic activity benchmark data. General antimicrobial peptide datasets. Protein language model embeddings and engineered sequence descriptors. QMAP homology-aware benchmark partitions and associated features. Experimental results, including independent-test evaluations, representation and predictor ablations, species-specific evaluations, and external baseline comparisons. Archive organization data.zip: Original dataset archive inherited from the previous Zenodo version. data_update.zip.part-000 to data_update.zip.part-011: Incremental dataset updates. Concatenate these files to reconstruct data_update.zip. results.zip: Updated experimental results. release_manifest.json: Release inventory and provenance information. README_DATA.txt: Archive reconstruction and extraction instructions. checksums.sha256: Integrity checksums for the incremental release files. Follow README_DATA.txt to reconstruct the incremental archive and extract the data in the correct order. Data sources and attribution GRAMPA: Original dataset and implementation . HemoPI2: Rathore et al. (2025) . QMAP: Lavertu et al. (2026) ; official benchmark repository . DBAASP: Database of Antimicrobial Activity and Structure of Peptides ; Pirtskhalava et al. (2021) . The QMAP benchmark data were derived from DBAASP. Redistribution and subsequent use are subject to the DBAASP Data Access Policy , including its attribution requirements. Source code and reproducibility GitHub repository: https://github.com/PremSinghBist/PepMetaStack Experimental code commit: 5d3d296000661a24077213bd05cdb68ae4bb212f Previous archive version: 10.5281/zenodo.23992894 . Licensing CC BY 4.0 applies to original PepMetaStack contributions for which the depositor holds the applicable rights. Third-party datasets and resources remain subject to their respective source licenses, attribution requirements, and conditions of use.",
+      "score": 10.5417,
+      "source": "github_repository_search",
+      "source_context_sha256": "fa8219682fae62d14402cd4a8d7b097f3f763f9d25873a32907c0be218ae5a0e",
+      "source_published": "",
+      "source_updated": "2026-12-28T17:33:12Z",
+      "summary": "Multi-agent orchestration control plane: durable checkpoints, policy and LLM gateways, hash-bound human approvals, memory and trace store. MVP built; no distributed worker yet.",
       "tags": [
-        "Antimicrobial peptides",
-        "Minimum inhibitory concentration",
-        "Hemolytic activity",
-        "Protein language models",
-        "Stacking meta-regression",
-        "Homology-aware benchmarking",
-        "PepMetaStack",
-        "Machine learning"
+        "adr",
+        "architecture",
+        "design-document",
+        "durable-execution",
+        "fastapi",
+        "human-in-the-loop",
+        "llm",
+        "multi-agent",
+        "orchestration",
+        "python",
+        "workflow"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "PepMetaStack: Datasets and Experimental Results for Quantitative Antimicrobial Peptide Activity and Hemolytic Potential Prediction",
-      "url": "https://zenodo.org/records/25679107"
+      "title": "Tuhin-SnapD/conductor",
+      "url": "https://github.com/Tuhin-SnapD/conductor"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b0d15f45105dd39b412122fd",
-      "context_id": "adda9c915a4d87635c8b7d91",
+      "candidate_id": "fc01cd534af8091bf85cc525",
+      "context_id": "b5953177654a7ac8be15aae7",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -648,33 +663,73 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
+        "baseline",
         "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.1667,
+      "source": "arxiv",
+      "source_context_sha256": "6de33900c9906465fb557a9efb25a83fc2d80ea2769cd450876520f56e98e33a",
+      "source_published": "2026-12-25T06:17:58Z",
+      "source_updated": "2026-12-25T06:17:58Z",
+      "summary": "Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context.",
+      "tags": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+      "url": "https://arxiv.org/abs/2612.41824v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "9013832dff8c2e04b39d9a64",
+      "context_id": "57636c92f8d675269fbb66cd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
         "replication"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.8333,
+      "score": 8.7917,
       "source": "zenodo",
-      "source_context_sha256": "afb114fb40cb2dc3f1dcdd5f881aa0ed5edd7af4dc8eb9ae222160f3e20a960d",
+      "source_context_sha256": "f5481716ff3ca067063f3af2dd14cd31379ab6cc3fe8559947ccca5a097ee0f6",
       "source_published": "2026-12-27",
       "source_updated": "",
-      "summary": "Replication package for the manuscript \"Grid-aware district budgets for electric-vehicle fast-charging grants: A Toronto simulation study\" by Ehsan Sobhani and Hany E. Farag, prepared for submission to Energy Policy. It contains the Dynamic Needs-Equity-Grid (DNEG) allocation engine for application-based fast-charging grant programs and the reference rules it is compared with (first-come-first-served, pro-rata, static annual renewal, frontier pacing, offline benchmark), the Monte Carlo and sensitivity code, the ward-versus-district zoning experiment, an interactive dashboard, the derived application table for Toronto's 24 planning districts (228 optimised stations, 91 of which need a subsidy at a bankability target of 1.3 under the revised station appraisal), the per-run records behind every table and figure, and the drivers that produced them. The engine and dashboard run from the bundled precomputed inputs with Python (flask, numpy, pandas); tools/reproduce_check.py is a validation run of the paper's Monte Carlo comparison, and tools/fig_map.py redraws Figure 5. Toronto Hydro's capacity values are withheld: the package carries the published grid-readiness ranks instead, which reproduce the allocation exactly. See README.md for the contents, the revised station appraisal, a data dictionary, how to regenerate the paper's outputs with the upstream pipeline, and the licences (code: MIT; the authors' derived data: CC BY 4.0, with the exceptions listed in LICENSE-DATA.md).",
+      "summary": "Analysis code, the three prespecified analysis plans, every derived result table, the figures, the deviation and stage logs, and the AI-use record for the manuscript Mucosal cytokine programs and response to anti-TNF therapy in ulcerative colitis: a prespecified analysis of public cohorts audited for patient overlap . The study tested whether pretreatment mucosal cytokine-program composition is associated with drug-class-specific response to anti-TNF, anti-integrin and anti-IL-12/23 therapy in ulcerative colitis beyond a molecular inflammation score, using the placebo arms of 3 randomized trials, an independence audit of 7 public GEO series, a zero-shot CellGemma comparison and a single-cell replication. The plans were frozen as git tags (freeze-1, freeze-2 and freeze-3) before the corresponding outcomes were computed, and every departure is listed in DEVIATIONS.md. Version 1.1.0 adds the analyses and checks that followed two independent reviews of the results (DEVIATIONS D27 to D29). No frozen output and no primary estimate changed. Added: the cross-platform identity barcode rebuilt from autosomal genes only, so that sex concordance becomes a test rather than part of the match; the resolution, by that barcode, of the six GSE73661 records whose source name and study individual number disagree; a check of each GSE16879 patient's two arrays against each other, which found one pair that cannot be one person; the sensitivity of the leave-one-cohort-out model to how drug class is coded; the treatment interaction on the absolute scale; published markers without adjustment and against an inflammation score rebuilt without each marker's own genes; and code/verify_claims_coverage.py, which measures the claims harness one planted error at a time. Changed: the two vedolizumab patients that version 1.0.0 recorded as possibly shared with the Leuven cohort are no longer counted as shared, because neither resembles that patient's baseline array. The manuscript was also restructured and retitled; its text is not included here. Raw data are public (GEO; Broad Institute Single Cell Portal) and are not redistributed; code/00_download.sh fetches the open files and records their SHA-256 hashes. The manuscript has not been posted or published, and will be added to a later version of this record. README.md gives the layout and the run order. The public copies of STATUS.md and docs/AI_USE_STATEMENT.md carry the rows that record the analysis; rows recording dealings with journals, preprint servers and venues are not part of the scientific record and are not included, as each file states.",
       "tags": [
-        "electric vehicles",
-        "fast charging",
-        "subsidy design",
-        "spatial equity",
-        "grid readiness",
-        "Toronto"
+        "ulcerative colitis",
+        "inflammatory bowel disease",
+        "biologic therapy",
+        "predictive biomarker",
+        "cytokine signature",
+        "prespecified analysis",
+        "single-cell transcriptomics",
+        "reproducibility"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "DNEG incentive mechanism for EV fast-charging grants: replication package (Toronto)",
-      "url": "https://zenodo.org/records/24518767"
+      "title": "Cytokine-program composition and drug-class-specific response to biologic therapy in ulcerative colitis: analysis code, frozen plans and results",
+      "url": "https://zenodo.org/records/25700847"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "47b5bdfc62b56872906a63a3",
-      "context_id": "7eee6e5faaa9fc91d62ef808",
+      "candidate_id": "ff829b2e319500cc7567da8c",
+      "context_id": "5706d4d8a3779095a97ef6a9",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -695,29 +750,24 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.75,
       "source": "zenodo",
-      "source_context_sha256": "4b83ca48b995c373dfc6be740b11784c2c6aa79a33e13378b17118bf86dbb643",
-      "source_published": "2026-12-27",
+      "source_context_sha256": "25569d8f663387ad2f3d31f566eef572cec352bc64d1195962b817bfc1095b9a",
+      "source_published": "2026-12-29",
       "source_updated": "",
-      "summary": "When an AI assistant repeats a correction in a new session, what carried that correction forward? The HUMANAI Governance Covenant proposes rules for a sustained human-AI collaboration, termed Mode 2. It assigns the human authority to correct or reject an output and asks the AI to flag errors in the human's reasoning. It also calls for preserving the record of what changed and why. Version 2.1 retains five principles and three operational extensions. It examines two sessions involving one operator and one model under the Elijah Protocol. Across 186 displayed text blocks, the terms used for the operator changed during the exchange. The designated term reappeared after the same governance document was loaded into a new session. That design cannot distinguish the effect of reading the document again from persistence across sessions. An April 2026 model transition also changed what the operator could inspect. This case raises a practical question for institutions relying on a commercial interface. Which records must they retain to audit a correction after the interface changes? The paper compares five governance instruments and proposes a controlled test of continuity. The observations are exploratory and do not establish a causal effect, independent replication or machine consciousness.",
+      "summary": "A sealed test of whether replication origins in Saccharomyces cerevisiae share one firing clock or follow origin-specific timing. Two kinetic models were fitted to the wild-type genome-wide copy-number time course of Hawkins et al. (2013) (GEO GSE48561; six time points, 15&ndash;40 min; 11,257 one-kb bins). Both models include passive replication (KJMA form) and use 377 confirmed OriDB origins. M0 is a shared-clock proportional-hazard model: a per-origin rate and one global time course. M1 gives each origin its own median firing time and steepness. The registration (SHA-256 9b35158039b562d2eec1c55f1294e3d72c078f9597b985ab7e5cb0438a87ae39) was sealed before any fitting. Two deviations were logged and hashed before the steps they affect. Deviation 1: origin list and starting values. Deviation 2: copy-number scale for a held-out time point. Decision rule: origin-specific timing is supported only if M1 has lower error at no fewer than 5 of the 6 held-out time points, and the observed rank-reversal count exceeds 95% of a shared-clock null (50 datasets simulated from M0 with block-bootstrapped residuals, each refitted with M1). Result: the shared clock stands. M1 had lower held-out error at 3 of 6 time points, and BIC favored M0 (&minus;312,507 vs &minus;311,992). Observed substantial rank reversals, 4,423, exceeded all 50 null datasets (null median 2,280, maximum 3,791; p = 0.02). The curves therefore depart from a single shape, but the departure gives no gain in prediction. A positive control planted origin-specific timing, and the pipeline detected it on every criterion: 6 of 6 time points, p = 0.02, and BIC favoring M1. Rank reversals alone therefore do not establish origin-specific timing in these data. Limitations: the origins come from OriDB, not from Hawkins et al. Both models place S-phase entry at the registered lower bound. One strain was tested, and the origin-deletion mutant in GSE48561 remains held out. Computational analysis was performed with Claude Opus 5.5 (Anthropic) via claude.ai as a research assistant for code, arithmetic and figure generation. The author specified every analysis, verified the reported values and takes full responsibility. Version 1.1 adds Registration H2 (SHA-256 cb6cdf736d284afb33a7348a36b811caa1f4faa8477afa076674f9f30eac993f, sealed before simulation). Its question: can origin-list error under a shared clock produce the H1 rank-reversal excess? Data were simulated from the shared-clock fit and analyzed with the same 377 origins under three scenarios. With origin positions off by N(0, 1.5 kb), the median count was 2,240 reversals (p = 0.032). With 190 weak OriDB \"Likely\" origins absent from the analysis list, it was 3,640 (p = 0.065). With both errors, the registered criterion, it was 3,588 (p = 0.097). Origin-list error under a shared clock is therefore sufficient to produce the observed 4,423 reversals, with missing weak origins carrying the effect. Together with H1, which found no held-out or BIC gain for origin-specific timing, the rank reversals in these data give no evidence for origin-specific firing clocks.",
       "tags": [
-        "AI Governance",
-        "Human-AI Partnership",
-        "Collaborative Intelligence",
-        "HUMANAI Governance Covenant",
-        "Shumer Postulate",
-        "Mode 2",
-        "human-in-the-loop",
-        "authority of correction",
-        "data sovereignty",
-        "right of continuity",
-        "character-based AI training",
-        "operational feedback loop",
-        "national security AI",
-        "dual architecture"
+        "DNA replication initiation",
+        "Origin firing",
+        "replication origins",
+        "replication timing",
+        "Saccharomyces cerevisiae",
+        "KJMA model",
+        "model selection",
+        "preregistration",
+        "identifiability"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "The HUMANAI Governance Covenant: An Ethical and Operational Framework for Persistent Human-AI Collaborative Intelligence (v2.1)",
-      "url": "https://zenodo.org/records/25695609"
+      "title": "Registrations H1–H2: shared-clock versus origin-specific firing kinetics in the Hawkins et al. (2013) budding yeast replication time course",
+      "url": "https://zenodo.org/records/25735873"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -754,8 +804,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f69f2ed88a1743f8741bf4de",
-      "context_id": "8f52afc57a42f789e3c5bede",
+      "candidate_id": "539a0474bacd50fd77caf08f",
+      "context_id": "d5652ca56dd684ce160b57a2",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -775,115 +825,57 @@
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.7083,
-      "source": "zenodo",
-      "source_context_sha256": "4804dd65cc09984f25ffa3c9774fde6b8390f23ff95e17f429bed7eb5cf2b175",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Code and out-of-fold predictions to reproduce a benchmark of single-cell foundation models versus simple baselines for sepsis single-cell RNA sequencing, using public datasets GSE167363, GSE175453 and GSE217906 with donor-level splits. Corresponding author: SHEN Pin (9862023569@jiangnan.edu.cn).",
+      "source": "arxiv",
+      "source_context_sha256": "ada051687c3ae7555cbd5bed9d8abafd0806cbd0bd8ae71f74d8a8df3f726602",
+      "source_published": "2026-12-25T08:15:05Z",
+      "source_updated": "2026-12-25T08:15:05Z",
+      "summary": "Aerial object-goal navigation requires unmanned aerial vehicles (UAVs) to autonomously locate and approach specified targets based on semantic descriptions in unknown 3D environments. Although existing methods have sought to improve goal-directed exploration, they still follow a passive perception paradigm of observe-reason-act. However, complex aerial navigation environments often involve variations in target viewpoint, occlusions, and visually similar distractors, making it difficult for UAVs to acquire sufficient visual evidence for reliable decision-making. To address these challenges, we propose A$^3$-Nav, a training-free framework that integrates hierarchical active perception with a coordinated dual-memory mechanism. The framework selectively acquires additional evidence through three complementary mechanisms: Active View Optimization improves environmental visibility during exploration; Active Candidate Disambiguation distinguishes potential targets from visually similar distractors; and Active Task Verification validates target identity and arrival status before termination. In addition, the coordinated dual-memory mechanism retains recent observations, navigation intent, and execution feedback alongside persistent exploration history and candidate evidence, supporting consistent decisions throughout navigation. Experiments on the UAV-ON aerial object-goal navigation benchmark show that, without task-specific training, A$^3$-Nav achieves the highest overall success rate and oracle success rate among the evaluated training-based and training-free baselines, while maintaining competitive path efficiency.",
       "tags": [
-        "sepsis",
-        "single-cell RNA sequencing",
-        "geneformer",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
+      "url": "https://arxiv.org/abs/2612.41923v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "79e3c78541e0572e9640a3b2",
+      "context_id": "b2c121157e8f97da108fc629",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
         "benchmark"
       ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Sepsis single-cell RNA sequencing reproducibility package",
-      "url": "https://zenodo.org/records/25690481"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "4c280bee5efb3546468c6d33",
-      "context_id": "c00002b1548430ca893dde33",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "e3dc15c582628b427c1f623bb3272dae69b2d871d9c9c64eba8f3a57dd6d816c",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Cross-Silo Bridge: Cancer studies show PONY-dependent cullin neddylation by DCUN1D5 (PMID 24192928), while biochemistry links CUL2 neddylation to VHL-mediated HIF-1α turnover (PMID 17132228; PMID 17439941) and DCUN1D1 regulation in renal cancer (PMID 26743088); predicted DCUN1D5–CUL2 binding (ipSAE 0.63, pDockQ2 0.74) motivates macrophage testing. Abstract Impaired amyloid-β degradation by brain perivascular macrophages could contribute to Alzheimer's pathology, and DCUN1D5-dependent hypoxia signaling is a candidate upstream mechanism to test, yet bulk-cortex transcriptomics and tissue-scale proteomics obscure opposing myeloid and vascular trajectories. Outside neurodegeneration, cancer biochemistry shows that DCUN1D5 drives PONY-dependent cullin neddylation without nuclear localization, whereas transformation requires both functions (PMID 24192928). Independent studies link CUL2 neddylation to oxygen-dependent HIF-1α turnover by VHL (PMID 17132228; PMID 17439941), with paralog DCUN1D1 regulating this complex in renal cancer (PMID 26743088) and DCUN1D5 undergoing exon-skipping and nonsense-mediated decay in breast cancer (PMID 33918758). In SEA-AD, cross-sectional DCUN1D5 RNA declines in Micro-PVM_1 cells (pathology slope -0.4183, adjusted P = 6.94e-6; PMI adjusted P = 0.938) alongside higher DCUN1D1 (slope 0.3947), but rises in Endo_1 endothelium (slope 0.5744, adjusted P = 0.0403; PMI adjusted P = 1.0). DCUN1D5 lacks fine-mapped AD GWAS colocalization and significant CNS cell-type eQTLs; neighboring MMP13, RPL21P96, and four unnamed proximal loci lack pathology trajectories, and gene-level counts miss isoform-specific decay. Because intracellular DCUN1D5 lacks an available small-molecule pocket prediction, shows loss-of-function constraint (LOEUF 0.442), and carries oncogenic and endothelial risks, restoration favors transient, myeloid-targeted mRNA delivery within unstressed bounds, potentially via a nuclear-excluded, PONY-intact construct. In month one, paired hypoxia-reoxygenation and amyloid-β pulse-chase assays in six-donor iPSC-derived macrophages—combining mature-RNA knockdown, wild-type versus inactive PONY rescue, and gated VHL depletion—will distinguish CUL2–VHL-dependent HIF-1α and amyloid-β clearance failure from an adaptive, DCUN1D1-compensated response. Pre-Registered Gating Card Assay System: Six sex-balanced donors of human iPSC-derived macrophages (within-donor paired), benchmarked to SEA-AD Micro-PVM_1 (MRC1, CD163, P2RY12, TMEM119). During amyloid-β pulse-chase, apply 1% O2 for 4 h then 5% O2 reoxygenation vs continuous 5% O2. Compare non-targeting control, two DCUN1D5 mature-RNA knockdowns, RNA-resistant WT or inactive PONY trans rescue, and gated partial VHL depletion; assay VHL-IP CUL2 neddylation, CHX-chase HIF-1α decay, amyloid-β degradation, DCUN1D1, viability, proliferation, and all 6 neighbors. Primary Go Gates Perturbation and expression bounds: each of two independent DCUN1D5 mature-RNA knockdowns reduces DCUN1D5 protein by &gt;=50% (lower 95% CI bound &gt;= +50% reduction), and RNA-resistant wild-type rescue restores DCUN1D5 within 20% of each donor&#x27;s unstressed level while remaining within the unstressed range. Co-primary and mechanistic rescue efficacy (n = 6 paired donors): wild-type rescue improves VHL-associated CUL2 neddylation (validated NEDD8–CUL2 reference and acute NAE-inhibition controls), amyloid-β degradation (at matched initial uptake), and CHX-chase HIF-1α decay rate by &gt;=20% with lower 95% CI bound &gt;= +20% versus both inactive PONY mutant rescue and knockdown alone (reporting paired donor-level relative effects and 95% CIs, second arm as denominator; point estimates &gt;= +20% with lower 95% CI bound &lt; +20% are inconclusive rather than Go). Knockdown directionality: both independent DCUN1D5 knockdowns worsen VHL-associated CUL2 neddylation, amyloid-β degradation, and HIF-1α decay rate versus stressed non-targeting control (point-estimate evaluation at n = 6 donors).",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "7f646d1f881ad7a6a28fd5461a6aa63f7d712c3a76565684e6979ea36f438498",
+      "source_published": "2026-12-25T07:24:14Z",
+      "source_updated": "2026-12-25T07:24:14Z",
+      "summary": "Autonomous agents face three structural barriers under monolithic serving: (i) generation-decision interference when fine-tuning a generalist backbone on structured decisions; (ii) chain-of-thought (CoT) tail latency and overthinking on perceptual or intuitive judgments; and (iii) ultra-long context scaling beyond dense attention capacity. We introduce APUS-Reflex4-10M, a decoupled dual-pathway foundation architecture on a checksum-pinned Qwen4-35B-A3B hybrid MoE spine (35B backbone, 3B active; 30 Gated DeltaNet + 10 global QSA layers). Keeping 100% of original backbone weights invariant, it encodes each input token once per decision and executes refinement passes without re-encoding across three pillars: (1) a dedicated multimodal decision pathway using request-scoped FP32 surgical attention adaptation on 30 projections in L28-L39 (bypassed during generation or isolated in shard 33) feeding a 64.12M bidirectional _DecisionHead over text, GUI screenshots, and 6-frame videos (choice, noul, score); (2) one-pass zero-CoT latent refinement via a 24.20M 6-slot _LatentLoop (T1 -> T2 -> T3) with optional evidence_kv readback (capped at 8,192 tokens); and (3) a 10M-scale sparse memory subsystem integrating HASA-2.0 (Mix-v6G-5G, 20.70M params) and APUS-FlashKV tiered NVMe storage, achieving a verified 10,485,760-token capacity on one H200 with bit-exact parity. On APUS Decision Benchmark V1 Dev (n=5,400; 10,000 total with 4,000 sealed Confirm), APUS-Reflex4-10M (64M/r=64, 101.88M trainable params, 100K gold) reaches 59.63% T3 (+8.00 pp over matched frozen Base 51.63%; NLL 1.048), passes 16/16 exact generation bypass and 0.0 max delta on 32/32 frozen decision probes, and achieves 109-171 ms P50 latency on one H200. We also report a 64M/r=32 six-arm baseline (56.00%, +4.56 pp, 2.19x dual-state counterfactual accuracy), scaling tradeoffs, and four follow-up tracks (F1-F4).",
       "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "DCUN1D5",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
+        "cs.AI"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Divergent perivascular macrophage loss and endothelial gain of DCUN1D5 implicate CUL2–VHL neddylation in Alzheimer's amyloid-β clearance [Hypothesis #072 · DCUN1D5]",
-      "url": "https://zenodo.org/records/25696731"
+      "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
+      "url": "https://arxiv.org/abs/2612.41873v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "fe22505bbf880f866ccfc7e0",
-      "context_id": "293669d55dcc85a69dd72de1",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.6667,
-      "source": "zenodo",
-      "source_context_sha256": "82046917387ce8b1663a8f99cbadc82fb8c2cbd84ddcc796ec57f2bf621ed1c1",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "This mathematical preprint monograph develops the complete theory of&nbsp; Equivariant Intuitionistic-Fuzzy Complementary Symmetry Structures (EIFCSS) &mdash;extending the consolidated algebraic, combinatorial, spectral, and variational framework of Finite Complementary Symmetry Structures (FCSS; DOI: 10.5281/zenodo.25663739)&mdash;and instantiates it as a rigorous, strictly operational, non-metaphysical formalization of structural concepts in Jungian analytical psychology. Operational Non-Metaphysical Scope: Throughout this work, classical analytical-psychology terms ( archetype, Self, Persona, Shadow, Anima/Animus, Logos/Eros, enantiodromia, ego, dissociated autonomous complex, complex hijacking, therapeutic integration bridge ) are used strictly as structural-operational labels for mathematical objects&mdash;signed intuitionistic-fuzzy sets, stabilizers, Alexandrov topologies, orbit partitions, Schreier Laplacian kernels, bridge weights &epsilon; &ge; 0, and variational equilibria on the probability simplex &Delta; n &minus;1 . No metaphysical, clinical-diagnostic, or human-cohort empirical claim is made. Every assertion rests exclusively on machine-checked formal proof, exact algebra, deterministic numerical verification, and controlled synthetic Monte Carlo experiments. Structured across 9 Sections, 2 Appendices, 9 Theorems, 8 Tables, and 5 multi-panel Figures (32 pages; 25 verified references), the monograph adheres to a Five-Tier Epistemic Verification Standard separating machine-checked Lean 4 proofs (Tier 1) from exact finite algebra (Tier 2), high-precision numerics (Tier 3), controlled synthetic statistical benchmarks (Tier 4), and explicitly bounded open frontiers (Tier 5): Axiomatic Foundations &amp; The Jungian Symmetry Group G J = Dih 8 &times; C 2 (Sections 1&ndash;2): Defines equivariant intuitionistic-fuzzy structures with min&ndash;max transitive G -invariant indistinguishability kernels E = ( E &mu; , E &nu; ), constructs the faithful transitive action of G J = Dih 8 &times; C 2 (order 16, 11 involutions, 35 subgroups in 27 conjugacy classes, normal closure I norm of 5 involutions) on the 8-function space X 8 = {Te, Ti, Fe, Fi, Se, Si, Ne, Ni}, and computes exact involution closure lattice invariants L ( G , I ). Signed Stabilizers, Fixed-Point Neutrality, and Fuzzy Archetypal Topology (Section 3, Theorems 1&ndash;2): Proves that the signed stabilizer is a subgroup with K A = ker &chi; A ⊴ H A of index &le; 2, hesitation &pi; A is strictly H A -invariant, every fixed point of an anti-stabilizing symmetry obeys exact neutrality &mu; A ( x ) = &nu; A ( x ) &le; 1/2 (ruling out crisp anti-invariant archetypes on fixed points), Alexandrov closure/interior are idempotent and G -equivariant, the IF boundary &part; E ( A ) is strictly H A -invariant, and ( &alpha; , &beta; )-cut Alexandrov descent satisfies sharp finite separation rigidity ( T 0 ⟺ T 1 ⟺ discrete). Completely Positive Fuzzy Overlap Gram Theory &amp; Variational Enantiodromia (Section 4, Theorems 3&ndash;4): Establishes the completely positive membership/non-membership Grams , the exact signed polarization decomposition &Phi; &Delta; = &Phi; + + &Phi; &minus; &minus; C &minus; C ⊤ ⪰0, exact signed character orthogonality (12 exact zero pairs on X 8 ), Perron&ndash;Frobenius spectral gap inheritance ( &lambda; 1 &minus; &lambda; 2 = 10.6185 &ge; 5.0436), and symmetry-breaking differentiation on &Gamma;( X 8 , I norm ) with exact repression and saturation thresholds &lambda; crit = 3/13 &asymp; 0.2308 (first repressed state Fi) and &lambda; sat = 40/9 &asymp; 4.4444 (unilateral saturation on Te). Non-Transitive Dissociation, Autonomous Complexes &amp; Spectral Integration Bridges (Section 5, Theorems 5&ndash;7): Proves orbit clopenness with identically zero IF boundary, exact block-diagonal Gram decoupling , Schreier kernel characterization , and thresholdless complex hijacking ( &lambda; crit = 0) at zero bridge coupling. Introducing b symmetric brid",
-      "tags": [
-        "finite complementary symmetry structures",
-        "equivariant intuitionistic fuzzy topology",
-        "intuitionistic fuzzy sets",
-        "finite group actions",
-        "dihedral groups",
-        "signed stabilizers",
-        "completely positive Gram matrices",
-        "non-transitive group actions",
-        "algebraic connectivity",
-        "quasi-symmetry stability",
-        "Burnside mark theory",
-        "inverse problems",
-        "analytical psychology",
-        "formal verification",
-        "Lean 4"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Equivariant Intuitionistic-Fuzzy Complementary Symmetry Structures: Signed Topologies, Non-Transitive Dissociation, Quantitative Stability, Higher-Order Burnside Identifiability, and an Operational Formalization of Jungian Analytical Psychology",
-      "url": "https://zenodo.org/records/25671072"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "b7988122ddd0854a6cc80f42",
-      "context_id": "fbe9791755f1bd82366adcdd",
+      "candidate_id": "1870747e9cccb3af64114ffa",
+      "context_id": "ffee4f1d11989a9bcd5f6724",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -904,22 +896,14 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 8.625,
       "source": "zenodo",
-      "source_context_sha256": "2ffa2bf50f4c68a3609c780dcd8d80ee2494a325986323958919fd81cb80a1ca",
-      "source_published": "2026-12-26",
+      "source_context_sha256": "26664761ce5e67ca7fc594b48d49ead272a6134ddfed34a48b80bc76a746d043",
+      "source_published": "2026-12-29",
       "source_updated": "",
-      "summary": "Cross-Silo Bridge: Cryo-EM assigns 5′ pre-tRNA cleavage to TSEN2 and 3′ to TSEN34 in the TSEN complex (PMID 32476018; PMID 37028420; PMID 37770519); yeast links tRNA-Tyr splicing to integrated stress (PMID 40478875; PMID 36943791), while recessive TSEN2 disease shows LOF liabilities (PMID 20952379; PMID 20956791; PMID 34964109). Abstract Mature oligodendrocytes mount integrated stress responses in Alzheimer&#x27;s disease, yet poly(A)-selected bulk transcriptomics misses precursor tRNAs and splicing intermediates, obscuring upstream RNA-processing triggers. Human reconstitution and cryo-EM assign 5′ pre-tRNA cleavage to TSEN2 and 3′ cleavage to TSEN34 in the TSEN2–TSEN34–TSEN54–TSEN15 complex, while CLP1 is dispensable and can restrain ligation (PMID 32476018; PMID 37028420; PMID 37770519). Yeast studies link tRNA-Tyr splicing to integrated stress activation and SEN54-dependent Sen2 stabilization (PMID 40478875; PMID 36943791), whereas recessive TSEN-complex disorders and TRACK syndrome document developmental and vascular liabilities (PMID 20952379; PMID 20956791; PMID 34964109). In SEA-AD, TSEN2 declines in Oligo_1 (pathology slope -0.2201, adjusted P = 4.15e-5; PMI adjusted P = 1.0) alongside TSEN34 (-0.4252) and TSEN54 (-0.2649), with lower choroid plexus expression (log2FC -0.5508, P = 0.0312). Excitatory-neuron eQTL rs7622409 (beta -0.1306, Bonferroni P = 0.0168) has AD GWAS association P = 0.6944; colocalization remains unresolved. Overlapping MKRN2OS shares the Oligo_1 decline (-0.6057, adjusted P = 5.59e-10), PPARG and RAF1 show positive trajectories, while RNA5SP123 and RNU6-377P lack trajectories. Intracellular localization (pLDDT 72.06) and pocket prediction—which found no high-confidence ligandable pocket—led the council to deprioritize monomer agonists; a CNS cancer cell-line dependency signal (Chronos -0.608) retains the safeguard against therapeutic inhibition and transcript-lowering intrathecal ASOs, favoring oligodendrocyte-restricted mRNA/AAV restoration or intact-complex stabilization. In mature human iPSC-derived oligodendrocytes under subthreshold amyloid-β stress, donor-paired TSEN2 depletion and wild-type versus cleavage-dead add-back will test whether 5′ pre-tRNA cleavage attenuates ATF4 or reflects compensation or neighbor regulation. Pre-Registered Gating Card Assay System: Qualified tRNA-Tyr 5′/3′ cleavage extract assay (reconstituted TSEN, TSEN54-depleted, no-enzyme controls) plus mature human iPSC-derived oligodendrocytes (&gt;=5 donors). Compare 20–30% TSEN2 depletion (two 5′-exon siRNAs upstream of MKRN2OS) and sublethal amyloid-β stress vs controls. Rescue with nucleoside-modified mRNA (WT vs cleavage-dead TSEN2, 90–110% baseline), quantifying p-PKR, TSEN2/34/54/15/CLP1, native co-IP assembly, cleavage, tRNA-Tyr, p-eIF2α, ATF4, viability, and locus RNAs at 24/72 h. Primary Go Gates Primary efficacy Go: donor-paired 95% CI [L, U] for % reduction in challenge-induced ATF4 excess (WT TSEN2 rescue vs matched challenge delivery control, benefit positive) satisfies L &gt;= +25% (Delta_go = +25%). Precision sizing: blinded pilot variance sizing achieves donor-paired 95% CI half-widths &lt;= 10 percentage points for both the primary ATF4 rescue contrast and the 20% 5′ cleavage-loss contrast. Catalytic mechanism confirmation: 20–30% TSEN2 depletion under subthreshold amyloid-β stress produces &gt;= 20% 5′ tRNA-Tyr cleavage loss, and the cleavage-dead mutant shows matched native co-IP tetramer assembly with impaired 5′ cleavage and fails to match WT ATF4 rescue. Physiological target engagement and stoichiometry: restored WT and mutant TSEN2 remain within 90–110% of each donor&#x27;s unstressed baseline; if TSEN34 or TSEN54 is co-depleted, physiological co-restoration is tested before interpreting TSEN2-only rescue. Locus-attribution specificity: 95% CIs for strand-specific MKRN2OS and MKRN2 log2 fold changes remain within ±0.3 vs condition-matched controls after both depletion and add-back, with RNA5SP123",
-      "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "TSEN2",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
-      ],
+      "summary": "Code, decontaminated data, and model weights for the manuscript \"Chemical-space-aware routing for improved PFAS toxicity prediction: large-scale pretraining, conditional fine-tuning, and leakage control\". The archive contains the complete pipeline for training and evaluating multi-task graph neural networks (Chemprop D-MPNN) on the Cheng&ndash;Ng PFAS bioactivity panel (1,012 PFAS &times; 26 bioassays), including homolog-aware scaffold splitting (three seeds), decontamination of the pretraining pool (removal of all 1,012 PFAS panel compounds from the 60,027-record PCBA collection, yielding 47,205 unique molecules and a 42,484/4,721 train/validation split), scratch / pretrained / fine-tuned comparison, a Morgan-fingerprint random-forest baseline, AUROC and AUC-PR as co-primary metrics, and a Friedman + Nemenyi cross-assay statistical comparison with critical-difference diagrams (make_cd_diagrams.py, Table_stats_seed42_per_assay.csv). It further includes the chemical-space-aware routing rule (sensitivity 95.3%, specificity 88.9% on approved drugs) with validation scripts, and the ADMET-AI v2 deployment patch (run_web_patched.py). Pinned environments are provided (environment.yml / requirements.txt, Python 3.12, chemprop 2.3.1; environment_inference.yml for the legacy chemprop 1.7.1 checkpoint). Version v2 updates: English-only code and documentation, corrected compound-flow numbers, two fine-tuned checkpoints (scaffold + random, two-model ensemble), and the decontaminated pretraining split (train.csv / val.csv / splits.json in PFAS_large_clean_random/).",
+      "tags": [],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Oligodendrocyte TSEN2 decline in Alzheimer's disease implicates impaired pre-tRNA cleavage in integrated stress activation [Hypothesis #045 · TSEN2]",
-      "url": "https://zenodo.org/records/25688826"
+      "title": "Data and models for leakage-controlled PFAS bioactivity prediction with chemical-space-aware routing",
+      "url": "https://zenodo.org/records/25735701"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1005,47 +989,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "4cf4d44b97109a9da2a1179c",
-      "context_id": "bc4bbfa9cf993036ec8b0464",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.625,
-      "source": "zenodo",
-      "source_context_sha256": "76188af6d55b3e380032b8df9719f5e7bb0f8c44deb45daaa839be78f0ec2725",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Cross-Silo Bridge: IWS1 is a nonenzymatic nuclear scaffold whose disordered C-terminal region drives Pol II elongation in the TND–TIM network (PMID 40835814; PMID 36651856) and ALYREF-linked mRNA export (PMID 17234882). Without an annotated pocket, cofactor, or CNS enrichment (log2 -1.0953), it favors reversible astrocyte-restricted siRNA titration. Abstract In Alzheimer&#x27;s disease (AD) astrocytes, glutamate-homeostasis programs shift alongside pathology, yet bulk RNA-seq mixes cell types and single-nucleus RNA-seq cannot measure cytoplasmic mRNA export or protein stoichiometry. Outside neurodegeneration, the nuclear scaffold IWS1 promotes RNA polymerase II elongation, nascent synthesis, and indirect H3K36me3 deposition via a disordered C-terminal region (PMID 40835814) within the TND–TIM network (PMID 36651856). Conversely, acute IWS1 depletion impairs ALYREF recruitment and traps poly(A)+ RNA in the nucleus (PMID 17234882), while yeast essentiality signals dosage sensitivity (PMID 35977387). In cross-sectional SEA-AD nuclei, IWS1 rises in Astro_1 (pathology slope 0.1493, adjusted P = 4.87e-3; PMI adjusted P = 1.0) as ALYREF falls (-0.4749, adjusted P = 6.40e-3; PMI adjusted P = 0.9279), whereas Micro-PVM_2 shows higher IWS1 (0.1941, adjusted P = 5.87e-7; PMI adjusted P = 1.0) without ALYREF decline and is excluded from lowering. Nearby MYO7B shifts only in excitatory neurons, PROC, RNU4-48P, and two proximal unnamed non-coding loci lack glial trajectories, and the astrocyte cis-eQTL rs138715676 lacks AD GWAS association (P = 0.7287). As a nonenzymatic nuclear scaffold lacking an annotated pocket or cofactor, with moderate loss-of-function constraint (LOEUF 0.429) and peripheral-biased expression (CNS-to-periphery log2 ratio -1.0953), IWS1 dictates reversible, astrocyte-restricted siRNA titration over systemic inhibition. In Month 1, mild IWS1 siRNA titration with locus-independent rescue and physiological ALYREF restoration in Aβ42-stressed human iPSC astrocytes will measure 4sU-chased SLC1A2, SLC1A3, and GLUL export, distinguishing rescue-reversible overload from protective compensation. Pre-Registered Gating Card Assay System: Three-donor human iPSC astrocytes treated with 500 nM soluble Aβ42 oligomers for 48 h (day-7 model lock in &gt;=2 donors: IWS1 &gt;=20% up, nuclear ALYREF &gt;=15% down, export &gt;=10 pp down; fallback: inducible IWS1 + partial ALYREF knockdown). Two IWS1-specific exonic siRNAs outside ENSG00000231731/RNU4-48P overlaps titrated to ~15%, 30%, and 65% knockdown, with locus-independent rescue, physiological ALYREF restoration, ALYREF RIP–qPCR, and 0/30/60 min 4sU chase of SLC1A2, SLC1A3, and GLUL (fallback: AQP4, GJA1, ALDOC). Primary Go Gates At least one evaluable mild IWS1 knockdown tier (15–40% lowering, staying above donor unstressed baseline) improves the 60-min 4sU-chase cytoplasmic-to-total panel mean (SLC1A2, SLC1A3, GLUL) by &gt;=10 percentage points over non-targeting control with both independent siRNAs in &gt;=2 of 3 donors. Locus-independent, siRNA-resistant IWS1 rescue reverses &gt;=50% of the export improvement, confirming on-target IWS1 dosage specificity. Export gain reflects absolute cytoplasmic increase with reciprocal nuclear loss, verified fraction purity (Histone H3/MALAT1 vs α-tubulin/cytoplasmic rRNA), stable pre-mRNA-to-spliced RNA ratios, and stable RNU4-48P, ENSG00000231731, ENSG00000299348, PROC, and MYO7B levels within validated assay margins. All transcriptional and safety readouts remain &gt;=90% of matched non-targeting control: total labeled transcript recovery, global nascent RNA synthesis, Pol II elongation velocity, H3K36me3 normalized to total H3, and cell viability. In the factorial epistasis arm (with adequate dynamic range), restoring nuclear ALYREF to unstressed donor levels improves export alone and leaves &lt;5 percentage points of incremental benefit from IWS1 lowering, confirming an export-overload mechanism. Kill &amp; Safety Stops Compensatory-mechani",
-      "tags": [
-        "Alzheimer's disease",
-        "MONDO:0004975",
-        "IWS1",
-        "SEA-AD",
-        "mechanistic hypothesis",
-        "falsification protocol",
-        "open science"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Elevated astrocytic IWS1 amid ALYREF loss implicates a testable RNA-export imbalance in Alzheimer's disease [Hypothesis #071 · IWS1]",
-      "url": "https://zenodo.org/records/25696717"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "515a71d3879a4773e3f24f31",
       "context_id": "7761fb17f5522125a44238be",
       "delivery_preview_only": true,
@@ -1084,6 +1027,41 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "Opposing glial ZIP11 associations nominate a test of sustained IFIT1 in Alzheimer's disease [Hypothesis #107 · SLC39A11]",
       "url": "https://zenodo.org/records/25704109"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "7445c969cb389517931ec2a4",
+      "context_id": "6d0363af864398dc121b23c5",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "1c6b5927aaac84c1af23aae31f90355ed0ac900f4beaf3707945aa92281adaee",
+      "source_published": "2026-12-25T03:57:26Z",
+      "source_updated": "2026-12-25T03:57:26Z",
+      "summary": "An explanation attached to an IoT intrusion alert can disclose which device produced the traffic, and shrinking the payload does not prevent it. With random forest recipients on N-BaIoT, a 16-byte release of the attribution vector identifies the originating device with a balanced accuracy of 0.771-0.834, against 0.856-0.927 for the 462-byte full reference and 0.217-0.218 for the attack class alone. Payload minimization is therefore not a disclosure control for alert streams crossing a trust boundary. The study measures what alert-attached attributions give away under three recipient access conditions, using serialized payloads, disjoint acquisition and evaluation cohorts, matched information-access controls and paired uncertainty estimates. CICIoT2023 fails the unchanged detector-quality gate after one bounded redesign, leaving N-BaIoT and TON_IoT for primary disclosure assessment. A reduced, single-seed secondary experiment pairs a multilayer perceptron with KernelSHAP and reproduces the known-device result. Full-payload membership area under the receiver operating characteristic (ROC) curve (AUC) ranges from 0.490 to 0.511 across primary corpora and recipients, and paired increment intervals do not establish practical equivalence. Reconstruction and surrogate outcomes require interpretation alongside scale instability, numerical failures and matched baselines. No tested policy meets the joint utility and known-device increment criteria across primary seeds for the logistic or random forest recipient. A release assessment must name the protected information and the recipient's access. Short payloads and weak observed membership inference do not establish confidentiality, while agreement with a triage proxy does not establish operational usefulness.",
+      "tags": [
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection",
+      "url": "https://arxiv.org/abs/2612.41728v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1169,6 +1147,78 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "af301a62698bd48c34df3ff8",
+      "context_id": "3374f22944aed2aa702ebcfe",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "0424d42631857d81adee0780d0ff54fcde832960488fc659b04738af5d575869",
+      "source_published": "2026-12-24T20:36:44Z",
+      "source_updated": "2026-12-24T20:36:44Z",
+      "summary": "Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in latent space. For state-based control, however, this removes the physical semantics from imagined trajectories and makes physical state predictions unavailable for deployment-time objectives. Prior work has attempted to recover explicit state predictions from latent world models, but reconstruction-based approaches can suffer substantial performance degradation on challenging high-dimensional continuous control tasks. In this work, we introduce State TD-MPC (S-TD-MPC), which directly propagates the normalized physical state while augmenting it with learned latent features recomputed at each imagined step, providing explicit physical state predictions while retaining strong representation capacity. We further align value learning with MPC through MPC-based Bellman targets and introduce reanalysis via Bellman target bounds to refresh stale planner targets selectively. Beyond the training objective, we study three capabilities enabled by explicit state predictions: zero-shot transfer across tasks with shared dynamics, deployment-time state constraints, and analytic reward evaluation during training. Experiments on challenging continuous control tasks show that S-TD-MPC matches the performance of state-of-the-art methods in the TD-MPC family, achieving an average return 2.2% higher than the strongest baseline, while enabling these constraint-aware and transferable control capabilities.",
+      "tags": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+      "url": "https://arxiv.org/abs/2612.41525v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "f317908a2068117e6a3b658d",
+      "context_id": "074b4ad2887adbb093e5d56e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "77f6cfb31aba76199e9ba57afbe6beb3e0a3df0a3e40130ce220c0bda25beeff",
+      "source_published": "2026-12-24T21:30:19Z",
+      "source_updated": "2026-12-24T21:30:19Z",
+      "summary": "Cross-domain chest radiograph analysis with frozen medical vision-language models (VLMs) remains sensitive to acquisition shifts and intensity-calibration differences across institutions. We present Monotone-Order Structural Sketch (MOSS), a compact ordinal canonicalization front end that compresses dense Neighborhood-Consistent Binary Transformation (NCBT) representations from 224 to 25 channels via sparse 32-comparison spatial stencil sampling, 12 pooled directional and radial statistics, five quadratic ordinal projection coefficients ($d_{\\mathrm{poly}}=2$), and eight fine-scale comparison channels. MOSS preserves exact mathematical invariance under strictly increasing pointwise-intensity remappings while feeding the reconstructed grayscale images directly into downstream VLMs such as CheXzero, without modifying the backbone. Evaluated on MIMIC-CXR and transferred zero-shot to CheXpert, RSNA, ZhangLab, and VinDr-CXR using fixed source-calibrated decision thresholds, MOSS achieves a higher area under the receiver operating characteristic curve (AUC) than raw inputs on three of the four external benchmarks (RSNA, ZhangLab, and VinDr-CXR), while reducing the first-layer parameter count and multiply-accumulate operations (MACs) by $8.96\\times$ and peak GPU memory footprint from $1.84\\text{ GiB}$ to $0.42\\text{ GiB}$ relative to reproduced NCBT. Transductive diagnostics on MIMIC-CXR to CheXpert show an $11.9\\%$ reduction in proxy A-distance alongside a reconstructed-to-raw Laplacian sharpness ratio of approximately $0.46$, highlighting a clear trade-off between interface efficiency, high-frequency detail retention, and cross-domain transfer fidelity.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.41550v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "931b5a89864b3871ce2a5192",
       "context_id": "0165679e35bd6fe5f4126d2a",
       "delivery_preview_only": true,
@@ -1209,39 +1259,6 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f69cab6b9a8c7809c7758cd5",
-      "context_id": "37b75b375f95f18849e50a21",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "calibration",
-        "control"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 5.75,
-      "source": "zenodo",
-      "source_context_sha256": "251621e67d66139cc33a1faff62a36e5fe6c97c9b06e0994689248615c6a91a8",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "🚀 Mafese 1.1.0 This release improves repeatability for metaheuristic feature selection and adds two methods published in 2026. It supports Python 3.8 and newer and requires Mealpy 3.1.0 or a later 3.x release. 🧪 New feature selection methods Gumbel upper-tail filter ranks numerical features by their positive upper-tail association with a binary target. Use FilterSelector(method=&quot;GUMBEL&quot;) . Paper Geometry-Supported Residual Feature Selection (GSR-FS) uses sample-pair geometry and permutation calibration to select nonredundant features without labels. Use UnsupervisedSelector(method=&quot;GSR-FS&quot;) with a fixed feature count or automatic stopping. Paper 🎲 Reproducibility and parallel trials A single seed controls Mealpy, the internal validation split, and unset estimator random states, including nested pipeline steps. Explicit estimator seeds take precedence. seed_ records the generated seed when seed=None . MultiMhaSelector gives each trial independent optimizer and problem state, with matched trial seeds across optimizers. Trial-level process scheduling now supports work across optimizers. In-memory results and best_fitness.csv record the seeds and actual execution mode. Fitness evaluation clones estimators so worker threads can evaluate different masks independently. Both MHA selectors now handle one-column input and report the correct feature count. 🐛 Fixes and migration notes Keep feature masks and column indices in sync after fit_transform() . Forward cross-validation and scoring options in SequentialSelector and default RecursiveSelector to Random Forest. Rank signed correlations by magnitude, round feature fractions up, and fix neighbor scoring for the Relief family. Handle singular variance-inflation calculations and signed values in the dispersion ratio and Yeo–Johnson transform. Respect inplace=False for data splits. get_dataset() raises ValueError for unknown datasets. MultiMhaSelector.fit(..., save_results=False) keeps results in memory and skips CSV output. The internal split now follows the MHA selector seed. Feature subsets and scores from earlier versions may differ even when the optimizer seed is the same. 🛠️ Compatibility, packaging and documentation Test Python 3.8 through 3.14 and build the Sphinx documentation in GitHub Actions. Update package builds, image exports, runnable examples, notebooks and reference links. Ship all 54 datasets in the wheel and source distribution. ✅ Verification The Python 3.8–3.14 matrix passed all 60 tests and doctests. All eight GitHub Actions jobs passed. CI run Full changelog · Compare v1.0.0 and v1.1.0",
-      "tags": [],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Feature Selection using Metaheuristics Made Easy: Open Source MAFESE Library in Python",
-      "url": "https://zenodo.org/records/25689212"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "8fc6b4b55991239e2472b301",
       "context_id": "247de4e586fbe15014608588",
       "delivery_preview_only": true,
@@ -1272,6 +1289,45 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "Replication Artifact: From Continuous PDEs to Floating-Point Solvers - A Pre-Sealed Empirical Study of Metamorphic Relation Preservation (Anonymous)",
       "url": "https://zenodo.org/records/25702358"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "72716efb149dd1fcd18e188c",
+      "context_id": "f43bf1cd3424da54a11ea39f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "swarm"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5417,
+      "source": "zenodo",
+      "source_context_sha256": "c735da5a0ecb0853116a6491e4f6ea3fe6bf1f17935cb1d9d12df05cf9767f90",
+      "source_published": "2026-10-01",
+      "source_updated": "",
+      "summary": "Childhood stunting remains a major public health concern due to its long term impact on physical growth, cognitive development, and human capital quality. This study aims to develop an accurate prediction model for early identification of stunting risk using a hybrid deep learning approach. The research utilized 2,000 child health records collected from Datu Kandang Regional Hospital, South Kalimantan, in 2024. The proposed model integrates deep learning with particle swarm optimization (PSO) to optimize hyperparameter tuning and improve classification performance. Clinical and demographic risk factors were incorporated, including nutritional status, birth history, maternal health conditions, and socio-demographic variables. Experimental evaluation showed that the optimal data split was 60:40, producing the most stable model performance. The implementation of PSO improved overall predictive performance by 0.20 compared to the baseline deep learning model. The hybrid deep learning&ndash;PSO model achieved high predictive performance with an accuracy of 99.62%, precision of 99.86%, recall of 99.71%, and an area under the curve (AUC) value of 0.999. These results indicate the model&rsquo;s strong capability to accurately classify stunting and non-stunting cases while minimizing classification errors. The findings demonstrate the potential of machine learning-based predictive models as effective tools for early screening and decision support in maternal and child health services. This study contributes to data-driven public health strategies and supports early intervention programs to reduce stunting prevalence. Future research should focus on multicenter validation, integration of longitudinal child growth monitoring data, and development of explainable artificial intelligence (AI) frameworks to improve model transparency and implementation in healthcare systems.",
+      "tags": [
+        "Deep learning",
+        "Ensemble learning",
+        "Particle swarm optimization",
+        "Prediction",
+        "Stunting"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Integrating particle swarm optimization with ensemble and deep learning models for improved stunting classification",
+      "url": "https://zenodo.org/records/25735629"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1316,8 +1372,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "3369a6d1369a1909d7e73022",
-      "context_id": "8cc4f35fdc8b33a8a908baf5",
+      "candidate_id": "3e2cc9746ef16b2619b1f179",
+      "context_id": "7682ba6ffb37c2889f242569",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -1336,20 +1392,22 @@
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "a803b1f5e0c911df2ad098ddad54740e630d5a11acddf067181df95467e5a45a",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Data Sets for Replication and Supplementary Results of the Analysis.",
-      "tags": [],
+      "source": "arxiv",
+      "source_context_sha256": "1bf84a4930143f2c094d93ca5e88c992804fc04cd91c970c3d66f058aa483d08",
+      "source_published": "2026-12-25T08:34:28Z",
+      "source_updated": "2026-12-25T08:34:28Z",
+      "summary": "Industrial incumbents have invested heavily in digital platforms in the hope of improving the scalability of their offerings. Yet many platforms grow in technical capability without becoming easier to extend to the next customer, market, or partner. We examine how the orchestrators of such cyber-physical business-to-business (B2B) platform ecosystems address bottlenecks that impede the conversion of scalability into scaling. Drawing on a multiple-case study of five global industrial incumbents, we identify recurring bottlenecks at three loci: core entrenchment at the platform core, boundary rework at the customer boundary, and absorption shortfall in the ecosystem. At each locus, orchestrators pair an architectural response with a relational one. Architectural responses create arrangements designed for reuse, whereas relational responses secure the cooperation of a particular business unit, customer, or partner in using them. We then develop propositions on the mechanisms of scalability without scaling. As architecture resolves technical bottlenecks, the bottlenecks to further expansion migrate to relational components held by actors largely outside the orchestrator's authority. Interfaces, contracts, and partner programs can be reused in new settings, but each new customer and partner must still agree to use them, and cooperation spreads mainly through endorsement by those who already cooperate. The study contributes to research on organizational scaling, replication, and B2B platform governance by showing that a platform can be scalable without scaling, that replication carries a solution's technical side but not the cooperation needed to use it, and that dyadic governance is a condition of participation.",
+      "tags": [
+        "cs.CY"
+      ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "ICT DIFFUSION AND BANK PROFITABILITY IN SUB-SAHARAN AFRICA: COMMON SHOCKS, DIFFUSION STAGES AND THE COMPLEMENTARY ROLE OF MOBILE MONEY",
-      "url": "https://zenodo.org/records/25688682"
+      "title": "Scalability without scaling? Addressing scaling bottlenecks through architectural and relational responses in cyber-physical platform ecosystems",
+      "url": "https://arxiv.org/abs/2612.41939v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "f2f2aeed6b569cae37280e93",
-      "context_id": "8023edee917f3707b90f1757",
+      "candidate_id": "c47083772e101c5f3c140e98",
+      "context_id": "417d98785af7a8f29389baf1",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -1363,66 +1421,22 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "replication"
+        "multi-agent"
       ],
       "mirror_lens": "CONTROL",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "ebdfa5659fa1deba88d02fa353057c860813d3a167027cad2e95d4c13c64eb19",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Replication package for &quot;Runtime Assertions against Quantum-State Backdoors in Quantum Neural Networks&quot;. It holds the code, the configurations and results of 185 simulated runs, the model weights, and the scripts that regenerate the figures, tables and reported values.",
+      "source": "arxiv",
+      "source_context_sha256": "ba72130c70b3327d76ff982d6daf9f93ea33d83faa45dec9a907ebd200741990",
+      "source_published": "2026-12-25T08:13:37Z",
+      "source_updated": "2026-12-25T08:13:37Z",
+      "summary": "Multi-agent systems tackle complex tasks by dividing work among agents that rely on one another's intermediate results. In such systems, errors can propagate across agents, obscuring their origins, and different mistakes can lead to similar outcomes while requiring different corrections. Accurate failure attribution is therefore essential for targeted debugging and system improvement. Moreover, pinpointing the decisive step is often challenging, and inferring the responsible agent from this step can lead to errors in both predictions. We find that reversing this order by identifying the agent first improves failure localization on Who&When Pro. Motivated by this finding, we propose AFALens, a training-free framework that decouples agent identification from the subsequent diagnosis of when and how the error occurred. Using a single large language model (LLM) judge, AFALens examines an execution trace from two complementary perspectives. Reading forward, the judge identifies the responsible agent (Who) based on how predictable each action was given the information available at the time. Diagnosing backward, it revisits the agent's actions in light of the completed execution to locate the decisive step (When) and identify the error mode (What). Experiments with five LLM judges on Who&When Pro and AEGIS demonstrate improvements in all three tasks and their joint accuracy, while shared-prefix execution reduces the number of input tokens processed by approximately 85%.",
       "tags": [
-        "quantum software engineering",
-        "software testing",
-        "quantum neural networks",
-        "backdoor detection",
-        "runtime assertions",
-        "classical shadows"
+        "cs.MA"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Runtime assertions against quantum-state backdoors in quantum neural networks: replication package",
-      "url": "https://zenodo.org/records/25695343"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "0e9416690d31bb1e8f789115",
-      "context_id": "7a630907fab02466b1e78829",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "replication"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.4583,
-      "source": "zenodo",
-      "source_context_sha256": "b5d3802f3f895a1105d470a4c132e4b937ba55a41de43e8b81ff405d75b6364e",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "This archive contains analysis scripts, source-data manifests with recorded checksums, and aggregate derived results supporting a reconstructed secondary analysis of human pulmonary arterial hypertension (PAH) transcriptomics. It documents cross-accession identity auditing, discovery meta-analysis and external directionally concordant replication, bulk robustness, donor-aware cellular coverage and an exploratory CPXM1-only disease-by-sex interaction. Public source datasets and their original publications are referenced; original measurement matrices, individual clinical metadata, donor-level expression/pseudobulk, and third-party model binaries are not redistributed. No experimental validation or clinically established diagnostic or therapeutic claim is made. The archive is a reconstruction, not an independently timestamped historical analysis freeze. Source GEO accessions: GSE15197, GSE113439, GSE53408, GSE117261, GSE254617, GSE210248 and GSE169471. CC BY 4.0 applies to creator-owned original code and derived aggregate results; third-party materials retain their respective rights.",
-      "tags": [
-        "CPXM1",
-        "bioinformatics",
-        "transcriptomics",
-        "public data reuse",
-        "pseudobulk",
-        "reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Computational reproducibility archive for sample-overlap-audited transcriptomic replication and donor-aware CPXM1 analysis in pulmonary arterial hypertension",
-      "url": "https://zenodo.org/records/25689022"
+      "title": "Read Forward, Diagnose Backward: Decoupling Decisions in Multi-Agent Failure Attribution",
+      "url": "https://arxiv.org/abs/2612.41921v1"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1460,8 +1474,8 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "1d2bbae71686340178e93da8",
-      "context_id": "2e704953b72a8c9a3ec62d1f",
+      "candidate_id": "a0b918370538be7b0d6f48a7",
+      "context_id": "2435f5143d75d1dd174c7638",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "swarm_distributed_systems::CONTROL",
@@ -1481,25 +1495,21 @@
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 4.4583,
       "source": "zenodo",
-      "source_context_sha256": "19e833541d8cd77fc9ee1ac2cf35e3aa8b6b57faf2bde4a6174fe428368e262b",
-      "source_published": "2026-12-27",
+      "source_context_sha256": "333edf95a7c9b25ecac6ce9a69f730a38642bb72301be73baa1d23e8dc8de8b0",
+      "source_published": "2026-12-28",
       "source_updated": "",
-      "summary": "PT. Pacote de replica&ccedil;&atilde;o do artigo \"A hierarquia da lei e a hierarquia da rede: centralidade vi&aacute;ria e o Plano de Mobilidade Urbana de Bag&eacute; (RS)\". Cont&eacute;m a rede vi&aacute;ria revisada de Bag&eacute; (rede_v19, derivada do OpenStreetMap, com as classes do Plano de Mobilidade Urbana, LC n&ordm; 69/2018), o limite da &aacute;rea urbana (Z1+Z2), as tabelas dos 5.845 segmentos da &aacute;rea urbana e das 5.162 vias da unidade de an&aacute;lise (com as duas pistas das avenidas de canteiro central reunidas), com intermedia&ccedil;&atilde;o de aresta, proximidade harm&ocirc;nica e retid&atilde;o (global, 2.000 m e 800 m), as discord&acirc;ncias entre a classe legal e a centralidade, o c&oacute;digo que reproduz todos os n&uacute;meros, tabelas e figuras do artigo e os resultados publicados, com confer&ecirc;ncia autom&aacute;tica. EN. Replication package for the article \"The hierarchy of the law and the hierarchy of the network: street centrality and the Urban Mobility Plan of Bag&eacute;, Brazil\". It contains the revised street network of Bag&eacute; (rede_v19, derived from OpenStreetMap, with the road classes of the Urban Mobility Plan, Municipal Law 69/2018), the urban area boundary (Z1+Z2), the tables of the 5,845 urban street segments and of the 5,162 streets used as units of analysis (with the two carriageways of dual-carriageway avenues merged), with edge betweenness, harmonic closeness and straightness (global, 2,000 m and 800 m), the disagreements between legal class and centrality, the code that reproduces every number, table and figure of the article, and the published results, with automatic verification. Dados derivados do OpenStreetMap / Data derived from OpenStreetMap: &copy; OpenStreetMap contributors, ODbL 1.0. C&oacute;digo / Code: MIT. Figuras e demais resultados / Figures and other results: CC BY 4.0. DOI do artigo: pendente (em avalia&ccedil;&atilde;o) / Article DOI: pending (under review).",
+      "summary": "Code, public input data, and summary statistics for the article \"Extracting Wealth, Leaving Risk: Mineral Severance and Absentee Ownership in a Rural Texas County\" (Karnes County, Texas). Five annotated Python notebooks pull the public data, build the holder files from the November 2020 mineral appraisal roll, describe where individually held mineral value is and how concentrated it is, match holders to surface parcels, and measure distances to active oil and gas wells. The README explains how to run them in Visual Studio Code or Google Colab. The mineral roll was compiled and sold by MineralHolders.com. Because of licensing, it is not included, and neither is any file with one row per holder. The roll may be obtained from the Karnes County Appraisal District or MineralHolders.com. The FracTracker well files and the StratMap parcels are also not included and are available from their providers. The code is under the MIT License, and public data keep the terms of their sources.",
       "tags": [
-        "hierarquia viária",
-        "plano de mobilidade urbana",
-        "centralidade",
-        "análise de redes",
-        "cidades médias",
-        "Bagé",
-        "road hierarchy",
-        "urban mobility plan",
-        "street network centrality",
-        "medium-sized cities"
+        "environmental data justice",
+        "mineral rights",
+        "oil and gas extraction",
+        "rural inequality",
+        "Karnes County",
+        "reproducibility"
       ],
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "A hierarquia da lei e a hierarquia da rede: centralidade viária e o Plano de Mobilidade Urbana de Bagé (RS) — pacote de replicação | The hierarchy of the law and the hierarchy of the network: street centrality and the Urban Mobility Plan of Bagé, Brazil — replication package",
-      "url": "https://zenodo.org/records/25694365"
+      "title": "Replication package for \"Extracting Wealth, Leaving Risk: Mineral Severance and Absentee Ownership in a Rural Texas County\"",
+      "url": "https://zenodo.org/records/25730077"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1532,6 +1542,80 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "Simulation data for minimax regret scheduling with incomplete observations of monotone process costs",
       "url": "https://zenodo.org/records/25700520"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "5cbe9ef230f6db1074a277e5",
+      "context_id": "d63cdd5c4b6ba3f23650b9b0",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "45ece038e142fce534c02bf5ae5786d9606a7a6c0937b6bf0e20a38e92b973b1",
+      "source_published": "2026-12-25T03:16:39Z",
+      "source_updated": "2026-12-25T03:16:39Z",
+      "summary": "Audio deepfake detectors achieve strong results on standard benchmarks such as ASVspoof 2019, yet degrade substantially on data from unseen sources, recording conditions, and generation methods. This cross-dataset generalization gap, together with the memory budgets of edge devices, remains a major obstacle to practical deployment. This paper presents a lightweight detection system that combines three architecturally complementary models (AASIST, Wav2Vec 2.0, and Whisper) in an equal-weight ensemble, and compresses them through structured pruning and quantization, shrinking the ensemble to a small fraction of its original footprint. Evaluated on four public datasets under a strict cross-dataset protocol in which all models are fine-tuned solely on ASVspoof 2019, the compressed ensemble attains the lowest average Equal Error Rate across the unseen corpora among all evaluated systems, surpassing GBscale foundation models. These results show that generalization and edge deployability are not in tension.",
+      "tags": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization",
+      "url": "https://arxiv.org/abs/2612.41698v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "71826155d222f86419c24542",
+      "context_id": "cfe510fd1ca7f1ce70c37a63",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "df00ea01a57b69ae408f20282380d62388a88e7a3d5a564d2c51e3acf23b0937",
+      "source_published": "2026-12-29",
+      "source_updated": "",
+      "summary": "Intelligent transportation systems (ITS) increasingly derive traffic data from camera-based perception. Yet the reliability of that data under adverse weather conditions is rarely quantified in terms that traffic engineers can act on. This study evaluates detection reliability on real adverse-weather imagery drawn from a public benchmark dataset, partitioned using the dataset&rsquo;s own recorded weather and time-of-day attributes into balanced subsets of 736 images each. Three one-stage detectors and one two-stage detector were evaluated under identical conditions, and a bootstrap confidence interval accompanies each reported value. Rain and snow produced no statistically detectable change in overall mean average precision, whereas night-time operation reduced it by up to 38%. Small object average precision, however, fell by 38&ndash;41% under precipitation and by as much as 67% at night, a degradation that aggregate accuracy conceals entirely. Objective measures of image signal quality were associated with per-image detection performance under precipitation but not in favorable conditions. The results indicate that aggregate accuracy is an inadequate governance metric for vision-derived traffic data, and that reliability monitoring should be stratified by object scale and by time of day.",
+      "tags": [
+        "Adverse weather",
+        "Intelligent transportation systems",
+        "Object detection",
+        "Reliability",
+        "Traffic data quality"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Evaluating the reliability of computer-vision-based traffic data under diverse weather conditions",
+      "url": "https://zenodo.org/records/25735633"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1571,44 +1655,6 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "Reproducibility package for: Preference-conditioned algorithm selection for energy-efficient distributed flexible job-shop scheduling: Utility and external applicability",
       "url": "https://zenodo.org/records/25714259"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "3fb7abd32d3f7055260aeb49",
-      "context_id": "b083b9258569ade05607f74d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "01c3f8582dfb19bd4439cd60fb8972306f1b31b115d83af27c354b24e289fc8b",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Code, protocol and block records behind the second simulation study of the article on policy-induced censoring in preventive maintenance (Sections 3.6 and 4.2 to 4.5, Appendix L). All data are simulated. The C-MAPSS benchmark used in one check is not redistributed. The record has two zip files, to be extracted in the same folder. Paper_B_second_study_code_and_records.zip holds the code, the protocol, the main block records and a README with the steps to reproduce the results. Paper_B_second_study_records_amendment.zip holds the block records of the later amendment (R11). The protocol was recorded locally before the final runs, with later additions marked in it. It is not an independent preregistration. This is an independent implementation and does not include the code or records of the first study. The code was written with AI assistance (Claude Code). Licences: MIT for the code (*.py), CC BY 4.0 for the records and documentation.",
-      "tags": [
-        "survival analysis",
-        "policy selection",
-        "simulation",
-        "censoring",
-        "preventive maintenance"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Code and block records for: Policy-induced censoring in preventive maintenance, second simulation study",
-      "url": "https://zenodo.org/records/25695724"
     },
     {
       "base_direction_id": "swarm_distributed_systems",
@@ -1658,6 +1704,81 @@
     },
     {
       "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "221b88908b3a04f6d57e2db5",
+      "context_id": "ab030d59dba23a3d3dc59652",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "zenodo",
+      "source_context_sha256": "d73cb71b6ab3dda9e75b3d33aff98fab650aebefb394e598bb6ab470a3327472",
+      "source_published": "2026-12-28",
+      "source_updated": "",
+      "summary": "Derived results and code for a study of the NetFlow v2 and v3 versions of UNSW-NB15, BoT-IoT, ToN-IoT and CSE-CIC-IDS2018. The package contains the counts of zero values per file, feature and class; the checksums used to compare the files with the official releases; the results of matching flows to original packets for one day of CSE-CIC-IDS2018; the per-seed results of all cross-dataset, leave-one-dataset-out and unseen-attack experiments; and the scripts that produce them and the figures. No traffic data are included. The NetFlow files are available from their authors at the University of Queensland.",
+      "tags": [
+        "intrusion detection",
+        "NetFlow",
+        "time to live",
+        "cross-dataset evaluation",
+        "data leakage",
+        "missing values",
+        "benchmark datasets",
+        "reproducibility"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Results and code for \"When TTL Counts Packets\": zero-value audit and cross-dataset experiments on NetFlow intrusion detection benchmarks",
+      "url": "https://zenodo.org/records/25726856"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
+      "candidate_id": "c69a0b7fa6091e2e19b5e5ab",
+      "context_id": "a5dca4187f1e3c25fbad8531",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "swarm_distributed_systems::CONTROL",
+      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 4.375,
+      "source": "arxiv",
+      "source_context_sha256": "3019bfadd8dd1bbc2aba33a70c94bba426c384071b9ecf5a83ffea3c47280a9e",
+      "source_published": "2026-12-25T07:16:05Z",
+      "source_updated": "2026-12-25T07:16:05Z",
+      "summary": "Life scientists need to turn scientific questions and data into reliable analyses, but assembling specialised tools and managing computational workflows remain substantial barriers. We introduce Clotho, a scalable and evolving agentic workbench for the life sciences. To improve scientific reliability and efficiency, we propose harness learning, which uses expert feedback to refine the agent's implicit world model of how research contexts and actions lead to outcomes while keeping the base model parameters fixed. The method cycles through feedback audit, harness modification, independent review and validation, accumulating evidence and lessons to guide subsequent learning rounds. Before learning, Clotho-v1.0 using DeepSeek V4 Flash achieves 76.67% overall accuracy on BioMysteryBench; after learning, our agent reaches 82.22% on the same benchmark, and we observe shorter task runtimes. At the moment, we are looking forward to broader collaboration to advance this work.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
+      "title": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
+      "url": "https://arxiv.org/abs/2612.41867v1"
+    },
+    {
+      "base_direction_id": "swarm_distributed_systems",
       "candidate_id": "a3bf7b966cabd3a60680cf19",
       "context_id": "a2fe0ac1a1f12bd1ed829652",
       "delivery_preview_only": true,
@@ -1697,197 +1818,6 @@
       "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
       "title": "COS45 — Simulated Benchmark for Time-Series Change-Point Detection: Comparing Eleven Python Configurations and Evaluating Spectral Abstention",
       "url": "https://zenodo.org/records/25726160"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "e7acabb4967438b1b34ae030",
-      "context_id": "9f32c5f8faea40b5bb4e2155",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "36963845d6c939a96cafe57619b7964b4a1c1b984b4e6f4bf6648dd7ef2ba00b",
-      "source_published": "2026-12-28",
-      "source_updated": "",
-      "summary": "We present a five-band (F087, F106, F129, F146, and two-epoch Pass 75 + Pass 76 F213) wide-field census of compact Little Red Dots (LRDs) and obscured high-redshift X-ray dropouts across the 4.732 deg^2 overlap (1,060 skycells; 136,113 clean, halo-vetoed, VISTA VIDEO DR5 K_s- or XMM-SERVS-confirmed compact F213&lt;24.4 AB sources) between public NASA Nancy Grace Roman Space Telescope Wide Field Instrument (WFI) Program 01400 imaging (2026 December 23--27) and XMM-SERVS in XMM-LSS. Direct Level 3 coadd.asdf pixel verification (FWHM=0.230\\arcsec\\text--0.276\\arcsec, peak-to-5x 5 ratio 0.058\\text--0.092; rejecting single-pass hot pixels) and Legacy Surveys DR10 forced optical photometry isolate (i) 37 pixel-verified g-dark compact LRDs (F213=21.39\\text--23.59 AB, F146-F213=+1.35 to +2.09, 36/37 independently confirmed in Pass 76 F213, 48/49 total matched with median |Delta m|=0.047 mag, 29/37 complete g- and r-dropouts), including a blind spectroscopic benchmark at z_spec=3.630 and a bright F213=21.39 AB F087-dropout (Roman J021911.61-051509.4); (ii) profound wide-field X-ray weakness, with only 1/37 (2.7%) detected in XMM-SERVS (XMM03399, z_phot=4.54) and 0/26 (0%, one-sided 95% upper limit &lt;10.9%) among pure V-shaped (\\beta_UV&lt;0.1) LRDs down to F_0.5\\text--10 keV&lt;1.5x 10^-15 erg s^-1 cm^-2; and (iii) Roman's first 0.055\\arcsec-pixel near-infrared characterization of 12 XMM-SERVS obscured high-redshift X-ray dropouts (12/12 two-epoch F213-confirmed), including three z_phot=4.59\\text--5.89 F087/F106-dropouts (XMM03301, XMM03450, XMM04496). The 49-object catalog is published as a VizieR Machine-Readable Table.",
-      "tags": [
-        "Nancy Grace Roman Space Telescope",
-        "XMM-LSS",
-        "Little Red Dots",
-        "high-redshift galaxies",
-        "X-ray dropouts",
-        "XMM-SERVS",
-        "active galactic nuclei"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Wide-Field Census of 37 Compact X-Ray-Weak Little Red Dots and 12 Obscured XMM-SERVS High-Redshift Dropouts Across 4.73 \\mathrmdeg",
-      "url": "https://zenodo.org/records/25726965"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "1841f12d5149b7bbc91fe599",
-      "context_id": "8a30c2f5baf9efafffc35ee7",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "20b6abba80cf895e0b992f9d094766d00c4427a37dfdb004d07c5e4da5fb88b8",
-      "source_published": "2026-12-28",
-      "source_updated": "",
-      "summary": "Open-access multi-product L-band synthetic aperture radar (SAR) coseismic displacement and fault-fracture dataset for the 22 October 2026 Mw 7.0 Nagqu, Tibet oblique normal-faulting earthquake (USGS us6000u43g; 32.3805N, 93.7900E, depth 18 km, strike 192 deg, rake -118.7 deg), generated from NASA-ISRO NISAR Descending Track 091 / Frame 072 (2026-10-18 P05023 to 2026-10-30 P05036, 12-day pair). Included products (Deflate-tiled GeoTIFFs + HDF5 + 300-DPI GMT 6 maps): 1. Wrapped InSAR LOS phase (40 m, EPSG:32646, 12.2 cm/fringe) &amp; ionosphere-corrected unwrapped LOS displacement (EPSG:4326). 2. Unwrapping-free complex phase gradients (E-W dphi/dx, N-S dphi/dy [rad/km], and magnitude [mm/km]; 40 m) exposing both the NNE primary rupture and ENE conjugate surface fractures. 3. Multi-sub-aperture K=4 Circular-MLE and K=2 Common-Band Multiple Aperture Interferometry (MAI) along-track displacement (far-field MAD = 9.28 cm raw / 2.80 cm at 0.8 km; r = +0.8683 and 0.8% amplitude agreement vs NASA/JPL Validated GUNW alongTrackOffset), capturing ~99.7% of the oblique fault-parallel strike-slip component. 4. GPU ZNCC subpixel azimuth offsets and NASA/JPL Validated GUNW alongTrackOffset cross-validation benchmark. Quality &amp; Cal/Val Notes: Mixed-CRID (P05023 -&gt; P05036) range/azimuth geometry is coregistered via multiscale GPU ZNCC (0.0307 px range / 0.0571 px azimuth held-out NMAD) and Doppler-aware resampling (fdd1 = -554.2 Hz). An ~8 km truncated southern frame-edge ramp (-1.75 m MAI / -1.91 m NASA GUNW) caused by a 4 s early POST termination is explicitly masked in the cleaned GeoTIFFs.",
-      "tags": [
-        "NISAR",
-        "InSAR",
-        "Multiple Aperture Interferometry (MAI)",
-        "Phase Gradient",
-        "Earthquake Geodesy",
-        "Nagqu Tibet Earthquake 2026",
-        "us6000u43g",
-        "L-band SAR",
-        "GMTSAR"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "NISAR L-Band 4-Product Coseismic Geodetic Dataset for the 2026-10-22 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, GMTSAR Ridgecrest Phase Gradient, K=4 Circular MLE MAI, and Subpixel Offsets)",
-      "url": "https://zenodo.org/records/25703972"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "23d9b6cb9ef10206ae33f7e3",
-      "context_id": "7d22d439919ca0476eff732c",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "10666bd7287a1118bb4cebd609500be587dfbc3e5973c36728b5f3edc4ebd166",
-      "source_published": "2026-12-27",
-      "source_updated": "",
-      "summary": "Research preview 0.1.0. Quantile models estimate remaining runs at two live landmarks. The benchmark reports undercoverage of the nominal interval. Includes code, test cases and aggregate evaluation results. Raw research data are excluded.",
-      "tags": [],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "InningsRange — Estimate a T20 first-innings score distribution at six or ten overs",
-      "url": "https://zenodo.org/records/25687051"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "85d434448137baf7fbc6e1ec",
-      "context_id": "3a2067c23ba370f814463046",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "2053c02cc7e46cf903dbe7732d2e2d70ce2fef6aa3993930756f79f1026e06ef",
-      "source_published": "2026-12-28",
-      "source_updated": "",
-      "summary": "This repository provides the computational reproducibility materials supporting the manuscript entitled &ldquo;Selective preservation of dynamical properties by conditional mutual information in Ornstein&ndash;Uhlenbeck networks,&rdquo; by Habib Benali and Elkaioum Moutuou. The archive contains synthetic network models, simulation and analysis scripts, numerical benchmark configurations, computational protocols, random-seed information, software dependency specifications, numerical results, and associated figures. The numerical experiments investigate the identifiability of directed interactions, propagation orders, and spectral properties from conditional mutual information, as well as the practical limitations of their reconstruction under finite sampling. The repository includes independent-cohort Monte Carlo experiments, covariance shrinkage analyses, and complementary spectral reconstruction benchmarks. Detailed documentation and SHA-256 checksums are provided to facilitate computational reproducibility and verify file integrity. All simulations rely on synthetic models. No human or animal data were used. This work was supported by the Natural Sciences and Engineering Research Council of Canada through the CRC grant NC0981. Synthetic data, numerical results, figures, and documentation are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Original computational scripts are released under the MIT License, as specified in the accompanying license files.",
-      "tags": [
-        "Conditional mutual information",
-        "Ornstein–Uhlenbeck processes",
-        "Structural identifiability",
-        "Practical identifiability",
-        "Stochastic dynamical systems",
-        "Spectral reconstruction",
-        "Directed networks",
-        "Information theory",
-        "Monte Carlo simulations",
-        "Computational reproducibility"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Selective preservation of dynamical properties by conditional mutual information in Ornstein–Uhlenbeck networks: Computational reproducibility materials",
-      "url": "https://zenodo.org/records/25703615"
-    },
-    {
-      "base_direction_id": "swarm_distributed_systems",
-      "candidate_id": "3dd56757b32c1c3e908326c3",
-      "context_id": "2c261eb9a4422f2fa8c0d243",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "swarm_distributed_systems::CONTROL",
-      "direction_title": "Distributed agents / swarm / resilient coordination [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 4.375,
-      "source": "zenodo",
-      "source_context_sha256": "2fbd71b86e9fe448d710509eb83feb9c6fafb80930ad73b3b68b919dfdac963e",
-      "source_published": "2026-12-28",
-      "source_updated": "",
-      "summary": "Cold-chain spoilage prediction models for informal urban food markets are typically trained and evaluated on complete sensor records, yet field deployments in settings such as Nairobi's Eastleigh Market lose temperature and humidity readings through power interruption, probe failure and intermittent connectivity. The framework defines a dropout operator over multivariate sensor histories, a family of imputation-and-prediction pipelines, and a robustness profile that reports degradation as a function of dropout rate, burst length and channel. A worked analysis on a computed Eastleigh-calibrated sensor stream shows that ranking of pipelines reverses between complete-data and high-dropout regimes, so single-regime benchmarks mislead deployment decisions. The contribution is methodological: a reproducible protocol, explicit assumptions about missingness mechanisms, and boundary conditions under which robustness conclusions transfer to other informal cold-chain settings. The framework does not establish field performance and is intended to structure the field evaluation that such claims require.",
-      "tags": [
-        "cold-chain spoilage; sensor dropout; robustness benchmarking; missing data; informal food markets; N"
-      ],
-      "target_repository": "Hawkar-usls/janus-distributed-ai-swarm",
-      "title": "Benchmarking Cold-Chain Spoilage Prediction Under Sensor Dropout in Nairobi's Eastleigh Market: A Robustness Evaluation",
-      "url": "https://zenodo.org/records/25714941"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
