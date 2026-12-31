@@ -1,5 +1,5 @@
 {
-  "batch_id": "a73e17df9ba2d394e8a2",
+  "batch_id": "b0b3b801efc63e4d9df4",
   "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
   "fragment_count": 1,
   "fragment_index": 1,
@@ -378,8 +378,8 @@
     },
     {
       "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "e3ebceca7bbd94585cbfc69b",
-      "context_id": "93624fe145e373c1284bad2a",
+      "candidate_id": "9d7efe4d22581e53f9830578",
+      "context_id": "c89217f04655848d845aec1a",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "cognition_memory_reverse::REVERSE",
@@ -393,24 +393,23 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "representation",
+        "bidirectional",
         "world model"
       ],
       "mirror_lens": "REVERSE",
       "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
+      "score": 6.0,
       "source": "arxiv",
-      "source_context_sha256": "38ea8f1192a7c91e16fe503c0791c4ddbbcfa165cada96eb72e4682504b77829",
-      "source_published": "2026-12-29T01:03:57Z",
-      "source_updated": "2026-12-29T01:03:57Z",
-      "summary": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
+      "source_context_sha256": "e88d4bda49e46240e4dfe41a1dbbaa9edf5fd87352d174f45f0c01c869071b55",
+      "source_published": "2026-12-29T18:26:53Z",
+      "source_updated": "2026-12-29T18:26:53Z",
+      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
       "tags": [
-        "cs.CV",
-        "cs.LG"
+        "cs.CV"
       ],
       "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
-      "url": "https://arxiv.org/abs/2612.45727v1"
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "url": "https://arxiv.org/abs/2612.47118v1"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -615,79 +614,6 @@
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "f6c83f151e42a4186a673130",
-      "context_id": "f666d9522682413af57a152f",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "provenance"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 8.7083,
-      "source": "arxiv",
-      "source_context_sha256": "944d902c29c029259e018397e1febaec5a7c9c505704da4f6beb501aa52c56b1",
-      "source_published": "2026-12-29T16:43:44Z",
-      "source_updated": "2026-12-29T16:43:44Z",
-      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
-      "tags": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://arxiv.org/abs/2612.46914v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f6c83f151e42a4186a673130",
-      "context_id": "bf6fc9e8cf31f4a79438a059",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "failure",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.9167,
-      "source": "arxiv",
-      "source_context_sha256": "502b2988f2612af5fb20a339b06fa01feec7cf7ccfcbe454b02cb618d42ecc19",
-      "source_published": "2026-12-29T16:43:44Z",
-      "source_updated": "2026-12-29T16:43:44Z",
-      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
-      "tags": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://arxiv.org/abs/2612.46914v1"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "a30707fbd3e52f0859fb36b5",
       "context_id": "8b86f6181498bcf01896f55d",
       "delivery_preview_only": true,
@@ -721,42 +647,6 @@
       "target_repository": "Hawkar-usls/Demi_Head",
       "title": "ARTIFICIAL INTELLIGENCE-BASED DRUG DISCOVERY, VIRTUAL SURGERY SOFTWARE AND MACHINE LEARNING INPHARMA COLOGICAL TARGETS DISCOVERY",
       "url": "https://zenodo.org/records/25789675"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "e3ebceca7bbd94585cbfc69b",
-      "context_id": "b9e28b242c2dbcaa5e99c48a",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
-      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "COUNTEREVIDENCE",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 6.0417,
-      "source": "arxiv",
-      "source_context_sha256": "c4d4ab4abbe0c3860126263650fa0d47f351afada09b6a1de233ab48f2e1b821",
-      "source_published": "2026-12-29T01:03:57Z",
-      "source_updated": "2026-12-29T01:03:57Z",
-      "summary": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
-      "tags": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
-      "url": "https://arxiv.org/abs/2612.45727v1"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -936,8 +826,8 @@
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "cf1f21c15c0e55c04a28ec69",
-      "context_id": "bb721a433f682e75c23bfa8b",
+      "candidate_id": "e027d0b53a0a9a6b3ff393a6",
+      "context_id": "1f2563388bf5219b0b57e5d6",
       "delivery_preview_only": true,
       "delivery_preview_truncated": false,
       "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
@@ -951,24 +841,139 @@
         "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
       ],
       "keyword_hits": [
-        "failure",
-        "failure mode"
+        "bias",
+        "identifiability"
       ],
       "mirror_lens": "COUNTEREVIDENCE",
       "schema": "janus.beetle.repo_memory_item.v2",
       "score": 5.7917,
-      "source": "arxiv",
-      "source_context_sha256": "2772d7e9bac152a569e10f88fc9fa04ae2fbb9d8a6146d1d1f93f40691eae10c",
-      "source_published": "2026-12-29T14:05:29Z",
-      "source_updated": "2026-12-29T14:05:29Z",
-      "summary": "General-purpose humanoid robots require motion-tracking policies capable of executing a broad repertoire of whole-body behaviors. However, jointly training a single policy on heterogeneous motions often leads to compromise solutions, where compatible motions are learned effectively while motions with conflicting optimization demands remain underfit. We identify this failure mode as cross-motion optimization conflict and propose OmniTree, a teacher-student framework that resolves such conflicts through a conflict-driven expert tree. In the teacher phase, OmniTree employs a conflict probe to estimate cross-motion optimization conflicts and recursively grows an expert tree that partitions conflicting motions into optimization-compatible branches. In the student phase, a root-to-leaf curriculum progressively transfers expert knowledge into a single deployable policy. We validate OmniTree on the Unitree G1 humanoid through simulation on more than 20,000 general and challenging motion clips. Experimental results show that our tree-structured teacher achieves near-complete coverage of the training motion repertoire, while our unified student substantially surpasses strong baselines in success rate and tracking fidelity for both seen and unseen challenging motions. We further demonstrate real-world deployment of the unified policy, showcasing its ability to track diverse challenging whole-body motions beyond simulation.",
+      "source": "zenodo",
+      "source_context_sha256": "50a4c4f0628d48065af9f7ead76835841d6ccc16840746d8438a8a174ea9ac8f",
+      "source_published": "2026-12-29",
+      "source_updated": "",
+      "summary": "Frozen polar proton-sublattice displacements along the three inequivalent orthorhombic axes of bulk goethite (&alpha;-FeOOH, space group Pbnm , experimental cell Hazemann et al. 1991 / COD 1008766, collinear spin space group Pbn'm ) selectively partition the parent eight-coset spin space group into four distinct nonrelativistic spin-splitting regimes of the same collinear AFM G N&eacute;el state without spin-orbit coupling, complementing prior studies of electrically switchable Zeeman spin splitting in FeOOH and polar antiferromagnets (Zhao et al., PRL 2022; Yu et al., PRL 2025). Exact eight-coset algebra and float64 XML-parsed 90/360 Ry Quantum ESPRESSO 7.5 PBE+ U calculations (64/64 sampled k -points, nosym=.true., noinv=.true. ) demonstrate: (i) exact PT -symmetric Kramers degeneracy at &delta; = 0 (max |&Delta; E | = 0.003 meV in bands 51&ndash;58; &lt; 0.0032 meV over all 58 occupied bands); (ii) d xy -type altermagnetism for &delta; || &plusmn; a with nodal planes k x , k y &isin; {0, 1/2} (&lt; 0.0032 meV in bands 51&ndash;58 across all five a -axis runs; &lt; 0.0042 meV all-58), &Delta; E (&Gamma;) = &minus;0.0022 meV, fixed-probe splitting &minus;/+25.753 meV at (1/4, &plusmn;1/4, 0), and odd reversal verified numerically under + a &harr; &minus; a ; (iii) d yz -type altermagnetism for &delta; || + c with nodal planes k y , k z &isin; {0, 1/2} (&lt; 0.0025 meV in bands 51&ndash;58; &lt; 0.0030 meV all-58) and &plusmn;12.052 meV at (0, 1/4, &plusmn;1/4); and (iv) a 3D fully compensated ferrimagnet (Zeeman-type splitting) for &delta; || + b (&Delta; E (&Gamma;) = &minus;26.9202 meV in top-8 valence, band-59 CBM +7.95 meV at &Gamma;, top-8 valence maximum 41.516 meV, inequivalent Fe 1 /Fe 2 local moments +3.8740 vs. &minus;3.8736 &mu; B ; top-8 valence maxima sit 1.4&ndash;2.1 eV below VBM while topmost band 58 reaches 8.01, 3.72, and 31.11 meV across the Brillouin zone). An unconstrained biased-start calculation (+0.75/&minus;0.55 without tot_magnetization ) converges to an insulating compensated solution (| M tot | = 0.00000 &mu; B , &Delta; E (&Gamma;) = &minus;26.9227 meV, gap 2.0156 eV), consistent with compensation maintained by an open spin-resolved gap along an adiabatically connected collinear branch. Halving &delta; a to 0.015 &Aring; confirms linear splitting scaling (ratio 0.5063) and quadratic elastic cost (ratio 0.2495; positive frozen-mode costs +54.90, +10.50, and +5.10 meV/cell, not ferroelectric instabilities); d xy splitting persists across U &isin; {3, 4, 5} eV (fixed probe 31.87 &rarr; 25.75 &rarr; 21.17 meV). Consistent 70/280 Ry Effective Five-Shell Exchange, Analytical Ground-State Proof, and Conditional Classical MC: Using a single unconstrained relaxed-geometry 70/280 Ry protocol with pinned commensurate FFT grids (8.1&times;10 &minus;6 meV/Fe 1&times;1&times;1 vs. 1&times;1&times;2 folding error; 0.095% 70&rarr;90 Ry FM&minus;AFM G cutoff shift; Fe moment spread 0.0800 &mu; B ), a six-configuration rank-6 system solved from unrounded float64 XML energies yields effective antiferromagnetic couplings J 01 eff = +40.311, J c eff = +13.465, J 02 eff = +12.933, J a eff = +3.414, and J 03 eff = +2.517 meV (with complete 14-shell &lt; 6.6 &Aring; longer-bond alias relations and J 2 c collinear unidentifiability disclosed). Two pre-specified out-of-sample 1&times;1&times;2 spin configurations evaluated without refitting both exceed the pre-specified 2.0 meV/Fe gate, revealing coherent +2.378 meV/Fe (3.34%) and +2.129 meV/Fe (5.71%) truncation/non-Heisenberg residuals whose downstream impact on T N remains an unquantified systematic. Within this defined five-bond Hamiltonian, an exact two-step path energy inequality proves AFM G to be the unique classical ground state on any periodic supercell (mean-field estimate T N MF = 573.71 K). High-statistics classical O (3) Heisenberg Monte Carlo across six constant-aspect-ratio lattices ( N = 192 to 12,288, no quantum rescaling, unit factor 1.0, full 16-block (",
       "tags": [
-        "cs.RO",
+        "altermagnetism",
+        "goethite",
+        "alpha-FeOOH",
+        "nonrelativistic spin splitting",
+        "compensated ferrimagnetism",
+        "spin space group",
+        "Pbnm",
+        "Heisenberg exchange",
+        "Binder cumulant",
+        "Quantum ESPRESSO"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "Polar-Axis-Selected Tri-Modal Nonrelativistic Spin-Splitting Response and Effective Five-Shell Heisenberg Exchange in Bulk Goethite (alpha-FeOOH) (v1.0.0)",
+      "url": "https://zenodo.org/records/25798818"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "95ac2b8c31902838fa8f531b",
+      "context_id": "eeb8a6ccfb478a6af82852fa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "representation",
+        "representation learning"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.75,
+      "source": "arxiv",
+      "source_context_sha256": "d080347589b989f31c6389506eacdfd0d36d5a50d57c2f5a999db20b847f6208",
+      "source_published": "2026-12-29T17:44:33Z",
+      "source_updated": "2026-12-29T17:44:33Z",
+      "summary": "Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach combines two complementary mechanisms in a single objective: adversarial representation learning, in which auxiliary networks attempt to recover protected attributes from the encoder representation, and a fairness-aware supervised contrastive loss that discourages the encoder from clustering patients by demographic group. Crucially, we assign an independent adversarial weight to each protected attribute, allowing gender and ethnicity bias, which differ in difficulty and prevalence, to be mitigated at different strengths. On a controlled synthetic benchmark of 2,500 patients with injected demographic bias, the method reduces the equalized-odds gap for gender from 0.43 to 0.07 and for ethnicity (Hispanic vs. non-Hispanic) from 0.32 to 0.03, while the weighted F1 of length-of-stay prediction declines from 0.60 to 0.44. The independent-weight formulation recovers single-attribute, joint, and no-adversary configurations as special cases, and an explicit accuracy-fairness selection criterion identifies the preferred operating point.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
+      "url": "https://arxiv.org/abs/2612.47026v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "f1ab7e1770b9e25b295e86f1",
+      "context_id": "b5a3563ccd77415942554990",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "bidirectional"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7083,
+      "source": "arxiv",
+      "source_context_sha256": "897306741b3d35c5afff36eacbc25d8939090e11559628ae069f9503dabd1ef6",
+      "source_published": "2026-12-29T18:59:37Z",
+      "source_updated": "2026-12-29T18:59:37Z",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.",
+      "tags": [
+        "cs.LG",
         "cs.AI"
       ],
       "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree",
-      "url": "https://arxiv.org/abs/2612.46645v1"
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "https://arxiv.org/abs/2612.47187v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "a30707fbd3e52f0859fb36b5",
+      "context_id": "7044988a7e9cd32b3096067d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "bias",
+        "failure"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.4583,
+      "source": "zenodo",
+      "source_context_sha256": "b80da02b4b85342ad05215118dbcb30bfe7de751cc4f5188bf0d0b515753df21",
+      "source_published": "2026-03-17",
+      "source_updated": "",
+      "summary": "The pharmaceutical industry is currently experiencing a transition crisis that has been called the &ldquo;analog&rdquo; to digital biology transition. The traditional drug development process is plagued by a high failure rate and a clinical success rate of about 10- 12 per cent. Preclinical development expenses are usually morethan$2.5billion/newmolecularentity.ThetechnologiesofArtificial Intelligence (AI) and Machine Learning (ML) have become groundbreaking, which can reverse this trend and bring a chance to reduce the development time-frames and expenditures to a significant margin. This is a review article on the critical and high resolution integration of AI in the upstream of the drug discovery pipeline. The development of classical Quantitative Structure Activity Relationship (QSAR) models via the state of the art deep Graph Neural Networks(GNNs)uptostateoftheartTransformer basedmodels ofpharmacological targets identification is theorized on and selectivelyanalyzed.TherevolutionaryimpactofAlpha fold to the growth ofthe so-calleddruggablegenomeandapplications ofgenerativeAI(suchasDiffusionModelsandReinforcement Learning) to de novo molecular design are given special consideration. We also discuss the ease of the acceleration of virtual screening (VS) thanks to active learning schemes, which are performed with billions of chemical structures in chemical libraries. But lastly, we also openly address critical bottlenecks for widespread adoption (like bias of the data, model interpretability (Explainable AI) and the so-called hallucination of synthetically invalid structures) and outline the future of entirely autonomous and closed loop discovery laboratories.",
+      "tags": [
+        "ArtificialIntelligence, Machine Learning, DeepLearning,DrugDiscovery,VirtualScreening,TargetIdentifi"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "ARTIFICIAL INTELLIGENCE-BASED DRUG DISCOVERY, VIRTUAL SURGERY SOFTWARE AND MACHINE LEARNING INPHARMA COLOGICAL TARGETS DISCOVERY",
+      "url": "https://zenodo.org/records/25789675"
     },
     {
       "base_direction_id": "cognition_memory_reverse",
@@ -1128,44 +1133,6 @@
       "target_repository": "Hawkar-usls/Demi_Head",
       "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
       "url": "https://arxiv.org/abs/2612.46810v1"
-    },
-    {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "e3ebceca7bbd94585cbfc69b",
-      "context_id": "e6167ec6fdd2f610c76bcabf",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "representation",
-        "world model"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 14.7083,
-      "source": "arxiv",
-      "source_context_sha256": "e2353e376e58f7405e64091295a97e54eeb5b1279f6fd6c1471c98876a41a49d",
-      "source_published": "2026-12-29T01:03:57Z",
-      "source_updated": "2026-12-29T01:03:57Z",
-      "summary": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
-      "tags": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
-      "url": "https://arxiv.org/abs/2612.45727v1"
     },
     {
       "base_direction_id": "mirror_bidirectional_provenance",
@@ -1521,43 +1488,6 @@
       "url": "https://zenodo.org/records/25802080"
     },
     {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "f6c83f151e42a4186a673130",
-      "context_id": "7aedeb0b416ab786e1062b5d",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "provenance"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 13.0833,
-      "source": "arxiv",
-      "source_context_sha256": "6e7558334df4ea4b15d4a5f46e835759b7938a9e7c60cd4020d833860de04e82",
-      "source_published": "2026-12-29T16:43:44Z",
-      "source_updated": "2026-12-29T16:43:44Z",
-      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
-      "tags": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://arxiv.org/abs/2612.46914v1"
-    },
-    {
       "base_direction_id": "cognition_memory_reverse",
       "candidate_id": "edb7e5a39de78335b6c99abe",
       "context_id": "0e2acbe9ea5127579e2c1e84",
@@ -1672,44 +1602,6 @@
       "url": "https://arxiv.org/abs/2612.47147v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "f6c83f151e42a4186a673130",
-      "context_id": "fbb42c06719e229b716373ac",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "benchmark",
-        "control",
-        "memory",
-        "retrieval"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 11.2917,
-      "source": "arxiv",
-      "source_context_sha256": "29c5fabaee52162b2d21a663ca7773707475240cb723cd864d6955feadcc142d",
-      "source_published": "2026-12-29T16:43:44Z",
-      "source_updated": "2026-12-29T16:43:44Z",
-      "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
-      "tags": [
-        "cs.CR",
-        "cs.AI"
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://arxiv.org/abs/2612.46914v1"
-    },
-    {
       "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "bf4f0f82199f52bc4127efbd",
       "context_id": "dd9d9a6b9a9240501ad8f735",
@@ -1819,78 +1711,6 @@
       "url": "https://arxiv.org/abs/2612.46525v1"
     },
     {
-      "base_direction_id": "cognition_memory_reverse",
-      "candidate_id": "0f84ae6274b5f16896f78ede",
-      "context_id": "677772ce54f8fb92ed817c34",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "cognition_memory_reverse::CONTROL",
-      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
-      "source": "zenodo",
-      "source_context_sha256": "ff75035023e8ebc124e38c796a880f8878d5081dac09765d0f958ba7563cd87f",
-      "source_published": "2026-12-30",
-      "source_updated": "",
-      "summary": "The reported experiments comprise exploratory binary and multiclass CIC-IDS2017 baselines; the original five-seed CIC-IDS2017 repeated-sampling evaluation; a separately conducted common-11-class reconstruction; a separate TreeSHAP and sigmoid-calibration rerun; a chronological capture-day diagnostic; sampled UNSW-NB15 within-dataset analysis; binary CIC-to-UNSW transfer; feature-distribution and threshold-sensitivity diagnostics; and a transductive CORAL comparison. In the original five-seed report, class eligibility was assessed separately within each seed, so class coverage varied between runs. Random Forest achieved mean macro-F1 of 89.742% (SD 2.598 percentage points), compared with 85.742% (SD 3.437) for Extra Trees and 87.122% (SD 4.258) for validation-weighted soft voting. A separate common-11-class reconstruction produced different estimates and is explicitly reported as a distinct analysis, not pooled with the original report. The ensemble did not consistently outperform Random Forest. The capture-day diagnostic showed attack recall below 1% for both base learners at validation-selected thresholds. In sampled binary CIC-to-UNSW transfer, attack recall was weak. A five-seed reconstruction found no consistent CORAL benefit: mean macro-F1 decreased for Random Forest (59.55% to 50.66%) and changed only slightly for Extra Trees (46.75% to 47.57%). The SHAP/calibration rerun improved 15-bin expected calibration error and log loss, while slightly reducing accuracy and macro-F1. These results are protocol-specific and include independent reconstructions where original executable configurations were unavailable. They support a research-development prototype and a cautionary benchmark analysis, not robust cross-network generalisation, live-enterprise validation or deployment readiness.",
-      "tags": [
-        "Network intrusion detection; explainable artificial intelligence; ensemble learning; cybersecurity; "
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "An Intelligent Machine Learning-Based Framework for Cyber Threat Detection in Digital Business Ecosystems: An Explainable Network Intrusion-Detection Evaluation",
-      "url": "https://zenodo.org/records/25784498"
-    },
-    {
-      "base_direction_id": "mirror_bidirectional_provenance",
-      "candidate_id": "0f84ae6274b5f16896f78ede",
-      "context_id": "667bdeb974503282c166b0db",
-      "delivery_preview_only": true,
-      "delivery_preview_truncated": false,
-      "direction_id": "mirror_bidirectional_provenance::CONTROL",
-      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
-      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
-      "firewall": [
-        "ROUTED_NE_VERIFIED",
-        "INBOX_NE_EVIDENCE",
-        "PRIORITY_NE_TRUTH",
-        "MIRROR_LENS_NE_CONFIRMATION",
-        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
-      ],
-      "keyword_hits": [
-        "baseline",
-        "benchmark",
-        "calibration"
-      ],
-      "mirror_lens": "CONTROL",
-      "schema": "janus.beetle.repo_memory_item.v2",
-      "score": 10.1667,
-      "source": "zenodo",
-      "source_context_sha256": "36cd876ea1ae7e3369114d3c0b708939fec1f6b035cfb448a5f4992148e91157",
-      "source_published": "2026-12-30",
-      "source_updated": "",
-      "summary": "The reported experiments comprise exploratory binary and multiclass CIC-IDS2017 baselines; the original five-seed CIC-IDS2017 repeated-sampling evaluation; a separately conducted common-11-class reconstruction; a separate TreeSHAP and sigmoid-calibration rerun; a chronological capture-day diagnostic; sampled UNSW-NB15 within-dataset analysis; binary CIC-to-UNSW transfer; feature-distribution and threshold-sensitivity diagnostics; and a transductive CORAL comparison. In the original five-seed report, class eligibility was assessed separately within each seed, so class coverage varied between runs. Random Forest achieved mean macro-F1 of 89.742% (SD 2.598 percentage points), compared with 85.742% (SD 3.437) for Extra Trees and 87.122% (SD 4.258) for validation-weighted soft voting. A separate common-11-class reconstruction produced different estimates and is explicitly reported as a distinct analysis, not pooled with the original report. The ensemble did not consistently outperform Random Forest. The capture-day diagnostic showed attack recall below 1% for both base learners at validation-selected thresholds. In sampled binary CIC-to-UNSW transfer, attack recall was weak. A five-seed reconstruction found no consistent CORAL benefit: mean macro-F1 decreased for Random Forest (59.55% to 50.66%) and changed only slightly for Extra Trees (46.75% to 47.57%). The SHAP/calibration rerun improved 15-bin expected calibration error and log loss, while slightly reducing accuracy and macro-F1. These results are protocol-specific and include independent reconstructions where original executable configurations were unavailable. They support a research-development prototype and a cautionary benchmark analysis, not robust cross-network generalisation, live-enterprise validation or deployment readiness.",
-      "tags": [
-        "Network intrusion detection; explainable artificial intelligence; ensemble learning; cybersecurity; "
-      ],
-      "target_repository": "Hawkar-usls/Demi_Head",
-      "title": "An Intelligent Machine Learning-Based Framework for Cyber Threat Detection in Digital Business Ecosystems: An Explainable Network Intrusion-Detection Evaluation",
-      "url": "https://zenodo.org/records/25784498"
-    },
-    {
       "base_direction_id": "mirror_bidirectional_provenance",
       "candidate_id": "570bfe576468a79224c4ab47",
       "context_id": "f67fcda0d5a936de68e76e04",
@@ -1923,6 +1743,195 @@
       "target_repository": "Hawkar-usls/Demi_Head",
       "title": "MFMET II A2.2.2: Test protocol to measure absorption, adsorption, or some relevant aspects of biocompatibility in materials commonly used in microfluidic devices",
       "url": "https://zenodo.org/records/25799637"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "570bfe576468a79224c4ab47",
+      "context_id": "e3af025fb50816b1cf618bc1",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "e16ca776fc04cb79c1ef0a98e2db21f0242b2731c71b5c67471e6127bfde475e",
+      "source_published": "2026-08-26",
+      "source_updated": "",
+      "summary": "The test protocol aims to establish a reliable and reproducible methodology for the measurement of absorption, adsorption, and &nbsp; selected aspects of biocompatibility in materials commonly used in microfluidic devices, building on the state-of-the-art assessment performed in A2.2.1. The protocol is designed to ensure comparability across laboratories and materials while remaining adaptable to different microfluidic substrates and experimental conditions. This document is focusing on the methodology for the measurement of biocompatibility. &nbsp; devices. The evaluation of biocompatibility will use relevant readouts such as cell viability, adhesion, and proliferation to measure potential cytotoxic effects of a device. The protocol will allow users to specify the cell type but will also provide guidance on appropriate model cell lines suitable for microfluidic applications. Standardised cell culture conditions will be specified when possible and clear guidance will be given on how to specify and report any open parameters. &nbsp; After a defined incubation period, cell viability and proliferation will be assessed using established assays, and cell adhesion behaviour will be characterised through imaging or quantitative analysis. Cells will be exposed to the device under test in one of three ways: 1) direct culture, in which the cells are cultured directly on one of the surfaces of the device under test 2) indirect culture, in which the cells are cultured in a device downstream of the device under test &nbsp; or 3) extraction culture, in which media is run through the device in a protocol meant to mimic normal device operation, after which the media is added to a cell culture in a standard wells plate. These three test conditions are designed to broadly cover the needs of the device developers in the MPS domain. &nbsp; The direct culture test is designed for cell culture devices and can be parameterized to reproduce the exact cell culture that a given DUT was designed for. The indirect culture test is designed for peripheral devices like inline sensors and therefore only test the effect of soluble factors released by the DUT. Finally the extraction test is intended cell culture devices in which common assays for parameters like viability and proliferation are hard to specify (i.e. 3D culture devices) and can be parametrized to exactly reproduce the intended operational conditions, but moves the final assay to a more traditional 2D cell culture The test conditions, including temperature, flow rate, exposure time, and solution composition, will be controlled and documented to ensure reproducibility. Calibration procedures and reference materials will be incorporated wherever possible to enable traceability of the measurements. The protocol will also define data analysis methods, including uncertainty estimation and reporting formats, to facilitate comparison between different laboratories. The developed protocol will be experimentally tested on at least one device made from a substrate of a selected material from A2.4.1 to demonstrate feasibility and robustness. The results obtained will be used to refine the procedure, identify potential sources of variability, and optimise measurement parameters. The selected material will be fabricated or prepared in the form of one of the standardized microfluidic chips from the project. Prior to testing, all substrates will undergo a controlled cleaning and conditioning procedure to remove contaminants and ensure reproducible surface chemistry. Surface characterisation, including baseline wettability and roughness where applicable, will be documented to establish initial conditions. Finally, the protocol will be validated through intercomparison activities conducted in A4.3.4 and A4.4.2. Participating partners will apply the protocol to the same or comparable materials and report their results using the defined framework. The intercomparison will assess reproducibility, identify discrepanc",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "MFMET II A2.2.2: Test protocol to measure absorption, adsorption, or some relevant aspects of biocompatibility in materials commonly used in microfluidic devices",
+      "url": "https://zenodo.org/records/25799637"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "3c2d5389c1c80c7ecd131237",
+      "context_id": "6523e0d4c0f34d8a99b5b30d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "memory",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "739e57df9c8ed2b2189430a17197b273ad5b7f24f678246b1379b73e9f37cff9",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "This record holds the reproduction pack of the paper \"Temporal Leakage in Residential Photovoltaic Forecasting: A Rolling-Origin Benchmark With Persistence-Based Skill Scores\" by Ahmed BaniMustafa (Higher Colleges of Technology, Abu Dhabi, UAE). It contains the input data, the code, the stored predictions and result files, and the experiment protocols that are needed to reproduce the tables and figures of the paper. The raw SunDance archive of the cross-site benchmark has to be obtained from its source. &nbsp; Summary of the study: Machine-learning evaluations of minute-cadence residential photovoltaic generation that use random k-fold cross-validation often report coefficients of determination close to one. Such figures reflect temporal leakage: consecutive minutes of output are almost identical, and random folds place them on both sides of the split. This paper quantifies the effect on a public year-long residential dataset and provides a rolling-origin benchmark. Under the naive protocol, ten-fold random cross-validation of tree-based learners on one-minute data gives coefficients of determination up to 0.97, which one-minute persistence also attains. Under rolling-origin cross-validation with a held-out final block, a tuned gradient-boosted tree, a multilayer perceptron, a long short-term memory network, and a temporal convolutional network are compared at horizons of 5, 15, 30, and 60 minutes against persistence, smart persistence, and the optimal combination of climatology and persistence. Their skill over smart persistence is within two percentage points of zero at 5 minutes and lies between 7 and 11 percent at 60 minutes; over the combined reference it is at most about 6 percent at any horizon. Diebold-Mariano tests with Holm adjustment show that none of the six pairwise differences among the learners at 60 minutes is significant. At 30 minutes, smart persistence remains better than every learner under rain and overcast skies, and routing forecasts by sky regime does not significantly outperform the best single learner. Hourly replication on 45 SunDance sites yields positive skill over persistence at every site and shows that skill scores depend on the cadence of the persistence reference.",
+      "tags": [
+        "solar power forecasting",
+        "residential photovoltaic generation",
+        "temporal convolutional network",
+        "long short-term memory",
+        "rolling-origin evaluation",
+        "forecast verification"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "Data and Code for Temporal Leakage in Residential Photovoltaic Forecasting: A Rolling-Origin Benchmark With Persistence-Based Skill Scores",
+      "url": "https://zenodo.org/records/25812267"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "0fa98d89128c4c2e7f128509",
+      "context_id": "4f45859ce8d6984332dbec39",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "mirror"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.9167,
+      "source": "zenodo",
+      "source_context_sha256": "35c6bee18bee46c312c4ef65dd6fb5103d71681247163a12899e0ff2792c5c65",
+      "source_published": "2026-12-30",
+      "source_updated": "",
+      "summary": "The MOSAIC 54xx series contains 432 Astrometry.net FITS indices for finding an initial world coordinate system from astronomical images. The input is the Gaia DR4 gaia_source catalogue at J2017.5. Each of the 48 ZIP64 archives covers one HEALPix region at NSIDE 2 in Astrometry.net XY order and contains nine quad diameter ranges spanning 1 to 22 arcminutes. For a known pointing, download the tile covering the field centre and any adjacent tiles that overlap the field or the pointing uncertainty. The build used 2,000,033,276 rows and indexed patterns of four stars ranked by Gaia G magnitude. All 432 individual indices solved their catalogue-derived fields within the stated tolerances. This measures internal consistency. In 13 challenging archival tests with fixed pointing and scale constraints, DR4 solved two fields and DR3 solved four. Four DR4 trials and three DR3 trials hit the wall time limit. Extending the DECam search beyond the default 200 detections yielded a DR4 solution in a separate diagnostic. Both sets solved a separate Suprime-Cam control. The DR4 solution differed from the archive WCS by a median of 0.0636 arcsec. These tests establish neither improved precision over DR3 nor a blind all-sky solve rate. For precise astrometry, propagate the reference catalogue to the observation epoch and refit the plate. Derived from ESA Gaia DR4 (doi:10.57780/esa-da4c46f), processed by the Gaia Data Processing and Analysis Consortium (DPAC), with access via ESA and the Flatiron Institute mirror. Funding for DPAC comes from national institutions participating in the Gaia Multilateral Agreement. Credit ESA/Gaia/DPAC. The derived Gaia data are provided under CC BY-NC 3.0 IGO. The methodology, checksums and validation report accompany the archives. See the source code and methods for version 1.0 , commit a65c1ec47efd75c642a82dcd4679390f36fae4dc , and the benchmark results . The archive includes the exact tagged build and test programs and a reconstruction of two earlier wrappers used before the storage change. The original camera source lists remain private. Please cite the Gaia DR4 catalogue and Lang et al. (2010) .",
+      "tags": [
+        "Gaia DR4",
+        "Astrometry.net",
+        "astrometry",
+        "plate solving",
+        "MOSAIC"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "Gaia DR4 Astrometry.net indices for MOSAIC and small-field imaging (54xx)",
+      "url": "https://zenodo.org/records/25656947"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "7de359c0106d5972593fa1e5",
+      "context_id": "d8cdfcefd6518390c8f3ff34",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "inverse problem"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "4970dabaaa4d3284c096802b66345668d6e5f8d03430d6a6f8c9292a7b7cfae1",
+      "source_published": "2026-12-29T12:36:41Z",
+      "source_updated": "2026-12-29T12:36:41Z",
+      "summary": "Aesthetic procedure previews and portrait retouching call for edits, such as narrowing the nose or advancing the chin, that move a facial contour by only a few pixels. Classical warps follow the prescribed displacement but blur stretched texture; generative editors synthesise detail but may miss the target contour, and warp-then-refine methods decide per region, not per spatial scale, where the warped source can be trusted. We introduce OGFlow, a training-free method that casts facial geometry editing as an inverse problem under a prescribed deformation: each visible source pixel constrains the average colour over its deformed footprint in the edited image. The frequency responses of these footprints indicate how strongly the source constrains each spatial scale at each location; a stretched region, for example, may retain broad shading, but not individual pores. This estimate guides both sampling with a frozen flow-matching model and per-band blending of warped and generated detail. Against the best baseline on each metric, OGFlow reduces contour error by 62% and LPIPS within the edited region by 65%, and is preferred in 78% of user-study comparisons.",
+      "tags": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing",
+      "url": "https://arxiv.org/abs/2612.46507v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "df6232fb2d05d09ec2a760dd",
+      "context_id": "412e25f8faa274d41ca0915b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "inverse problem"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9583,
+      "source": "arxiv",
+      "source_context_sha256": "5ee9135378ec78a1732aa52a5edd45cc007fd592b344a4ef2a3267fdb2d20af3",
+      "source_published": "2026-12-29T18:15:56Z",
+      "source_updated": "2026-12-29T18:15:56Z",
+      "summary": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem that is commonly addressed using regularization. Motivated by advances in denoiser-driven regularization, we propose using a trained denoiser to exploit spatiotemporal correlations in tissue impulse responses. The denoiser is trained independently of the AIF-based forward model, and its residual defines the gradient of a smooth, strongly convex regularizer. We incorporate this regularizer into a model-based reconstruction framework and enforce nonnegativity of tissue responses. The resulting variational problem has a unique minimizer, which can be recovered using projected gradient descent with guaranteed linear convergence. We evaluate the method on held-out synthetic perfusion data generated from bi-exponential and pharmacokinetic models. In the nominal-AIF comparison against the reconstruction baselines, our method achieves the lowest CBF, CBV, MTT, and tissue-response NRMSE errors for both response families. Unlike the end-to-end-trained baseline, it maintains reconstruction accuracy across varying AIFs without retraining or parameter retuning.",
+      "tags": [
+        "cs.CV",
+        "eess.IV",
+        "eess.SP",
+        "math.OC"
+      ],
+      "target_repository": "Hawkar-usls/Demi_Head",
+      "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+      "url": "https://arxiv.org/abs/2612.47095v1"
     }
   ],
   "schema": "janus.beetle.repo_memory_batch.v1",
