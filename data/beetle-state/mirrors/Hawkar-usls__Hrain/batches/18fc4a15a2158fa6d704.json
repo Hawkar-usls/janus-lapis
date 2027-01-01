@@ -1,0 +1,1791 @@
+{
+  "batch_id": "18fc4a15a2158fa6d704",
+  "claim_ceiling": "DISCOVERY_MEMORY_ONLY__TARGET_REPO_MUST_VERIFY_INDEPENDENTLY",
+  "fragment_count": 1,
+  "fragment_index": 1,
+  "items": [
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "792ec1986a590c1c99c8df64",
+      "context_id": "bb94f2b5db9880b64ad89f8c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "incremental",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "89b41dd49d53f29ccb898911ab0c6fa71e539b37b2cd699fbfbea96a3c7c97fa",
+      "source_published": "2026-12-30T09:56:58Z",
+      "source_updated": "2026-12-30T09:56:58Z",
+      "summary": "Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) how to reliably obtain sufficient evidence from memory. To address these challenges, we introduce Lightweight Graph Memory (LGMem), a memory framework that combines efficient memory construction with reflection-guided iterative retrieval. During construction, LGMem uses lightweight entity and keyword extraction to incrementally connect original sentences through shared anchors, building graph memory that retains raw dialogue evidence without calls to large language models (LLMs). At query time, LGMem uses local graph propagation to retrieve candidate evidence across sessions and stateful reflection to identify evidence gaps and iteratively refine queries to gather missing evidence. Experiments across multiple benchmarks show consistent QA gains over strong baselines. With GPT-5.6-Luna, LGMem improves QA accuracy on LongMemEval-S by 2.5% relative to the strongest baseline while reducing generative token consumption for memory construction and access by 97.95%. On BEAM, LGMem significantly outperforms the strongest baselines across dialogue histories ranging from 100K to 1M tokens, achieving relative QA score improvements of 8.4%--13.3% and token reductions of 28.2%--84.5%, demonstrating a favorable trade-off between QA performance and token cost.",
+      "tags": [
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+      "url": "https://arxiv.org/abs/2612.48131v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "80c233e5dbf46ed6f2c0350e",
+      "context_id": "9ddf2471c10ab5c59eaf4260",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "incremental",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "e247f0748f7b00353a2d433345523ffaef6e930403c6b46071fd55e1b0ecd85e",
+      "source_published": "2026-12-30T14:53:54Z",
+      "source_updated": "2026-12-30T14:53:54Z",
+      "summary": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We observe that recurrent state energy concentrates in a few singular directions that evolve during decoding, and that singular values alone do not fully capture their importance for future outputs. We propose MambaMolt, which exploits scalar decay and rank-one writes to update low-rank factors through incremental SVD without dense reconstruction. Readout-Weighted Truncation (RWT) incorporates future readout importance when enabled by model-level calibration, while Head-Wise Rank Calibration (HRC) allocates ranks according to head sensitivity. We combine numerical stabilization with mixed-precision factor storage and implement readout-first kernel fusion to reduce decoding overhead. With HRC at mean rank 4 for Mamba-2 hybrids and 8 for Qwen3.5, MambaMolt requires 1.3-2.0 effective bits per state element across four hybrids. On three hybrids, 64K retrieval and four-task average reasoning accuracy remain within 0.25 and 2.0 percentage points of FP32-state Dense, respectively. At mean rank 4, MambaMolt achieves up to 1.62x matched-batch decoding speedup on Nemotron Nano 9B v2 and 2.59x peak throughput on Nemotron 3 Super 120B (efficiency only), both over FP16-state Dense. Code: https://github.com/artvill040807-ux/MambaMolt_Code",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+      "url": "https://arxiv.org/abs/2612.48579v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b7051bfe6a43016e2bca735b",
+      "context_id": "cb5bf460d4d90192c04cdb7a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "index",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.8333,
+      "source": "arxiv",
+      "source_context_sha256": "fe091ce53edf39a60f0a38831b936fdc07287d1ee3512954fab7165519a6f6c7",
+      "source_published": "2026-12-30T16:20:24Z",
+      "source_updated": "2026-12-30T16:20:24Z",
+      "summary": "Language models keep their weights fixed after pretraining and cannot absorb new documents on their own. Continued fine-tuning and weight editing risk overwriting earlier skills and leave traces after deletion, and standard retrieval systems store readable text beside large dense indexes and external rerankers. Here we separate query routing and native reranking from payload storage to test how much performance comes from neural weights and how much comes from the surrounding index. Simeron Recall pairs Haar-rotated spherical codes, keyed lexical Bloom filters and frozen-model reranking with two interchangeable stores, an authenticated compressed vault and a phase-locked binary weight bank. Within linear weight superposition, Bussgang sign quantization lets wider binary weights outperform higher-precision banks at every fixed byte budget. Evaluated on SQuAD, Wikipedia, six official BEIR benchmarks, long-context retrieval and a million stored facts, the two backends expose a sharp storage boundary. Replacing the binary bank with the compressed vault preserves retrieval and question-answering accuracy in a much smaller file, while outperforming weighted SQLite full-text stores on four open embedders in both accuracy and same-CPU server latency with zero plaintext leaks. Prompt-bucketed reranking runs faster than gigabyte cross-encoders on compiled GPUs, though generic relevance prompts hurt counter-argument retrieval on ArguAna. Default bucketed writes and CPU scans remain slower than unencrypted single-row updates and larger graph indexes, and reranking dips slightly on an older seven-billion model.",
+      "tags": [
+        "cs.LG",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
+      "url": "https://arxiv.org/abs/2612.48768v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "4f8ea1abe7aef50b445b7f58",
+      "context_id": "00eeba0855587611d91e8d27",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "incremental",
+        "memory"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "arxiv",
+      "source_context_sha256": "b4ef657ecccba32e89c9124bc0a07699f080615cb83a914a9193e3962e77c32f",
+      "source_published": "2026-12-30T19:05:49Z",
+      "source_updated": "2026-12-30T19:05:49Z",
+      "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+      "tags": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "2a835458a15d56054db83951",
+      "context_id": "edd53674966c915053286b51",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "b7d04cd442f733ffa47b92cca22408f5c632f4ec05faf0c7f62ed511131e4c29",
+      "source_published": "2026-12-30T15:23:28Z",
+      "source_updated": "2026-12-30T15:23:28Z",
+      "summary": "Test-time training (TTT) models store information from long contexts by updating fast weights during inference. Common implementations process every chunk at full depth, even when much of the context repeats. We introduce AdaWrite, a parameter-efficient method that reduces the cost of context processing, or prefill. AdaWrite learns how many layers of a frozen TTT backbone to run for each updating chunk. An early exit skips deeper layers and leaves their fast states unchanged. We first train intermediate readouts, then train the router with a detached full-depth teacher and a penalty on computation. On LaCT, AdaWrite achieves its largest measured prefill speedup on S-NIAH-1, a retrieval task with repetitive filler. Retrieval accuracy improves beyond the training context length but falls on shorter inputs. The router concentrates deep writes near the needle without supervision on its location. Replaying the learned writes at full depth preserves nearly all of the mean retrieval gain. On other retrieval tasks and natural text, the router uses more layers and achieves quality close to the full-depth baseline. Experiments on TTT-E2E show modest computational savings with a different memory update rule.",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "AdaWrite: Adaptive Write Depth Routing for Test-Time Training",
+      "url": "https://arxiv.org/abs/2612.48634v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "5d616de55846364afdeeefba",
+      "context_id": "dbb965e78f6debde5a6f7ef3",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "5ff571855ee8bbb71adf9c293018de193ea6447f9a6d340a0b3b8aeb3d2d3f4e",
+      "source_published": "2026-12-30T13:48:59Z",
+      "source_updated": "2026-12-30T13:48:59Z",
+      "summary": "Edge agent workbenches and local-first knowledge tools must route user requests across dynamic workflow menus, guard out-of-distribution (OOD) inputs, and support hybrid document recall under tight CPU latency and memory budgets. Single-pass causal-LM routers (e.g., an 800M Q5_K_M model, 568.3 MiB) incur 2.3 s median CPU latency due to O(K) cross-encoding, while loading an unpruned 250k-token multilingual tokenizer alone consumes 278.3 MiB RSS. We present SphereRoute-Nano, a CPU-native bilingual (EN+ZH) hypersphere router built from a vocabulary-pruned multilingual-e5-small backbone (100,213 kept tokens), five core Q8_0 ProtoMoE residual heads plus an optional financial head (62.64 MiB Pure-Neural / 63.53 MiB full Q8_0; 54.48 MiB Q4 ONNX bundle with heads.onnx), and a cosine MenuFamiliarityGate (theta_fam=0.99). Across 24,245 items in 10 suites plus 600 OOD items, Pure-Neural Q8_0 Nano reaches 80.50% micro / 64.43% macro (81.89%/69.86% with +Sym+FPB) and 70.33% OOD accuracy versus 82.38-82.82% micro for 17x-larger same-data BF16 baselines. In controlled host-CPU telemetry, vocabulary pruning cuts tokenizer RSS by 73.8% (+251.5 to +65.9 MiB) and cold-start time by 3.47x, running the full Q4 router in 183.5 MiB RSS with near-constant latency over K=2..255 (27.04-27.09 ms P50) and 95.3 QPS across 8 client threads (12.23-39.03 ms single-stream P50). Reusing the same 29.95 MiB Q4 backbone in a SAG-inspired BM25+RRF (k=60) recipe improves nDCG@10 over BM25 on BEIR SciFact (0.6644 to 0.6820, p=0.125 n.s.), BEIR NFCorpus (0.3108 to 0.3286, p=0.0074), and C-MTEB MMarco-ZH (0.7586 to 0.8886 dense / 0.8457 RRF, p=0.0001) with bit-exact heads.onnx OOD passthrough (max diff 0.0) and 0.7630 AUROC on 600-query SciFact leave-gold-out abstention.",
+      "tags": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+      "url": "https://arxiv.org/abs/2612.48467v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "2710e5654fa52375416b4c99",
+      "context_id": "5c495335ae67e8cbe6f8ecfa",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "74f1eb70276526f940fb9a750c069f2e41ad65d1b947b3ae0ba7622cda16cc25",
+      "source_published": "2026-12-29T17:33:15Z",
+      "source_updated": "2026-12-30T07:38:38Z",
+      "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-dose tests provide complementary measurement validation. SafePrompt reduces Gen2 residue, while memory screening also changes later exposure. Evaluations integrating the structured-memory system A-MEM, the memory defense A-MemGuard, and the content-updating memory system Mem0 show positive average propagation contrasts across the tested configurations, extending the diagnostic to practical memory-management and defense mechanisms. These diagnostics measure source-related written state separately from behavior; they do not isolate risky spans or establish future harm.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "url": "https://arxiv.org/abs/2612.47006v2"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "b714ac17e5c1257880533937",
+      "context_id": "00d10ddce5aad5f6e1758a4e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "36df04fe936d7c7122e42e203a188a12633a563a86d8b3357943ee09dd3b24cd",
+      "source_published": "2026-12-30T09:53:47Z",
+      "source_updated": "2026-12-30T09:53:47Z",
+      "summary": "Long-term human behavior understanding is essential for healthcare and smart homes. Millimeter-wave (mmWave) language models (mmWave LMs) enable privacy-preserving human understanding, but only over a few seconds. We present mmHarness, a harness that enables small LLM agents to reason about human behavior over hours of mmWave radar data. Our key insight is that an hour-scale question decomposes into second-scale perception and exact computation over time. mmHarness moves this computation out of the LLM: a layered memory organizes what the mmWave LM perceives in short windows, and grounded tools compute answers from it and look again when needed, leaving the agent LLM only to plan. For privacy, the agent LLM must be small enough to run at home so that no data leaves it, but small models plan poorly out of the box; we therefore distill the planning policy of a large LLM into agent LLMs of 2B, 4B, and 9B parameters. We also build mmHourQA, the first benchmark for hour-scale mmWave reasoning, with 110 sequences from 19 subjects. Across model sizes, mmHarness outperforms long-context prompting, retrieval-augmented generation, and a generic agent by 21-37 points in single-turn accuracy, and even the 2B agent matches a cloud LLM that reads the full record. A real 24-hour recording shows its potential for continuous monitoring.",
+      "tags": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+      "url": "https://arxiv.org/abs/2612.48125v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "f97c1fbd7f0286fdbe056fe9",
+      "context_id": "a60ae56bc9762263ac33cb1f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "provenance"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.6667,
+      "source": "arxiv",
+      "source_context_sha256": "53207c8b70ab077add7f223549116eef24b72b9dafae052f96cc4bb70e9099df",
+      "source_published": "2026-12-30T09:01:58Z",
+      "source_updated": "2026-12-30T09:01:58Z",
+      "summary": "The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs into strategy formulation, financial computation and execution give rise to risks distinct from those inherent in financial markets. In this paper we propose Vibe-Trading GAOS, a dual-engine architecture that separates probabilistic reasoning from deterministic financial computation and execution through explicit privilege boundaries. The probabilistic reasoning engine translates investment intentions into structured strategy specifications, subject to verification and investor confirmation. The deterministic computation engine conducts quantitative research through controlled interactions with the financial data and computational tools of the agent, linking research outputs to their computational provenance. The framework integrates factor refinement, modular strategy construction and persistent research memory with multidimensional strategy evaluation to examine financial viability under varying market conditions and investment scales. The architecture further incorporates investor review and shadow testing to assess the readiness of strategies for trading, with live execution subject to explicit investor authorisation and applicable risk limits. Experimental results show that all nine end-to-end trials produced research outputs, with seven meeting the scored criteria. Behavioural verification detected all eight financial-logic errors missed by static checks, while all 23 computational-boundary tests passed and deterministic replay reproduced the eight output families across the selected strategies. The source code is available at https://github.com/openGildata/Vibe-Trading-GAOS",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+      "url": "https://arxiv.org/abs/2612.48039v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "1f3502abf911c765615a679c",
+      "context_id": "a3188b1ca28961ff78f56ac6",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "continual",
+        "memory"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "054c5cf9d00ee96e83ccf014648f14881acb962589cd6a3203b828a122fd7ff6",
+      "source_published": "2026-12-30T17:30:08Z",
+      "source_updated": "2026-12-30T17:30:08Z",
+      "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all B+1 potential removals. After a conversation trajectory ends, one-step hindsight judges each removal by how many future tasks the remaining memory can still support, yielding pairwise supervision while keeping inference causal. Across LoCoMo, PersonaMem-v2, and PerLTQA, the best fixed heuristic changes with the stream, and no fixed rule is reliable across all three. Trained jointly, SAVOR closes 37.8%, 39.3%, and 59.4% of the random-to-oracle gap on test trajectories, respectively, outperforming the best heuristic by 19.3, 1.6, and 23.2 points and the best Gemini rater by 14.1, 2.9, and 79.6 points. SAVOR gatekeeps when most arrivals are noise and curates when nearly every memory is evidence, while deciding in 8-12 ms on CPU.",
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "url": "https://arxiv.org/abs/2612.48925v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "f5e0ea731c2d939163c535b2",
+      "context_id": "2f16245fdf802bd8541e9b2a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "continual",
+        "memory"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.625,
+      "source": "arxiv",
+      "source_context_sha256": "10b6295c88c6e43a92243a43d5e60a727f01aa696de6ff7950fcc83427b1bc4c",
+      "source_published": "2026-12-30T09:14:59Z",
+      "source_updated": "2026-12-30T09:14:59Z",
+      "summary": "Orthogonal continual learning protects prior tasks by keeping new weight updates orthogonal to a protected activation subspace. That guarantee holds before rounding, yet breaks on deployed hardware: on production bf16 and FP8 grids, typical continual updates are tens to hundreds of times smaller than one unit in the last place (ULP). Folding sub-ULP updates onto the base weight grid forces a two-sided precision trap: we prove this tradeoff for coarse rounding rules and confirm it across 858 linear layers from four open-weight language models and on AdamW LoRA updates. Nearest rounding zeroes updates with magnitude below half a grid step at a rate set by a parameter-free curve, whereas unbiased stochastic rounding (SR) preserves the expected update only by jumping to adjacent grid points and injecting variance into the protected subspace. Block-correlated rounding across independent full-rank blocks still leaks error into the protected subspace whenever the block width is at most the subspace rank. Evaluating with fp32 activations removes bf16 activation noise: over 100 synthetic steps, FP8 master exports inflate output Kullback-Leibler (KL) divergence to 9.7-12.4x the unfolded fp32 baseline under SR and up to 15.7x under error feedback or dithering. To escape base-grid folding, we freeze quantized base weights, keep updates in an unfolded fp32 bank of fixed rank, and consolidate tasks via low-rank QR singular value decomposition (QR-SVD). At rank 16, this bank holds protected-subspace leakage near $10^{-15}$, adds ~1.2% serving memory over adapted bf16 linear weights, and preserves continual plasticity (https://github.com/i-svoboda/precision-trap).",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "The Precision Trap in Continual Low-Precision Adaptation",
+      "url": "https://arxiv.org/abs/2612.48059v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "fbd3e06ab69ae11d6aadef1d",
+      "context_id": "86cd133077ca7747de76d6cd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::FORWARD",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [FORWARD]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "index",
+        "retrieval"
+      ],
+      "mirror_lens": "FORWARD",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.5833,
+      "source": "arxiv",
+      "source_context_sha256": "1e9977e94e4577bf836085722dd914526f235ff47407407a27d9af77896e0b8c",
+      "source_published": "2026-12-30T14:57:04Z",
+      "source_updated": "2026-12-30T14:57:04Z",
+      "summary": "Frontier models such as GPT-6 Astra and Claude Opus 5.6 have shown strong robotics capabilities, controlling real robots directly without robot-specific training. While they already perform well on simple tasks, recent work shows that on more complex tasks they benefit from in-context learning with demonstrations of the same task, collected beforehand on the same robot in the same scene. In this paper, we show that robots can instead benefit from experience retrieved from internet-scale robot data, an approach we call Robot RAG. Specifically, we build RoboDB, a database that cleans and indexes robot episodes from more than 11K datasets on Hugging Face. At execution time, a robot-use agent (RUA) queries RoboDB with its task instruction and a photo of its scene, and selects the useful ones among the retrieved episodes, which were recorded on other robots. It then reasons about how this experience carries over to its own scene before it acts. On several real-world tasks with an SO-101 arm, demonstrations retrieved from the internet significantly improve task success, from 47% to 67%, and raise the mean progress score from 70 to 84.",
+      "tags": [
+        "cs.RO",
+        "cs.IR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
+      "url": "https://arxiv.org/abs/2612.48582v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "bb484dae039785166466cbcf",
+      "context_id": "f5f9e4b348ffd2440e686a2f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem",
+        "inversion",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 17.875,
+      "source": "arxiv",
+      "source_context_sha256": "76381ce0c2cd98fdbe0aca278b942a5b07fbd6290e0e5a8a77eafe72a46e5b11",
+      "source_published": "2026-12-30T16:17:55Z",
+      "source_updated": "2026-12-30T16:17:55Z",
+      "summary": "We systematically investigate the light vector meson nonet using the inverse problem approach to QCD sum rules. With an additional subtraction in the deep Euclidean region, we establish a dispersion relation between the subtracted spectral density and the operator product expansion. The spectral density is reconstructed in a Laguerre basis through matrix inversion, subject to the positivity of the full spectrum. By simultaneously reproducing the measured masses of the $ρ$, $ω$, $φ$, and $K^*(892)$ mesons, we constrain the strange-quark and four-quark condensates. The magnitude of the strange-quark condensate is found to be $85\\%$--$100\\%$ of that of the light-quark condensate. The deviations of the four-quark condensates from vacuum saturation exhibit a systematic hierarchy, increasing with the strange-quark content. We predict the decay constants to be $f_ρ= 200.9 \\pm 0$, $f_ω= 205.4 \\pm 0.1$, $f_φ= 260.0 \\pm 1.5$, and $f_{K^*} = 231.4 \\pm 2.4$~MeV, where the quoted variations reflect the spread among the accepted solutions. Comparisons with lattice QCD calculations and experimental determinations provide an independent test of the reconstructed spectra. Our results demonstrate the applicability of the inverse problem approach to multiple hadronic channels and provide constraints on strange-quark condensates beyond the light-quark sector.",
+      "tags": [
+        "hep-ph",
+        "hep-ex",
+        "hep-lat"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Toward Hadron Bootstrap: Dispersive Inverse Reconstruction of the Light Vector-Meson Nonet",
+      "url": "https://arxiv.org/abs/2612.48765v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e16537349b472dfc4b6999f6",
+      "context_id": "81806fdc2b0c87bdc64968f7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.2083,
+      "source": "arxiv",
+      "source_context_sha256": "d48fb891541e3c2915bbf547c20761e1774a12110fc392d9d3febed15f616e22",
+      "source_published": "2026-12-30T15:09:38Z",
+      "source_updated": "2026-12-30T15:09:38Z",
+      "summary": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+      "url": "https://arxiv.org/abs/2612.48606v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "82c53aedc22b766e7b334e82",
+      "context_id": "66c1c6c52ea465f9435d7c03",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem",
+        "symmetry"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.25,
+      "source": "arxiv",
+      "source_context_sha256": "993871acbcc8bc487645484883023df458c1bdcfa3203957ddae873f7af8022c",
+      "source_published": "2026-12-30T21:56:59Z",
+      "source_updated": "2026-12-30T21:56:59Z",
+      "summary": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM). Yet the nature of dark matter, the origin of neutrino masses and the matter--antimatter asymmetry of the Universe remain unexplained. This contribution reviews the experimental and theoretical motivations for physics beyond the SM, the collider phenomenology of representative models and the strategies employed in the search for new particles and interactions. We discuss the limits and anomalies from the LHC Run~2 searches, what they imply for these models, and the discovery potential of the High-Luminosity LHC and future hadron, electron--positron and muon colliders. Particular attention is paid to the inverse problem of identifying the underlying theory from experimental data. Since quite different theories can give rise to very similar signatures, a signal in a single channel is not sufficient to identify its origin. We present a strategy for decoding the underlying theory, in which the correlated predictions of competing models in different channels are confronted with collider data, precision measurements, astrophysics and cosmology. The strategy combines a common database of models and signatures with the recasting of experimental searches, global likelihoods and machine learning.",
+      "tags": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Collider Searches for Physics Beyond the Standard Model",
+      "url": "https://arxiv.org/abs/2612.49394v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "769e462705345b82c0610b20",
+      "context_id": "2ae111942353bf30238a43a2",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion",
+        "reciprocal"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.0833,
+      "source": "zenodo",
+      "source_context_sha256": "c8eeafbd013088fb3f9d530dc96347b1b5e8a0ba800ccbe114978e6850138411",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "We construct strictly increasing real polynomials of degree d=2m^2+3 for which continuation of the real inverse along every regular upper semicircle centred at zero with radius between one and two has cost at least a constant times √ d. The cost integrates the reciprocal of the Taylor radius of the continued inverse, with the radius capped at 1/16. The infimum over the regular semicircles has order √ d, and every real polynomial of degree d with positive derivative on the real line has a regular semicircle of cost O(√ d). For the same polynomial a simple upper arc in the half-annulus, joining two antipodal real levels, has cost O(log d). The construction specifies the critical values and the pairs of inverse sheets joined at them.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "A semicircle lower bound for polynomial inversion",
+      "url": "https://zenodo.org/records/25838953"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "93968fad1aa17229c2600d5c",
+      "context_id": "bd351fe1cce1378a9186ddc8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "provenance",
+        "reconstruction"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 9.0,
+      "source": "zenodo",
+      "source_context_sha256": "b21de348e8b883cfc20fbcdb31886af68034309c20a60e7b0294f14415dddfb6",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This dataset provides the supplementary data and computational materials supporting the critical review &ldquo;Structural Origins of Photochemical Reactivity in PCN-Type Metal&ndash;Organic Frameworks: Local Coordination, Excited-State Dynamics and Product Selectivity.&rdquo; The archive contains literature-derived numerical records, source and citation registers, quantitative comparisons, sensitivity analyses, and Python scripts for reproducing the calculations presented in the review. The materials support the analysis of local coordination environments, structural disorder, excited-state dynamics, electrochemical energetics, and photochemical product selectivity in PCN-type metal&ndash;organic frameworks. Specific components include the reconstruction of electrochemical scenarios, sensitivity analyses of graphical readings and charge-balance estimates, comparisons of hydrogen evolution and carbon dioxide reduction rates, and analyses of oxygen sensitivity and emission lifetimes. Additional registers document the relationship between structural and spectroscopic evidence and the chemical outcomes discussed in the article. The README and methods documentation describe the file organization, calculation procedures, assumptions, and limitations. The scripts use standard Python libraries and can be run locally without internet access. All experimental measurements originate from the cited publications. This review generated no new experimental measurements. The supplementary materials contain derived analyses and documentation prepared for the review. Original source publications retain their respective copyrights and licensing terms. This updated dataset accompanies manuscript version 321. It includes revised citation records, source data, reproducible calculations, sensitivity analyses, figure provenance and an expanded analysis of the assumptions underlying Re-site accessibility. It supersedes the previous dataset version.",
+      "tags": [
+        "Metal–organic frameworks",
+        "Porous coordination networks",
+        "PCN-type frameworks",
+        "Local coordination",
+        "Structural disorder",
+        "Excited-state dynamics",
+        "Photocatalysis",
+        "Product selectivity",
+        "Electrochemical energetics",
+        "Reproducible research"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Supplementary Data for Structural Origins of Photochemical Reactivity in PCN-Type Metal–Organic Frameworks: Local Coordination, Excited-State Dynamics and Product Selectivity",
+      "url": "https://zenodo.org/records/25838963"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "0ce99b6e23b2ec21923049b5",
+      "context_id": "a25732a90ef359df0ec2eb19",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "zenodo",
+      "source_context_sha256": "9f20d6f66af69a2f1dd266224e956d029f75aee45179515cbfea6a0dafd5baef",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This preprint introduces LPI-MoE, an experimental computational architecture combining sparse mixture-of-experts inference, recursive hierarchical routing, dynamic expert selection, damped residual correction and adaptive recurrent computation. The implemented numerical model contains 10,000 quantized local experts, with only 100 experts activated per inference pass, achieving 99% activation sparsity within 40,048 bytes of stored model parameters. Experimental evaluation demonstrates exact hierarchical expert selection, a 4.26&times; inference speedup over the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent inference loops. A specialized grid router nevertheless achieves lower latency. On a separate benchmark of 3,000 numerical inverse problems, adaptive stopping reduces average model evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at the specified residual threshold of 0.005. Fixed-depth inference achieves lower RMSE. The study further investigates hierarchical SSD&ndash;RAM&ndash;VRAM expert residency, parameter reuse, virtual expert representations and verification-aware inference economics. The results establish a numerical proof of concept rather than demonstrated frontier language-model performance. Projected API cost reductions remain conditional and require further experimental validation. The accompanying reproducibility package includes model binaries, Python and C++ implementations, raw benchmark results and LaTeX manuscript source. This research is a preprint, has not undergone peer review or independent replication, and discloses AI assistance.",
+      "tags": [
+        "LPI-MoE, Mixture of Experts, Sparse Inference, Recurrent Inference, Hierarchical Routing, Branch and"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+      "url": "https://zenodo.org/records/25830210"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "ae4d11d5a2df03bb305dd12c",
+      "context_id": "5fda48dcc688f558266f8d21",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "arxiv",
+      "source_context_sha256": "309f5fc350890638ee10acde4364681983dacd259b303eb2b606530b4a692762",
+      "source_published": "2026-12-30T21:20:41Z",
+      "source_updated": "2026-12-30T21:20:41Z",
+      "summary": "We consider Jacobi's problem of a particle moving freely on the surface of a triaxial ellipsoid. The direct problem is to determine the coordinates and velocity vector of the particle given its initial position, direction of motion, and the length of the arc travelled. The inverse problem is to find a shortest geodesic between two given points. For regular geodesics, we derive an explicit formula for the reduced length in terms of Riemann theta functions. The formula remains valid at points of tangency with the caustic, where the integrals in von Braunmuhl's formula diverge, and beyond them. For two distinct points, neither of which lies in a coordinate plane, we reduce the inverse problem to finding the unique zero of a strictly monotone function of one variable. We propose an algorithm that finds this zero without solving the direct problem. For both families of regular geodesics, we determine from the initial data all the constants in the classical solution expressed in real theta series, including the initial phase and the signs of the prefactors. We establish when to apply Poisson summation as a single pair of adjacent branch points coalesces. We prove that, with this choice of series, the number of terms required to compute each coordinate to a prescribed absolute accuracy remains bounded uniformly in the phase. For arcs of arbitrary length, we derive an explicit bound on the position error after a single correction step. The bound is cubic in the residual. We correct previously published formulas for the coordinates and arc length of geodesics passing through umbilic points. We compare the proposed algorithms with existing methods, including those implemented in the GeographicLib library. Numerical experiments demonstrate the advantages of the proposed algorithms in terms of accuracy and computational speed.",
+      "tags": [
+        "math.DG",
+        "math.NA"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Computing Geodesics on a Triaxial Ellipsoid. The Direct and Inverse Problems",
+      "url": "https://arxiv.org/abs/2612.49364v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "58158e4005d5dd7358ab55d3",
+      "context_id": "1297a2704a3db5feb85a4319",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "arxiv",
+      "source_context_sha256": "de1ceeb17b7ab16e02597332963a20b3d8dcafa9a580dd1a5a081a20a5ad012f",
+      "source_published": "2026-12-30T21:40:46Z",
+      "source_updated": "2026-12-30T21:40:46Z",
+      "summary": "In this work we introduce neural measure spaces generated by neural operators, and we use them to approximate probability measures on infinite-dimensional spaces arising in Bayesian inverse problems for partial differential equations with random field parameters. Neural measures are parametrised families of probability measures obtained as push-forwards of a reference measure through neural network maps. When the random input is itself a function, the networks are replaced by neural operators, which are viewed as a tool of learning functions between infinite-dimensional spaces. The resulting neural measure spaces are defined independently of the specific equation, loss or surrogate, and can be used as general approximation spaces of probability measures. We show that they are expressive enough, and that estimates for function learning in infinite dimensions provide error control in Wasserstein distances. As a key application, we consider the Bayesian framework for inverse problems: an appropriate functional of the forward problem is minimised over the neural measure space, without solver data, and the resulting neural measure provides a surrogate for the likelihood. We estimate the error of the corresponding posteriors in terms of the training loss. The neural measure spaces are independent of the specific problem, and can be used in other inference tasks.",
+      "tags": [
+        "stat.ML",
+        "cs.LG",
+        "math.NA",
+        "math.PR"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions",
+      "url": "https://arxiv.org/abs/2612.49379v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "b1e2cc66ad0ce6771b9dae99",
+      "context_id": "0062269de7a4ec217c51f1ce",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inverse problem"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.9167,
+      "source": "arxiv",
+      "source_context_sha256": "343595841b874a362aa5273658839f5ce285e81fdb69da807e1bf4288f50bc74",
+      "source_published": "2026-12-30T21:45:45Z",
+      "source_updated": "2026-12-30T21:45:45Z",
+      "summary": "We consider the inverse problem of reconstructing a cavity in a thin elastic plate with free plate boundary conditions from far-field measurements of flexural waves, which are governed by the biharmonic wave equation. We study three qualitative methods: the linear sampling method (LSM), the direct sampling method (DSM), and the factorization method (FM). We prove far-field reciprocity for the free plate, show that the regularized LSM densities blow up outside the cavity, derive decay bounds for two DSM indicators away from the cavity, and adapt the factorization method of Zhu, Ge and Wu to our framework, extending it, under a well-posedness assumption, to Poisson's ratios $ν\\in(-1,1/2]$. Using high-order boundary integral solvers for the free plate, we provide, to our knowledge, the first numerical comparison of the LSM, DSM and FM for free plate cavities with far-field data, examining the effects of wavenumber, noise, Poisson's ratio, multiple obstacles, and the plate boundary condition. All methods locate the cavities of the free plates and recover their overall shape.",
+      "tags": [
+        "math.NA",
+        "math-ph"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "A Comparison of Sampling Methods for Inverse Biharmonic Scattering by Free Plate Cavities from Far-Field Data",
+      "url": "https://arxiv.org/abs/2612.49381v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "d65b758d011eacc9f733aa6a",
+      "context_id": "37aad95c885adc7ccfaebd9a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "provenance"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.7083,
+      "source": "zenodo",
+      "source_context_sha256": "905b6cf360949c5b681a1fa3a6dc7374a1eb2146ebd7731c92a56a7b7401cc8b",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "This computational supplement accompanies the monograph Integral Graphs: Spectra, Enumeration and Distance Ideals (V437) by Yuan Li, Pingzhi Yuan and Jing Zhang. It contains computational certificates, source code, witness data, archived outputs and reproducibility instructions for selected results concerning integral graphs, integral trees, spectral enumeration, inverse spectral constructions and distance ideals. The computational register links 1,029 cited filenames to the monograph and indexes 887 code and build paths. Result locators cover all 1,780 numbered statements. The package includes the V437 LaTeX source used by the verification tools, integrity checksums, execution instructions and supporting data. Historical computational records retain their original version labels for provenance. The register distinguishes original witnesses, alternative certificates and reconstructed material. The supplement is intended to facilitate independent verification and reproducibility of the computational results presented in the monograph. It does not constitute independent verification of every mathematical statement.",
+      "tags": [
+        "1. Integral graphs 2. Integral trees 3. Spectral graph theory 4. Adjacency spectra 5. Distance ideal"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Computational supplement to Integral Graphs: Spectra, enumeration and distance ideals (V437)",
+      "url": "https://zenodo.org/records/25856164"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "cdda732a894f106fa9ff63d2",
+      "context_id": "5d1ccea60bebe5f27b9be80a",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inversion",
+        "reverse"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "18eeb25c0899ce09ac751003d57c7d125e40342018c47b9d451b160786cc877f",
+      "source_published": "2026-12-30T18:37:12Z",
+      "source_updated": "2026-12-30T18:37:12Z",
+      "summary": "How many applications of a black-box unitary does one need to reverse it exactly? This has been a fundamental question in the theory of higher-order quantum transformations, and while the quadratic scaling with dimension was known, the exact minimum remained open beyond qubits. For qubits, four sequential forward queries were already known to be necessary and sufficient for exact deterministic inversion. We identify the representation-theoretic structure of optimal inversion protocols and prove that the minimum is $d^2+1$ queries for every dimension $d\\geq3$. If the circuit must reset its memory, the optimum is $d^2+d-1$ for every $d\\geq2$. For $d\\geq3$ the optimal Haar-average entanglement fidelity equals $(n+1)/d^2$ for $0\\leq n\\leq d^2-3$ and falls strictly below this line at the next query.",
+      "tags": [
+        "quant-ph"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Optimal sequential unitary inversion",
+      "url": "https://arxiv.org/abs/2612.49065v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "a656146ce3b34003e773ab83",
+      "context_id": "12ce3829559a11bfc82fa85d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::REVERSE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [REVERSE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse",
+        "inversion"
+      ],
+      "mirror_lens": "REVERSE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.6667,
+      "source": "arxiv",
+      "source_context_sha256": "cf78aa06a4539bd7fae07983157009b6f9e409acc271153b7184ad74d3b077d7",
+      "source_published": "2026-12-30T16:24:58Z",
+      "source_updated": "2026-12-30T16:24:58Z",
+      "summary": "Inverse design of quantum cascade lasers (QCLs) often seeks to maximize optical gain at a prescribed electric field. Yet changes in epitaxial layer thickness can shift the resonant conditions for carrier injection, altering the range of biases, temperatures, and frequencies over which a device provides useful gain. Here we introduce QWSim, an open-source computational framework coupling band-structure calculations, periodic nonequilibrium Green's function (NEGF) quantum transport, optical waveguide analysis, and continuous-wave electrothermal modeling with operating-domain Bayesian optimization (PI-ODBO) that adaptively samples both epitaxial structures and electric fields. In a 22-layer mid-infrared laser, two designs with nearly identical radiative figures of merit exhibit opposite changes in population inversion with increasing bias, reversing their gain ranking. Optimizing the integrated above-threshold gain across the operating range via active structure-field sampling increases its mean value by 21.5% relative to fixed-bias optimization across eight paired trials, despite a 23.4% reduction in gain at the nominal bias and only a 2.9% increase in peak gain. Further calculations reveal competing requirements for thermal tolerance and operating-range coverage in strain-balanced mid-infrared lasers, and for high-temperature gain and spectral compliance in terahertz lasers. These results identify bias-dependent redistribution of gain as a design degree of freedom overlooked by single-point optimization.",
+      "tags": [
+        "cond-mat.mtrl-sci",
+        "physics.app-ph",
+        "physics.comp-ph",
+        "physics.optics"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
+      "url": "https://arxiv.org/abs/2612.48780v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "80c233e5dbf46ed6f2c0350e",
+      "context_id": "6f303e723eb2658c8ae1f68b",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "incremental",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 13.0833,
+      "source": "arxiv",
+      "source_context_sha256": "6d0ed268efcfb01fd8d4b22d9cb42fa46875f397f0021784cc4023e4429c52b5",
+      "source_published": "2026-12-30T14:53:54Z",
+      "source_updated": "2026-12-30T14:53:54Z",
+      "summary": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We observe that recurrent state energy concentrates in a few singular directions that evolve during decoding, and that singular values alone do not fully capture their importance for future outputs. We propose MambaMolt, which exploits scalar decay and rank-one writes to update low-rank factors through incremental SVD without dense reconstruction. Readout-Weighted Truncation (RWT) incorporates future readout importance when enabled by model-level calibration, while Head-Wise Rank Calibration (HRC) allocates ranks according to head sensitivity. We combine numerical stabilization with mixed-precision factor storage and implement readout-first kernel fusion to reduce decoding overhead. With HRC at mean rank 4 for Mamba-2 hybrids and 8 for Qwen3.5, MambaMolt requires 1.3-2.0 effective bits per state element across four hybrids. On three hybrids, 64K retrieval and four-task average reasoning accuracy remain within 0.25 and 2.0 percentage points of FP32-state Dense, respectively. At mean rank 4, MambaMolt achieves up to 1.62x matched-batch decoding speedup on Nemotron Nano 9B v2 and 2.59x peak throughput on Nemotron 3 Super 120B (efficiency only), both over FP16-state Dense. Code: https://github.com/artvill040807-ux/MambaMolt_Code",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+      "url": "https://arxiv.org/abs/2612.48579v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "4f8ea1abe7aef50b445b7f58",
+      "context_id": "e38760466f165a7b0833672e",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "incremental",
+        "limitation",
+        "memory"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 10.125,
+      "source": "arxiv",
+      "source_context_sha256": "0af3d973f25de15ab3228eda445c2c4d0950d8520be3af9a5d46ae27ccd14d2a",
+      "source_published": "2026-12-30T19:05:49Z",
+      "source_updated": "2026-12-30T19:05:49Z",
+      "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+      "tags": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "5d616de55846364afdeeefba",
+      "context_id": "e61c3e94a16872f042693fff",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "c5b6ea13dbcc195370b7764f22e11fb89d86afa4966948c5b937f54a857a1f9c",
+      "source_published": "2026-12-30T13:48:59Z",
+      "source_updated": "2026-12-30T13:48:59Z",
+      "summary": "Edge agent workbenches and local-first knowledge tools must route user requests across dynamic workflow menus, guard out-of-distribution (OOD) inputs, and support hybrid document recall under tight CPU latency and memory budgets. Single-pass causal-LM routers (e.g., an 800M Q5_K_M model, 568.3 MiB) incur 2.3 s median CPU latency due to O(K) cross-encoding, while loading an unpruned 250k-token multilingual tokenizer alone consumes 278.3 MiB RSS. We present SphereRoute-Nano, a CPU-native bilingual (EN+ZH) hypersphere router built from a vocabulary-pruned multilingual-e5-small backbone (100,213 kept tokens), five core Q8_0 ProtoMoE residual heads plus an optional financial head (62.64 MiB Pure-Neural / 63.53 MiB full Q8_0; 54.48 MiB Q4 ONNX bundle with heads.onnx), and a cosine MenuFamiliarityGate (theta_fam=0.99). Across 24,245 items in 10 suites plus 600 OOD items, Pure-Neural Q8_0 Nano reaches 80.50% micro / 64.43% macro (81.89%/69.86% with +Sym+FPB) and 70.33% OOD accuracy versus 82.38-82.82% micro for 17x-larger same-data BF16 baselines. In controlled host-CPU telemetry, vocabulary pruning cuts tokenizer RSS by 73.8% (+251.5 to +65.9 MiB) and cold-start time by 3.47x, running the full Q4 router in 183.5 MiB RSS with near-constant latency over K=2..255 (27.04-27.09 ms P50) and 95.3 QPS across 8 client threads (12.23-39.03 ms single-stream P50). Reusing the same 29.95 MiB Q4 backbone in a SAG-inspired BM25+RRF (k=60) recipe improves nDCG@10 over BM25 on BEIR SciFact (0.6644 to 0.6820, p=0.125 n.s.), BEIR NFCorpus (0.3108 to 0.3286, p=0.0074), and C-MTEB MMarco-ZH (0.7586 to 0.8886 dense / 0.8457 RRF, p=0.0001) with bit-exact heads.onnx OOD passthrough (max diff 0.0) and 0.7630 AUROC on 600-query SciFact leave-gold-out abstention.",
+      "tags": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+      "url": "https://arxiv.org/abs/2612.48467v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "2710e5654fa52375416b4c99",
+      "context_id": "030471daa3582dbdee9690db",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 8.625,
+      "source": "arxiv",
+      "source_context_sha256": "92df293bfe3237f52f089d5bd1074b1ae80ef4b23a6a77cefbbad5111518c9aa",
+      "source_published": "2026-12-29T17:33:15Z",
+      "source_updated": "2026-12-30T07:38:38Z",
+      "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-dose tests provide complementary measurement validation. SafePrompt reduces Gen2 residue, while memory screening also changes later exposure. Evaluations integrating the structured-memory system A-MEM, the memory defense A-MemGuard, and the content-updating memory system Mem0 show positive average propagation contrasts across the tested configurations, extending the diagnostic to practical memory-management and defense mechanisms. These diagnostics measure source-related written state separately from behavior; they do not isolate risky spans or establish future harm.",
+      "tags": [
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "url": "https://arxiv.org/abs/2612.47006v2"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "2186baa516769f5bf8c4a9cd",
+      "context_id": "8d499cf364c4830a7205348c",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "3a8088ab42531a8aa283abb515ced77d34a833ea9c9fd217aa481718222ab3db",
+      "source_published": "2026-12-30T13:44:26Z",
+      "source_updated": "2026-12-30T13:44:26Z",
+      "summary": "A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-alignment objectives ground the target in the current frame, and predictive variants look one step ahead or at the individual steps of a short fixed window. However, many embodied tasks are governed by slowly drifting hidden factors, visible only through noisy instantaneous cues. We treat this horizon as an explicit choice for decoder-free world models. Replacing instantaneous embedding alignment with a $γ$-discounted successor-alignment target yields a spectrum of objectives with two familiar endpoints: $γ=0$ recovers the instantaneous R2-Dreamer objective exactly, while the limit $γ\\rightarrow 1$ yields a Barlow-Twins form of Slow Feature Analysis. We propose STREAM, which instantiates the interior of this spectrum inside a split RSSM, pairing a fast stream for reactive control with a slow stream that low-passes a bootstrapped successor target into a stable task context. Empirically, STREAM outperforms or matches baselines on most tasks in slow-context DMC and Meta-World, and on standard benchmarks where no slow factor exists, it stays close to R2-Dreamer. Probing analyses show that the split routes the slow context into the slow stream, and that this structure remains more stable throughout multi-step imagination compared to single-horizon baselines.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Successor Targets for Representation Alignment in Decoder-Free World Models",
+      "url": "https://arxiv.org/abs/2612.48464v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "f649c58432871aea05278161",
+      "context_id": "2232b7c7a97c0679d2af02b8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 6.0417,
+      "source": "arxiv",
+      "source_context_sha256": "7746fc6ff91795d8cbdb3660ebd01ae279db007c97e82568a2ed47ca45c26880",
+      "source_published": "2026-12-30T11:16:32Z",
+      "source_updated": "2026-12-30T11:16:32Z",
+      "summary": "Autonomous driving simulation requires changing the camera viewpoint or scene layout within a recorded driving scenario and generating realistic videos consistent with those interventions. Existing generative world models often lack a directly editable 3D world state, making it difficult to preserve spatial relationships as the viewpoint changes. Conventional 3D simulators support precise editing, but building realistic road scenes is costly. We introduce CodeDrive, an editable driving world model that decouples 3D world representation from pixel rendering. Executable scene code describes the positions, shapes, and motion of objects, while a generative model synthesizes their appearance. This division removes the need to recover photorealistic detail during reconstruction. A multimodal large language model extracts semantic observations from real driving logs. We use projection errors across views to select views for further inspection, collect additional observations, and refine the 3D layout. By explicitly editing the scene code, we construct counterfactual world states with different object layouts, motion trajectories, and viewpoints. These states provide structural conditions that guide a generative world renderer in synthesizing realistic driving videos consistent with the interventions. Across two driving datasets, CodeDrive reconstructs scenes more accurately and uses fewer tokens than direct layout editing by the same multimodal model. Fine-tuned solely on public data, CodeDrive achieves the lowest FVD-16 among the methods evaluated across both 6-second and 10-second evaluations on nuScenes. We will release our code, model weights, and data. Our project page is available at https://wzm206.github.io/CodeDrive.",
+      "tags": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.48247v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "82c53aedc22b766e7b334e82",
+      "context_id": "d8b6c8f49fd224f475cf2f28",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem",
+        "symmetry"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9583,
+      "source": "arxiv",
+      "source_context_sha256": "10814fa14b513dd0a2b91b01decc40df8b307cdecd6b65288f89b466c200e50d",
+      "source_published": "2026-12-30T21:56:59Z",
+      "source_updated": "2026-12-30T21:56:59Z",
+      "summary": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM). Yet the nature of dark matter, the origin of neutrino masses and the matter--antimatter asymmetry of the Universe remain unexplained. This contribution reviews the experimental and theoretical motivations for physics beyond the SM, the collider phenomenology of representative models and the strategies employed in the search for new particles and interactions. We discuss the limits and anomalies from the LHC Run~2 searches, what they imply for these models, and the discovery potential of the High-Luminosity LHC and future hadron, electron--positron and muon colliders. Particular attention is paid to the inverse problem of identifying the underlying theory from experimental data. Since quite different theories can give rise to very similar signatures, a signal in a single channel is not sufficient to identify its origin. We present a strategy for decoding the underlying theory, in which the correlated predictions of competing models in different channels are confronted with collider data, precision measurements, astrophysics and cosmology. The strategy combines a common database of models and signatures with the recasting of experimental searches, global likelihoods and machine learning.",
+      "tags": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Collider Searches for Physics Beyond the Standard Model",
+      "url": "https://arxiv.org/abs/2612.49394v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e16537349b472dfc4b6999f6",
+      "context_id": "7bdce30ff916ca6c03177058",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "inverse problem",
+        "reverse"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.9167,
+      "source": "arxiv",
+      "source_context_sha256": "3e257214d0297ff78aba15a1dbcf1075c6a2caad2d0a408caf151809f4bd34cc",
+      "source_published": "2026-12-30T15:09:38Z",
+      "source_updated": "2026-12-30T15:09:38Z",
+      "summary": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+      "url": "https://arxiv.org/abs/2612.48606v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "d1b83c8272b99470fe042baa",
+      "context_id": "01dd72ec733ecc1ac0970c02",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "failure",
+        "representation"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.875,
+      "source": "arxiv",
+      "source_context_sha256": "988c17c78586170f82f590a8b762dfdc4db2282fc7c93e3eab649004da412ebe",
+      "source_published": "2026-12-30T19:42:47Z",
+      "source_updated": "2026-12-30T19:42:47Z",
+      "summary": "How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography. A conditional gate combined two representations of these four signals. One branch encoded 20 physiological descriptors as 100 adaptive Gaussian memberships. The other learned 64 convolutional features from wavelet scalograms. We trained it on participant-level out-of-fold predictions using 105 inner training sets and evaluated intact, missing-sensor and noisy recordings. A margin bound identified 8,019 of 9,540 window-condition cases (84.06%) in which no permissible gate setting could change the equal-fusion decision. The fitted gate changed 210 decisions, correcting 97 errors and introducing 81. Mean participant macro-F1 was 0.63319 versus 0.63241 for equal fusion (difference 0.00078, paired 95% bootstrap interval [-0.00401, 0.00570], two-sided p = 0.765). A separate binary ECG-EDA adaptation attained 55.32% balanced accuracy in 47 paired participants from QoL_Stress. The results identify two limits on reliability weighting. Most decisions were insensitive to the permissible weights, and among the remaining cases the learned rule did not consistently favor the more accurate representation.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+      "url": "https://arxiv.org/abs/2612.49263v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "93968fad1aa17229c2600d5c",
+      "context_id": "bc724e2f9f703de94d2196c8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::COUNTEREVIDENCE",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "limitation",
+        "provenance"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "zenodo",
+      "source_context_sha256": "f2cb02510dee744af94201d9d6faae9d4e24c1f828aa1c063de167f68713bee3",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This dataset provides the supplementary data and computational materials supporting the critical review &ldquo;Structural Origins of Photochemical Reactivity in PCN-Type Metal&ndash;Organic Frameworks: Local Coordination, Excited-State Dynamics and Product Selectivity.&rdquo; The archive contains literature-derived numerical records, source and citation registers, quantitative comparisons, sensitivity analyses, and Python scripts for reproducing the calculations presented in the review. The materials support the analysis of local coordination environments, structural disorder, excited-state dynamics, electrochemical energetics, and photochemical product selectivity in PCN-type metal&ndash;organic frameworks. Specific components include the reconstruction of electrochemical scenarios, sensitivity analyses of graphical readings and charge-balance estimates, comparisons of hydrogen evolution and carbon dioxide reduction rates, and analyses of oxygen sensitivity and emission lifetimes. Additional registers document the relationship between structural and spectroscopic evidence and the chemical outcomes discussed in the article. The README and methods documentation describe the file organization, calculation procedures, assumptions, and limitations. The scripts use standard Python libraries and can be run locally without internet access. All experimental measurements originate from the cited publications. This review generated no new experimental measurements. The supplementary materials contain derived analyses and documentation prepared for the review. Original source publications retain their respective copyrights and licensing terms. This updated dataset accompanies manuscript version 321. It includes revised citation records, source data, reproducible calculations, sensitivity analyses, figure provenance and an expanded analysis of the assumptions underlying Re-site accessibility. It supersedes the previous dataset version.",
+      "tags": [
+        "Metal–organic frameworks",
+        "Porous coordination networks",
+        "PCN-type frameworks",
+        "Local coordination",
+        "Structural disorder",
+        "Excited-state dynamics",
+        "Photocatalysis",
+        "Product selectivity",
+        "Electrochemical energetics",
+        "Reproducible research"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Supplementary Data for Structural Origins of Photochemical Reactivity in PCN-Type Metal–Organic Frameworks: Local Coordination, Excited-State Dynamics and Product Selectivity",
+      "url": "https://zenodo.org/records/25838963"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "262cb0464e99bf21f9e8c086",
+      "context_id": "0a6a77923a49cad70d54c4e9",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::COUNTEREVIDENCE",
+      "direction_title": "Cognition / memory / reverse models / representation [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "memory",
+        "representation",
+        "representation learning"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.8333,
+      "source": "arxiv",
+      "source_context_sha256": "2e668a2c4017efb9b16d8cad6b20c8214dea2602348253896a294aba2980ead5",
+      "source_published": "2026-12-30T20:57:41Z",
+      "source_updated": "2026-12-30T20:57:41Z",
+      "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at $768 \\times 768$. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at https://github.com/Yiming-M/PAVE",
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://arxiv.org/abs/2612.49350v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "46b25f2adb163c14d24836fb",
+      "context_id": "9abcdccc0b56aaa88dddb13f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [COUNTEREVIDENCE]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "counterexample",
+        "index"
+      ],
+      "mirror_lens": "COUNTEREVIDENCE",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 5.7917,
+      "source": "zenodo",
+      "source_context_sha256": "f4ff3be74eedc8ebf5e96a0e8da8253d90cdcf57f3041398f23d2107f921dabc",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "collatz-lean4-draft-manuscripts provides standalone, self-contained Lean 4 ( v4.36.0 ) formalisation extracts and exact Python/SymPy/Rust verification suites distilled from collatz-lean4-verified . Release v1.89.0 preserves all 1,101 = 762 (SB) + 339 (PT) #print axioms -verified principal Lean v4.36.0 declarations in 1,420 = 1,106 (SB) + 314 (PT) .lean files ( 724,168 lines [ wc -l : 553,179 SB + 170,989 PT]; zero sorryAx , zero Lean.ofReduceBool , zero maxHeartbeats overrides, zero oversized files across both suites; DE-0001..DE-0682 , AF-0001..AF-0007 ). Additions in v1.89.0 (Peer-Review &amp; Acceptance Claim-to-Contract Parity Across Paper 2 Lean Docstrings, 300 DPI Figure 5, LaTeX/PDF, Metadata, &amp; Pre-Submission Audit Gate, Following Acceptance of rStation collatz_526 v1): (1) Complete Propagation of Peer-Review &amp; Acceptance Refinements (Zero Lean Theorem Signature or Proof Regressions): incorporates all ten precision refinements from the rStation full peer reviews ( 6opHywI3N7AUgKwu and accepted WRriKzFC-Jp7P2Wy / collatz_526 v1, where all 2,500 active integer certificate weights of SB #762 were independently verified with minimum integer slack 27,459,200 ) across AtlasChallenge.lean ( 253 L), AtlasSolution.lean ( 481 L), KrasikovSpineTiltInvarianceAndBulkDecouplingCore.lean ( 311 L), P5TwinHitChainBellmanFeketeCore.lean ( 689 L), CollatzFrontier.lean , regenerated 300 DPI Figure 5 ( generate_wall3_post_eljaouhari_figure.py -&gt; fig_w3_5_post_eljaouhari_oddprime_and_p5_frontier.png ), recompiled zero-warning 3-pass XeLaTeX WALL3_Q1_LOCAL_DIMENSION_AND_BELLMAN_FRONTIER_FOR_HUMANS.pdf , MANIFEST.md , HEADLINE_THEOREMS.md , and READMEs: (a) frames Theorem 1 ( SB #731 ) strictly as diagonal L^2 -supercriticality under E_k = c_2 E_{k-1} + I_k ( I_k &gt;= 0 , crediting collatz_420 ), separating diagonal divergence at p = 5 , endpoint divergence at p = 3 ( f not in L^2 ), and diagonal subcriticality at p &gt;= 7 (where c_2 &lt; 1 alone does not establish L^2 membership); (b) frames Theorem 4 ( SB #677 ) strictly as a scalar expectation-level total-mass L^2 vs. negative single-leaf-moment branching-cascade separation (Kahane &amp; Peyriere 1976, noting E[H_M(x)^2] = (10099/10000)^M diverges and expected all-cold leaf count (3/100)^M -&gt; 0 , with no spatial- L^2 or Log-BMO barrier claim); (c) defines rho_*(p, alpha) in [0, 1] over all units with explicit p = 7, c = 1 dead-coset counterexample ( rho_*(7, alpha) = 0 ) and Artin-primitive full-support condition; (d) frames Theorem 5 ( SB #762 ) via finite-level worst-cylinder exponent d_cyl(5, s_*(5)) = 1 - log_5 rho_* &lt; 9/7 with exact telescoping comparison prefactor C = (min v) m_5 / ((max v)(632/1000)^5) &gt; 0 , upper-bound bridge to pointwise upper local dimensions via positive level-1 seed comparison, and explicit distinction between 2.625x rational excess cut ( 3/4 -&gt; 2/7 ) and 2.51057x direct logarithmic excess cut ( 0.715786 -&gt; 0.285109 ); (e) clarifies Theorem 2 ( SB #752 / #758 ) as exact individual one-step coupling entry-modulus flatness and column isometry G^* G = p I on the rectangular pN x N operator (distinct from collatz_336 and JMDJYS ); and (f) specifies the unique twin root s_*(p) in (0, 1) for p &gt;= 5 (with s_*(3) = 1 ), labels Panel A's 0.019 -- 0.025 band as a heuristic fit for El Jaouhari's ineffective floor and float64 Bellman outputs as numerical estimates, and clarifies uniform-seed H_M on U_{M+1} vs. flat level-0 seed indexing. (2) Refreshed Multi-Kernel Receipt &amp; Pre-Submission Audit Gate: refreshes COMPARATOR_ATLAS_AUDIT_LOG.json ( 5/5 author-verified local kernels PASS over 30,420 exported declarations alongside live 6/6 Linux bwrap --paranoid CI), adds Section 6 pre-submission criteria, typo, LaTeX, and claim-to-contract audit rules to .agents/skills/zenodo-git-push-sync/SKILL.md , and updates references.md with v1.88.0 Version DOI 10.5281/zenodo.25832607 , rstation-collatz-526 , and feng-feng2021 (Concept DOI 10.5281/zenodo",
+      "tags": [
+        "Lean 4",
+        "formal verification",
+        "Collatz conjecture",
+        "Stern-Brocot tree",
+        "Christoffel words",
+        "Myhill discrepancy",
+        "Baker-Rhin linear forms",
+        "Diophantine approximation",
+        "Orlicz spaces",
+        "number theory",
+        "p-adic Kirchhoff operators",
+        "Kakutani dichotomy",
+        "subshift phase transition",
+        "multi-kernel verification"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Peer-Reviewed Odd-Prime p-Adic Syracuse Spectral Atlas & Pure-Kernel p = 5 Fekete Floor (SB #762 >= 632/1000, d_cyl < 9/7, rStation collatz_526 v1), Claim-to-Contract Parity Refresh, and Pre-Submission Audit Gate (1,101 Zero-Axiom Lean 4 Declarations)",
+      "url": "https://zenodo.org/records/25856212"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "2186baa516769f5bf8c4a9cd",
+      "context_id": "84ce6b588e162195dcfd60f4",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "control",
+        "representation",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 19.0417,
+      "source": "arxiv",
+      "source_context_sha256": "daf4b60eaa72407ffd218db5eb56924255870976d91ae729280056c7efc5bd3c",
+      "source_published": "2026-12-30T13:44:26Z",
+      "source_updated": "2026-12-30T13:44:26Z",
+      "summary": "A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-alignment objectives ground the target in the current frame, and predictive variants look one step ahead or at the individual steps of a short fixed window. However, many embodied tasks are governed by slowly drifting hidden factors, visible only through noisy instantaneous cues. We treat this horizon as an explicit choice for decoder-free world models. Replacing instantaneous embedding alignment with a $γ$-discounted successor-alignment target yields a spectrum of objectives with two familiar endpoints: $γ=0$ recovers the instantaneous R2-Dreamer objective exactly, while the limit $γ\\rightarrow 1$ yields a Barlow-Twins form of Slow Feature Analysis. We propose STREAM, which instantiates the interior of this spectrum inside a split RSSM, pairing a fast stream for reactive control with a slow stream that low-passes a bootstrapped successor target into a stable task context. Empirically, STREAM outperforms or matches baselines on most tasks in slow-context DMC and Meta-World, and on standard benchmarks where no slow factor exists, it stays close to R2-Dreamer. Probing analyses show that the split routes the slow context into the slow stream, and that this structure remains more stable throughout multi-step imagination compared to single-horizon baselines.",
+      "tags": [
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Successor Targets for Representation Alignment in Decoder-Free World Models",
+      "url": "https://arxiv.org/abs/2612.48464v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "0ce99b6e23b2ec21923049b5",
+      "context_id": "d4f030a30a2ccfd8a6a1afe8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "inverse problem",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 17.7917,
+      "source": "zenodo",
+      "source_context_sha256": "a43564246e8d3e598fac2f7aa033c316cb5f58cadc9e5beb2aa7e99802ca5d3c",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This preprint introduces LPI-MoE, an experimental computational architecture combining sparse mixture-of-experts inference, recursive hierarchical routing, dynamic expert selection, damped residual correction and adaptive recurrent computation. The implemented numerical model contains 10,000 quantized local experts, with only 100 experts activated per inference pass, achieving 99% activation sparsity within 40,048 bytes of stored model parameters. Experimental evaluation demonstrates exact hierarchical expert selection, a 4.26&times; inference speedup over the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent inference loops. A specialized grid router nevertheless achieves lower latency. On a separate benchmark of 3,000 numerical inverse problems, adaptive stopping reduces average model evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at the specified residual threshold of 0.005. Fixed-depth inference achieves lower RMSE. The study further investigates hierarchical SSD&ndash;RAM&ndash;VRAM expert residency, parameter reuse, virtual expert representations and verification-aware inference economics. The results establish a numerical proof of concept rather than demonstrated frontier language-model performance. Projected API cost reductions remain conditional and require further experimental validation. The accompanying reproducibility package includes model binaries, Python and C++ implementations, raw benchmark results and LaTeX manuscript source. This research is a preprint, has not undergone peer review or independent replication, and discloses AI assistance.",
+      "tags": [
+        "LPI-MoE, Mixture of Experts, Sparse Inference, Recurrent Inference, Hierarchical Routing, Branch and"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+      "url": "https://zenodo.org/records/25830210"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "5d616de55846364afdeeefba",
+      "context_id": "b45d9a1c75ef67ba722d5753",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "control",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 17.25,
+      "source": "arxiv",
+      "source_context_sha256": "61a8e84cb267bce1cec0b4f43edc60c27cae301f12eaaab54b6577b2d4e5383a",
+      "source_published": "2026-12-30T13:48:59Z",
+      "source_updated": "2026-12-30T13:48:59Z",
+      "summary": "Edge agent workbenches and local-first knowledge tools must route user requests across dynamic workflow menus, guard out-of-distribution (OOD) inputs, and support hybrid document recall under tight CPU latency and memory budgets. Single-pass causal-LM routers (e.g., an 800M Q5_K_M model, 568.3 MiB) incur 2.3 s median CPU latency due to O(K) cross-encoding, while loading an unpruned 250k-token multilingual tokenizer alone consumes 278.3 MiB RSS. We present SphereRoute-Nano, a CPU-native bilingual (EN+ZH) hypersphere router built from a vocabulary-pruned multilingual-e5-small backbone (100,213 kept tokens), five core Q8_0 ProtoMoE residual heads plus an optional financial head (62.64 MiB Pure-Neural / 63.53 MiB full Q8_0; 54.48 MiB Q4 ONNX bundle with heads.onnx), and a cosine MenuFamiliarityGate (theta_fam=0.99). Across 24,245 items in 10 suites plus 600 OOD items, Pure-Neural Q8_0 Nano reaches 80.50% micro / 64.43% macro (81.89%/69.86% with +Sym+FPB) and 70.33% OOD accuracy versus 82.38-82.82% micro for 17x-larger same-data BF16 baselines. In controlled host-CPU telemetry, vocabulary pruning cuts tokenizer RSS by 73.8% (+251.5 to +65.9 MiB) and cold-start time by 3.47x, running the full Q4 router in 183.5 MiB RSS with near-constant latency over K=2..255 (27.04-27.09 ms P50) and 95.3 QPS across 8 client threads (12.23-39.03 ms single-stream P50). Reusing the same 29.95 MiB Q4 backbone in a SAG-inspired BM25+RRF (k=60) recipe improves nDCG@10 over BM25 on BEIR SciFact (0.6644 to 0.6820, p=0.125 n.s.), BEIR NFCorpus (0.3108 to 0.3286, p=0.0074), and C-MTEB MMarco-ZH (0.7586 to 0.8886 dense / 0.8457 RRF, p=0.0001) with bit-exact heads.onnx OOD passthrough (max diff 0.0) and 0.7630 AUROC on 600-query SciFact leave-gold-out abstention.",
+      "tags": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
+      "url": "https://arxiv.org/abs/2612.48467v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "191571fe03527a18a047e7e8",
+      "context_id": "1e9534eff9cd36fb1e5eb7dd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control",
+        "memory",
+        "world model"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 15.6667,
+      "source": "arxiv",
+      "source_context_sha256": "0c801092eb213058fceb1c4c78087b95265144dbad9caabec3cfbd721ffa4cc4",
+      "source_published": "2026-12-30T19:20:01Z",
+      "source_updated": "2026-12-30T19:20:01Z",
+      "summary": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.",
+      "tags": [
+        "cs.LG",
+        "cs.NE",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "url": "https://arxiv.org/abs/2612.49238v1"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "0ce99b6e23b2ec21923049b5",
+      "context_id": "76a3f3b57169cdfbcc9eecfd",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "benchmark",
+        "replication",
+        "representation"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.75,
+      "source": "zenodo",
+      "source_context_sha256": "6b8c5ca9a9801db2e45986f57fcfb147d167070da585d4a3ed362deb49f2d621",
+      "source_published": "2026-12-31",
+      "source_updated": "",
+      "summary": "This preprint introduces LPI-MoE, an experimental computational architecture combining sparse mixture-of-experts inference, recursive hierarchical routing, dynamic expert selection, damped residual correction and adaptive recurrent computation. The implemented numerical model contains 10,000 quantized local experts, with only 100 experts activated per inference pass, achieving 99% activation sparsity within 40,048 bytes of stored model parameters. Experimental evaluation demonstrates exact hierarchical expert selection, a 4.26&times; inference speedup over the tested flat dynamic routing baseline, and a 95.76% reduction in output RMSE across five recurrent inference loops. A specialized grid router nevertheless achieves lower latency. On a separate benchmark of 3,000 numerical inverse problems, adaptive stopping reduces average model evaluations from 21 to 6.006, representing a 71.4% reduction, while maintaining 100% task success at the specified residual threshold of 0.005. Fixed-depth inference achieves lower RMSE. The study further investigates hierarchical SSD&ndash;RAM&ndash;VRAM expert residency, parameter reuse, virtual expert representations and verification-aware inference economics. The results establish a numerical proof of concept rather than demonstrated frontier language-model performance. Projected API cost reductions remain conditional and require further experimental validation. The accompanying reproducibility package includes model binaries, Python and C++ implementations, raw benchmark results and LaTeX manuscript source. This research is a preprint, has not undergone peer review or independent replication, and discloses AI assistance.",
+      "tags": [
+        "LPI-MoE, Mixture of Experts, Sparse Inference, Recurrent Inference, Hierarchical Routing, Branch and"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "LPI-MoE: Hierarchical Expert Routing and Adaptive Recurrent Inference",
+      "url": "https://zenodo.org/records/25830210"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "cca41a8823dad14ec31e9149",
+      "context_id": "b412f65c4332dec26cf5fba8",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "calibration",
+        "replication",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.6667,
+      "source": "arxiv",
+      "source_context_sha256": "085848a853cb7550dacf2b19a2d58ee5ee2a6d7a964ac36bba8005f4c4f09e5d",
+      "source_published": "2026-12-30T23:25:59Z",
+      "source_updated": "2026-12-30T23:25:59Z",
+      "summary": "Hybrid retrieval can elicit more answers from a language model than dense retrieval alone. How many of those gains reach users when a conformal filter can withhold an answer? We study this question in retrieval-augmented generation by separating initial abstentions from answers suppressed after generation. Across question answering benchmarks, hybrid retrieval generally retains an advantage in answer rate over dense retrieval, although the gap narrows at the strictest factuality target. On NewsQA, the filter removes enough hybrid answers to reverse the ranking at the greater retrieval depth. This reversal is sensitive to the calibration split. An exploratory replication with Claude preserves the aggregate advantage but does not reproduce the reversal. BM25 remains competitive with both approaches. Tracking answers through generation and filtering reveals where a retrieval advantage diminishes, disappears or changes direction.",
+      "tags": [
+        "cs.IR",
+        "stat.ML"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering",
+      "url": "https://arxiv.org/abs/2612.49484v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "e16537349b472dfc4b6999f6",
+      "context_id": "22820d681877cefc544c5196",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "benchmark",
+        "control",
+        "inverse problem",
+        "reverse"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5833,
+      "source": "arxiv",
+      "source_context_sha256": "029a0f1ce692c136430a1d59c9e2166554a13c8f16c4503e223dee18daaa90a5",
+      "source_published": "2026-12-30T15:09:38Z",
+      "source_updated": "2026-12-30T15:09:38Z",
+      "summary": "Long-horizon robotic tasks often require memory, yet identifying what information should be remembered remains a fundamental challenge. Existing approaches typically rely on human-written or model-generated annotations, such as textual summaries or visual keyframes. Unlike demonstrated actions, however, the memories underlying them are not directly observable, making such prescribed annotations potentially suboptimal as training targets. To address this, we introduce MEMI, a framework that casts robot memory modeling as an inverse problem: reasoning backward from demonstrated actions to infer the memories that support them. We constrain this underdetermined problem with three principles: (i) sufficiency, preserving the information needed to reproduce demonstrated actions; (ii) predictability, ensuring that memory can be reliably reconstructed from experience; and (iii) necessity, excluding information irrelevant to downstream actions. We instantiate MEMI using reasoning models in two complementary roles, each guided by its own prompt. An annotator model infers memory targets from complete demonstrations, and a policy model updates memory and predicts actions from its previous memory and current observation. By iteratively refining both prompts from the prediction errors, MEMI enables robot memory to self-improve beyond its initial supervision. Across 16 RoboMME, 5 MIKASA, and 2 real-world tasks, MEMI substantially boosts the performance of reasoning models on history-critical robotic manipulation. MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+      "tags": [
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+      "url": "https://arxiv.org/abs/2612.48606v1"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "dd83421412639f0ad0471baa",
+      "context_id": "863320692049f9297a41f353",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5417,
+      "source": "zenodo",
+      "source_context_sha256": "a80a124b243a7a37c4ef64f1309111c79658ea961446554f3d3e07718fbefc19",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "This record documents the synthetic feasibility validation supporting Registration D2, a prespecified reanalysis of Drosophila melanogaster replication-timing data from GSE141632 (Armstrong, Das, Hill, Duronio &amp; Nordman, 2020, Genetics 215:75&ndash;87, doi:10.1534/genetics.120.303155). It is not itself a preregistration. The registration document is deposited separately as a later version of this record. The planned test asks whether the spatial replication-timing response to Rif1 deletion improves prediction of the response to mutation of the Rif1 PP1-binding motif, on held-out chromosome arms, beyond what wild-type timing alone predicts. The endpoint is a transformed relative S/G1 timing contrast in mitotic third-instar wing discs. It is not an initiation rate, not a licensing density, and does not test a biochemical combination rule. Frozen decision rule. G = 1 &minus; MSE(M1)/MSE(M0), pooled over two wild-type replicate pairings and five major chromosome arms under leave-one-arm-out validation, with a restricted cubic spline baseline term common to both models. A positive declaration requires G &ge; 0.20 and both pairings giving G &gt; 0. The implementation is D2_frozen_estimator.py . False-positive validation. Ninety null regimes crossing independent replicate SD (0.005&ndash;0.050), spatial noise correlation (0.0, 0.4, 0.8), baseline interquartile range (0.081, 0.100, 0.125) and partially shared technical bias (0, 0.5), at 5,000 trials each. Worst observed rate 3.00%; worst upper 95% bound 3.51%; prespecified limit 5%. All regimes pass. Validated detectable region , at response amplitude 0.15 logit units with shared technical bias present, requiring a lower 95% bound of at least 80% in every tested corner: independent replicate SD 0.005 or 0.008 requires latent response correlation &ge; 0.80 (64% shared variance); SD 0.015 requires correlation &ge; 0.90 (81% shared variance); SD 0.030 and above yields no detectable region at this amplitude. Not validated. Spatial correlation &rho; = 0 for detection; independent replicate SD between 0.008 and 0.015; response amplitudes below 0.15; any condition outside the enumerated set. These values must not be interpolated. Record of development. Seventeen simulation grids are deposited. Two are final validation results; one is threshold calibration; five are withdrawn because a positive control failed, and the reason is recorded for each &mdash; a nested-model tie under exact proportionality, a misspecified context model, two distinct clipping pathologies in the generative model, and a wrongly ordered model-selection gate. The remainder are development or superseded runs. Defective grids are retained because the defects they contain are themselves reported findings, following the precedent of the Registration B1 closure report (doi:10.5281/zenodo.25849230). Data exposure prior to registration. Distributional summaries of the processed timing table were inspected during feasibility work: column count, sorted-distribution equality across 36 pairs, per-column means, dynamic ranges, interquartile ranges and percentile spans, reported grouped by tissue and including mutant profiles. Individual genotype-linked summaries were not disclosed. That inspection informed the choice of primary tissue and the baseline spread used in simulation. No genotype-response relationship, model fit or hypothesis score was computed, and no sequencing read has been accessed. Checksums. Rahman_ARCH_D2_SHA256SUMS.txt carries SHA-256 for every other file and is the authoritative integrity record. Zenodo displays MD5, which will not match those values.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Registration D2 feasibility record — simulation validation for a prespecified Drosophila Rif1–PP1 replication-timing prediction",
+      "url": "https://zenodo.org/records/25856552"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "80c233e5dbf46ed6f2c0350e",
+      "context_id": "755230dd1d3fe6aabd8dfb3d",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "calibration",
+        "incremental",
+        "memory",
+        "retrieval"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5417,
+      "source": "arxiv",
+      "source_context_sha256": "925ab997f896ac70ab23797738094553a7f87e287e51b89d7b1f62c687f91913",
+      "source_published": "2026-12-30T14:53:54Z",
+      "source_updated": "2026-12-30T14:53:54Z",
+      "summary": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We observe that recurrent state energy concentrates in a few singular directions that evolve during decoding, and that singular values alone do not fully capture their importance for future outputs. We propose MambaMolt, which exploits scalar decay and rank-one writes to update low-rank factors through incremental SVD without dense reconstruction. Readout-Weighted Truncation (RWT) incorporates future readout importance when enabled by model-level calibration, while Head-Wise Rank Calibration (HRC) allocates ranks according to head sensitivity. We combine numerical stabilization with mixed-precision factor storage and implement readout-first kernel fusion to reduce decoding overhead. With HRC at mean rank 4 for Mamba-2 hybrids and 8 for Qwen3.5, MambaMolt requires 1.3-2.0 effective bits per state element across four hybrids. On three hybrids, 64K retrieval and four-task average reasoning accuracy remain within 0.25 and 2.0 percentage points of FP32-state Dense, respectively. At mean rank 4, MambaMolt achieves up to 1.62x matched-batch decoding speedup on Nemotron Nano 9B v2 and 2.59x peak throughput on Nemotron 3 Super 120B (efficiency only), both over FP16-state Dense. Code: https://github.com/artvill040807-ux/MambaMolt_Code",
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+      "url": "https://arxiv.org/abs/2612.48579v1"
+    },
+    {
+      "base_direction_id": "mirror_bidirectional_provenance",
+      "candidate_id": "dd83421412639f0ad0471baa",
+      "context_id": "44015d97b26cc56b5dbcdee7",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "mirror_bidirectional_provenance::CONTROL",
+      "direction_title": "Mirrors / bidirectionality / provenance / identifiability [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5417,
+      "source": "zenodo",
+      "source_context_sha256": "5afced55af2e8953212de46a03c1f12b793c67a24b3d6ccf4811c8ef46ece7ec",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "This record documents the synthetic feasibility validation supporting Registration D2, a prespecified reanalysis of Drosophila melanogaster replication-timing data from GSE141632 (Armstrong, Das, Hill, Duronio &amp; Nordman, 2020, Genetics 215:75&ndash;87, doi:10.1534/genetics.120.303155). It is not itself a preregistration. The registration document is deposited separately as a later version of this record. The planned test asks whether the spatial replication-timing response to Rif1 deletion improves prediction of the response to mutation of the Rif1 PP1-binding motif, on held-out chromosome arms, beyond what wild-type timing alone predicts. The endpoint is a transformed relative S/G1 timing contrast in mitotic third-instar wing discs. It is not an initiation rate, not a licensing density, and does not test a biochemical combination rule. Frozen decision rule. G = 1 &minus; MSE(M1)/MSE(M0), pooled over two wild-type replicate pairings and five major chromosome arms under leave-one-arm-out validation, with a restricted cubic spline baseline term common to both models. A positive declaration requires G &ge; 0.20 and both pairings giving G &gt; 0. The implementation is D2_frozen_estimator.py . False-positive validation. Ninety null regimes crossing independent replicate SD (0.005&ndash;0.050), spatial noise correlation (0.0, 0.4, 0.8), baseline interquartile range (0.081, 0.100, 0.125) and partially shared technical bias (0, 0.5), at 5,000 trials each. Worst observed rate 3.00%; worst upper 95% bound 3.51%; prespecified limit 5%. All regimes pass. Validated detectable region , at response amplitude 0.15 logit units with shared technical bias present, requiring a lower 95% bound of at least 80% in every tested corner: independent replicate SD 0.005 or 0.008 requires latent response correlation &ge; 0.80 (64% shared variance); SD 0.015 requires correlation &ge; 0.90 (81% shared variance); SD 0.030 and above yields no detectable region at this amplitude. Not validated. Spatial correlation &rho; = 0 for detection; independent replicate SD between 0.008 and 0.015; response amplitudes below 0.15; any condition outside the enumerated set. These values must not be interpolated. Record of development. Seventeen simulation grids are deposited. Two are final validation results; one is threshold calibration; five are withdrawn because a positive control failed, and the reason is recorded for each &mdash; a nested-model tie under exact proportionality, a misspecified context model, two distinct clipping pathologies in the generative model, and a wrongly ordered model-selection gate. The remainder are development or superseded runs. Defective grids are retained because the defects they contain are themselves reported findings, following the precedent of the Registration B1 closure report (doi:10.5281/zenodo.25849230). Data exposure prior to registration. Distributional summaries of the processed timing table were inspected during feasibility work: column count, sorted-distribution equality across 36 pairs, per-column means, dynamic ranges, interquartile ranges and percentile spans, reported grouped by tissue and including mutant profiles. Individual genotype-linked summaries were not disclosed. That inspection informed the choice of primary tissue and the baseline spread used in simulation. No genotype-response relationship, model fit or hypothesis score was computed, and no sequencing read has been accessed. Checksums. Rahman_ARCH_D2_SHA256SUMS.txt carries SHA-256 for every other file and is the authoritative integrity record. Zenodo displays MD5, which will not match those values.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Registration D2 feasibility record — simulation validation for a prespecified Drosophila Rif1–PP1 replication-timing prediction",
+      "url": "https://zenodo.org/records/25856552"
+    },
+    {
+      "base_direction_id": "cognition_memory_reverse",
+      "candidate_id": "dd83421412639f0ad0471baa",
+      "context_id": "37c845a6483fe938549a7682",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "cognition_memory_reverse::CONTROL",
+      "direction_title": "Cognition / memory / reverse models / representation [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "baseline",
+        "calibration",
+        "control",
+        "replication"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.5417,
+      "source": "zenodo",
+      "source_context_sha256": "f36d32a9b694143ed90af4b7fd8ced6e914d81d240ea0b8a7097fdf0cd50f0cf",
+      "source_published": "2027-01-01",
+      "source_updated": "",
+      "summary": "This record documents the synthetic feasibility validation supporting Registration D2, a prespecified reanalysis of Drosophila melanogaster replication-timing data from GSE141632 (Armstrong, Das, Hill, Duronio &amp; Nordman, 2020, Genetics 215:75&ndash;87, doi:10.1534/genetics.120.303155). It is not itself a preregistration. The registration document is deposited separately as a later version of this record. The planned test asks whether the spatial replication-timing response to Rif1 deletion improves prediction of the response to mutation of the Rif1 PP1-binding motif, on held-out chromosome arms, beyond what wild-type timing alone predicts. The endpoint is a transformed relative S/G1 timing contrast in mitotic third-instar wing discs. It is not an initiation rate, not a licensing density, and does not test a biochemical combination rule. Frozen decision rule. G = 1 &minus; MSE(M1)/MSE(M0), pooled over two wild-type replicate pairings and five major chromosome arms under leave-one-arm-out validation, with a restricted cubic spline baseline term common to both models. A positive declaration requires G &ge; 0.20 and both pairings giving G &gt; 0. The implementation is D2_frozen_estimator.py . False-positive validation. Ninety null regimes crossing independent replicate SD (0.005&ndash;0.050), spatial noise correlation (0.0, 0.4, 0.8), baseline interquartile range (0.081, 0.100, 0.125) and partially shared technical bias (0, 0.5), at 5,000 trials each. Worst observed rate 3.00%; worst upper 95% bound 3.51%; prespecified limit 5%. All regimes pass. Validated detectable region , at response amplitude 0.15 logit units with shared technical bias present, requiring a lower 95% bound of at least 80% in every tested corner: independent replicate SD 0.005 or 0.008 requires latent response correlation &ge; 0.80 (64% shared variance); SD 0.015 requires correlation &ge; 0.90 (81% shared variance); SD 0.030 and above yields no detectable region at this amplitude. Not validated. Spatial correlation &rho; = 0 for detection; independent replicate SD between 0.008 and 0.015; response amplitudes below 0.15; any condition outside the enumerated set. These values must not be interpolated. Record of development. Seventeen simulation grids are deposited. Two are final validation results; one is threshold calibration; five are withdrawn because a positive control failed, and the reason is recorded for each &mdash; a nested-model tie under exact proportionality, a misspecified context model, two distinct clipping pathologies in the generative model, and a wrongly ordered model-selection gate. The remainder are development or superseded runs. Defective grids are retained because the defects they contain are themselves reported findings, following the precedent of the Registration B1 closure report (doi:10.5281/zenodo.25849230). Data exposure prior to registration. Distributional summaries of the processed timing table were inspected during feasibility work: column count, sorted-distribution equality across 36 pairs, per-column means, dynamic ranges, interquartile ranges and percentile spans, reported grouped by tissue and including mutant profiles. Individual genotype-linked summaries were not disclosed. That inspection informed the choice of primary tissue and the baseline spread used in simulation. No genotype-response relationship, model fit or hypothesis score was computed, and no sequencing read has been accessed. Checksums. Rahman_ARCH_D2_SHA256SUMS.txt carries SHA-256 for every other file and is the authoritative integrity record. Zenodo displays MD5, which will not match those values.",
+      "tags": [],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Registration D2 feasibility record — simulation validation for a prespecified Drosophila Rif1–PP1 replication-timing prediction",
+      "url": "https://zenodo.org/records/25856552"
+    },
+    {
+      "base_direction_id": "memory_cortex_incremental_sources",
+      "candidate_id": "191571fe03527a18a047e7e8",
+      "context_id": "8da9d400f96cd6c1b50c131f",
+      "delivery_preview_only": true,
+      "delivery_preview_truncated": false,
+      "direction_id": "memory_cortex_incremental_sources::CONTROL",
+      "direction_title": "Memory Cortex: new source-grounded retrieval and continual-memory research [CONTROL]",
+      "epistemic_status": "DISCOVERY_INBOX__UNVERIFIED__NO_PROOF_AUTHORITY",
+      "firewall": [
+        "ROUTED_NE_VERIFIED",
+        "INBOX_NE_EVIDENCE",
+        "PRIORITY_NE_TRUTH",
+        "MIRROR_LENS_NE_CONFIRMATION",
+        "SAME_SOURCE_CONTEXTS_NE_INDEPENDENT_SOURCES"
+      ],
+      "keyword_hits": [
+        "ablation",
+        "baseline",
+        "control",
+        "memory"
+      ],
+      "mirror_lens": "CONTROL",
+      "schema": "janus.beetle.repo_memory_item.v2",
+      "score": 14.2083,
+      "source": "arxiv",
+      "source_context_sha256": "540936d89418ca3c08b9b70bb920a3febed6b9fa007a4778111b0d8ce7809def",
+      "source_published": "2026-12-30T19:20:01Z",
+      "source_updated": "2026-12-30T19:20:01Z",
+      "summary": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.",
+      "tags": [
+        "cs.LG",
+        "cs.NE",
+        "cs.RO"
+      ],
+      "target_repository": "Hawkar-usls/Hrain",
+      "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+      "url": "https://arxiv.org/abs/2612.49238v1"
+    }
+  ],
+  "schema": "janus.beetle.repo_memory_batch.v1",
+  "selection": "BALANCED_LENS_ROLLING_TOP",
+  "snapshot_cap": 48,
+  "snapshot_items_total": 48,
+  "target_repository": "Hawkar-usls/Hrain"
+}
