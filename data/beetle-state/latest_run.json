@@ -1,7 +1,7 @@
 {
-  "finished_at": "2027-01-02T08:34:24.369937Z",
+  "finished_at": "2027-01-02T14:13:01.776376Z",
   "graze": {
-    "finished_at": "2027-01-02T08:34:24.369916Z",
+    "finished_at": "2027-01-02T14:13:01.776347Z",
     "tasks": [
       {
         "kind": "uwa_hdf5_channel",
@@ -13,16 +13,47 @@
     ]
   },
   "mode": "both",
-  "receipt_head": "556fa952479ae954ae21cf54c53ff8395d601e546d634d9f5215ce31e881486e",
+  "receipt_head": "b8c3510355af04954b4b7c78a6771d0bf94430556be8699db74922fdd0095819",
   "scout": {
-    "errors": [],
-    "finished_at": "2027-01-02T08:34:09.635487Z",
-    "metadata_bytes": 1038340,
-    "new_candidates": 15,
-    "requests": 33,
-    "started_at": "2027-01-02T08:32:17.697805Z"
+    "errors": [
+      {
+        "direction": "mirror_bidirectional_provenance::FORWARD",
+        "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=all%3A%22inverse+problem%22+OR+all%3A%22identifiability%22+OR+all%3A%22provenance%22+OR+all%3A%22bidirectional%22&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "mirror_bidirectional_provenance::REVERSE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22inverse+problem%22+OR+all%3A%22identifiability%22+OR+all%3A%22provenance%22+OR+all%3A%22bidirectional%22%29+AND+%28all%3A%22inverse%22+OR+all%3A%22reverse%22+OR+all%3A%22reconstruction%22+OR+all%3A%22inversion%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "swarm_distributed_systems::COUNTEREVIDENCE",
+        "error": "ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=45)",
+        "source": "arxiv"
+      },
+      {
+        "direction": "registry_provenance::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22data+provenance%22+OR+all%3A%22research+reproducibility%22+OR+all%3A%22workflow+provenance%22%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "memory_cortex_incremental_sources::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=%28%28cat%3Acs.IR+OR+cat%3Acs.AI+OR+cat%3Acs.LG%29+AND+%28all%3A%22retrieval+augmented%22+OR+all%3A%22continual+memory%22+OR+all%3A%22incremental+indexing%22%29%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      },
+      {
+        "direction": "formal_proof_verification::COUNTEREVIDENCE",
+        "error": "HTTPError: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=%28all%3A%22proof+complexity%22+OR+all%3A%22SAT+solving%22+OR+all%3A%22proof+certificate%22%29+AND+%28all%3A%22failure%22+OR+all%3A%22null+result%22+OR+all%3A%22negative+result%22+OR+all%3A%22counterexample%22%29&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending",
+        "source": "arxiv"
+      }
+    ],
+    "finished_at": "2027-01-02T14:12:50.166866Z",
+    "metadata_bytes": 822260,
+    "new_candidates": 18,
+    "requests": 35,
+    "started_at": "2027-01-02T14:06:17.184988Z"
   },
-  "started_at": "2027-01-02T08:32:17.697676Z",
+  "started_at": "2027-01-02T14:06:17.184848Z",
   "tool": "JANUS UNIVERSAL BEETLE",
   "version": "1.0.0"
 }
